@@ -67492,5 +67492,62 @@
     ],
     "sourceRechecks": "Required Anthropic/Kato/Landis/Sendov14 and OpenAI history retrieved unchanged; recent provisional questions retained. Current review queue read, not fully adjudicated. Primary GHZ manuscript and updated official PR6627 distinguish partial April proof, full September proof and November registration.",
     "artifactsExecuted": false
+  },
+  {
+    "id": "2026-11-30-primary-refresh",
+    "recordedAt": "2026-11-30",
+    "refreshedThrough": "2026-11-30",
+    "runDateEuropeLondon": "2026-11-30",
+    "collectionEnded": "2026-08-20",
+    "entryCount": 4286,
+    "claimCount": 4288,
+    "evidenceCutoff": "2026-11-30",
+    "model": null,
+    "modelStatus": "Runtime model identifier not surfaced",
+    "summary": "Two flagged primary proof packages4356/4357; narrow4336 to the primary nontrivial-divisor theorem.",
+    "changes": [
+      "Add provisional4356/4357; correct4336 theorem scope, retaining provisional status."
+    ],
+    "coverageNote": "Rolling24–30November plus supported gap/backfill since20August. Mandatory sources and seven arXiv recent metadata pages retrieved; targeted model/AI searches and selected primary revisions read. Full-text, historical, registry and Rule30 screening remain incomplete; collectionEnded does not advance. No complete-coverage claim is made.",
+    "includeConfirmed": [],
+    "includeFlagged": [
+      "4356",
+      "4357"
+    ],
+    "provisionalIds": [
+      "4336",
+      "4356",
+      "4357"
+    ],
+    "existingRecordChanges": [
+      {
+        "id": "4336",
+        "change": "The primary source reports a deterministic algorithm returning one nontrivial divisor of every composite integer N>=4 in worst-case O(exp(3(ln N)^(3/4))) bit operations. It also reports conditional p-minus-one-multiple order splitting and quadratic nonresidues for odd primes in exp(O(sqrt(ln p) ln ln p)) time. Complete factorization at the same bound is not asserted here.",
+        "furtherChecking": "Further checking: Audit number-theoretic lemmas, exponent-annihilation and bit complexity for the stated nontrivial-divisor theorem. Do not infer complete factorization at the same bound. Keep the supplied p-minus-one-multiple hypothesis of algSplit distinct from unconditional algFactor. Claimed completed Lean formalization remains unreleased; no independent replay or artifact execution here."
+      }
+    ],
+    "recordDecisions": [
+      {
+        "id": "4356",
+        "disposition": "include_flagged",
+        "primary": "https://arxiv.org/html/2611.32334v3",
+        "reason": "Further checking: Independently audit the shadow-boundary, mean-width and limiting-approximation argument and the standalone Lean statement/dependency closure. Formal checks are author-reported; no artifact was executed or independently replayed here. Confirm manuscript-to-formal correspondence and independent specialist review, especially across the November27 v3 revision. Preserve dimension3 and body-dependent homothety scale; do not claim the general-dimensional conjecture."
+      },
+      {
+        "id": "4357",
+        "disposition": "include_flagged",
+        "primary": "https://arxiv.org/html/2611.32872v1",
+        "reason": "Further checking: Independently verify the residual-extension induction, Hall injection/submodularity argument and dependence on OpenAI's reduction. Establish novelty of this distinct core proof and exact theorem-level human/model allocation; model versions are not surfaced. Author checking is not independent verification, and no formal artifact or independent specialist assessment of this manuscript was established. Do not count this as the first resolution or an audit of OpenAI's full formalization."
+      }
+    ],
+    "quarantinedCandidates": [],
+    "excludedCandidates": [
+      {
+        "primary": "https://math.mit.edu/~drew/grh/",
+        "reason": "Already recorded RH verification; no new mathematical result package from unchanged verification page."
+      }
+    ],
+    "sourceRechecks": "Mandatory Anthropic/Kato/Landis/Sendov14 and OpenAI history retrieved. Hadwiger v3 read; Seymour primary AI statement read; pinned Cogentic divisor theorem read. RH verification unchanged. Existing review queue is pending work, not completed review. Third-party issue anthropics/formal-math57 is not an authoritative correction. Other current tracker leads remain unadjudicated and are not counted as exclusions.",
+    "artifactsExecuted": false
   }
 ]

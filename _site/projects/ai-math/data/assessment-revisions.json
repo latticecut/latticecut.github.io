@@ -232750,5 +232750,133 @@
         }
       }
     ]
+  },
+  {
+    "version": "1.2.0",
+    "assessedAt": "2026-11-30",
+    "snapshotHash": "8f5a318ffbfb38b30723033e79d1eaa4b880b6585e404fb6662ed0f43efda014",
+    "changes": [
+      {
+        "id": "4336",
+        "from": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The source reports a substantial bounded construction, quantitative bound, classification or structural counterexample, rather than a complete settlement of a broader famous parent conjecture. A Difficult estimate with medium confidence follows the stated scope. Concurrent/earlier results, where acknowledged, are not credited as a first solution.",
+          "alternatives": [
+            "Expected",
+            "Superhuman"
+          ],
+          "comparator": "The pre-report human frontier for Unconditional Deterministic Subexponential Integer Factoring and Quadratic Nonresidue Construction; compare only the explicitly bounded model, parameter range or weak target.",
+          "sourceHash": "32d357a10f82230c11b4bad5cb55bb1113fb4e79a1d523f648f42676f52ec69a",
+          "assessedAt": "2026-11-26",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "source attribution; not reconstructed",
+            "rationale": "The retained source attribution reports AI-led or autonomous mathematical work. This allocation has not been independently reconstructed; the strict coding and its rationale remain available separately."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-11-26",
+            "reportedDate": "2026-11-25",
+            "dateBasis": "Publisher-labelled release date in the primary directory index; earliest pinned public Git timestamp 2026-11-25T10:11:06Z retained separately. Chronology discrepancies are flagged, not silently equated.",
+            "originalPublicationDate": "2026-11-25",
+            "collectionKind": "new"
+          }
+        },
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "Explicit deterministic nontrivial-divisor finding for every composite N at the stated subexponential bound is substantial algorithmic progress. This source reading does not promote it to complete factorization at the identical bound.",
+          "alternatives": [
+            "Expected",
+            "Superhuman"
+          ],
+          "comparator": "Deterministic divisor-finding complexity before this bounded theorem, not polynomial-time or identical-bound full prime factorization.",
+          "sourceHash": "66261d88a322c119e20342f30377c7ede98296f4332b10b27aaca1e8fea90586",
+          "assessedAt": "2026-11-30",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "source attribution; not reconstructed",
+            "rationale": "The retained source attribution reports AI-led or autonomous mathematical work. This allocation has not been independently reconstructed; the strict coding and its rationale remain available separately."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-11-26",
+            "reportedDate": "2026-11-25",
+            "dateBasis": "Publisher-labelled release date in the primary directory index; earliest pinned public Git timestamp 2026-11-25T10:11:06Z retained separately. Chronology discrepancies are flagged, not silently equated.",
+            "originalPublicationDate": "2026-11-25",
+            "collectionKind": "new"
+          }
+        }
+      },
+      {
+        "id": "4356",
+        "from": null,
+        "to": {
+          "category": "Superhuman",
+          "confidence": "high",
+          "placement": "best-estimate",
+          "frontierContribution": {
+            "status": "material",
+            "role": "Shared (reported)",
+            "rationale": "The paper attributes proof discovery and Lean formalization to a Google harness using Gemini4 Carbon, with minimal human steering and subsequent mathematical checking and exposition by Aiger, Har-Peled and Zuzic. Direct primary attribution of proof discovery supports material frontier mathematics, not merely prose assistance.",
+            "evidenceSourceIds": [
+              "Daily20261130_4356"
+            ],
+            "sourceHash": "0eaa3a4c9240244b5d3355bba1dfe875342e74f8470404f0f586421c168f51ed",
+            "assessedAt": "2026-11-30",
+            "evidenceSummary": "Read v3 disclosure and bounded3D target; author-reported formalization not independently replayed."
+          },
+          "rationale": "Reported complete settlement of the long-standing three-dimensional covering target, improving the general bound14 to8, crosses the prior frontier. High historical classification confidence is not independent proof verification.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The exact general three-dimensional covering conjecture before this report, not its higher-dimensional parent.",
+          "sourceHash": "0eaa3a4c9240244b5d3355bba1dfe875342e74f8470404f0f586421c168f51ed",
+          "assessedAt": "2026-11-30",
+          "contribution": {
+            "label": "Shared (reported)",
+            "basis": "individual source reading; reported allocation, not reconstructed",
+            "rationale": "The paper attributes proof discovery and Lean formalization to a Google harness using Gemini4 Carbon, with minimal human steering and subsequent mathematical checking and exposition by Aiger, Har-Peled and Zuzic. Direct primary attribution of proof discovery supports material frontier mathematics, not merely prose assistance."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-11-29",
+            "reportedDate": "2026-11-24",
+            "dateBasis": "arXiv v1 submitted24November2026 10:20:12UTC; v3 dated27November is a revision, not a new package.",
+            "originalPublicationDate": "2026-11-24",
+            "collectionKind": "new"
+          }
+        }
+      },
+      {
+        "id": "4357",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "A distinct residual-extension proof after an earlier full solution is non-routine combinatorial research, not a first settlement. Difficult is conditional on the stated alternate core argument.",
+          "alternatives": [
+            "Expected",
+            "Superhuman"
+          ],
+          "comparator": "The human frontier after the October OpenAI solution; a different core proof using the earlier reduction.",
+          "sourceHash": "287ce45e89044bc1e5c11f3b262b1ff4974127836bd5470c61bb22b163c77874",
+          "assessedAt": "2026-11-30",
+          "contribution": {
+            "label": "Shared (reported)",
+            "basis": "source-pinned reported attribution; not reconstructed",
+            "rationale": "The authors report that Claude Fable found the proof after their downward-induction suggestion; ChatGPT Astra helped explore approaches and ChatGPT Sol helped draft the text. Exact model versions are not surfaced."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-11-29",
+            "reportedDate": "2026-11-24",
+            "dateBasis": "arXiv v1 submitted24November2026 16:06:45UTC; alternate core proof explicitly depends on the earlier OpenAI reduction.",
+            "originalPublicationDate": "2026-11-24",
+            "collectionKind": "new"
+          }
+        }
+      }
+    ]
   }
 ]
