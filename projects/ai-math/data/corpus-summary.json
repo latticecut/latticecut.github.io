@@ -1,82 +1,61 @@
 {
-  "sourceCount": 4284,
+  "sourceCount": 4286,
   "latestRun": {
-    "id": "2026-11-27-late-primary-refresh",
-    "recordedAt": "2026-11-27",
-    "refreshedThrough": "2026-11-27",
-    "runDateEuropeLondon": "2026-11-27",
+    "id": "2026-11-30-primary-refresh",
+    "recordedAt": "2026-11-30",
+    "refreshedThrough": "2026-11-30",
+    "runDateEuropeLondon": "2026-11-30",
     "collectionEnded": "2026-08-20",
-    "entryCount": 4284,
-    "claimCount": 4286,
-    "evidenceCutoff": "2026-11-27",
+    "entryCount": 4286,
+    "claimCount": 4288,
+    "evidenceCutoff": "2026-11-30",
     "model": null,
     "modelStatus": "Runtime model identifier not surfaced",
-    "summary": "Five flagged primary packages4351–4355, including April and September GHZ backfill with original first-public dates.",
+    "summary": "Two flagged primary proof packages4356/4357; narrow4336 to the primary nontrivial-divisor theorem.",
     "changes": [
-      "Add5 source-attributed provisional packages; no existing record assertion or flag changed."
+      "Add provisional4356/4357; correct4336 theorem scope, retaining provisional status."
     ],
-    "coverageNote": "Rolling21–27November plus supported backfill since20August and earlier first-public pins recovered from current papers. All14 mandatory/feed requests succeeded; recent arXiv metadata and targeted AI/model searches checked. Six prior metadata leads adjudicated: four qualifying results and two exclusions, plus one full-range GHZ package discovered from the partial-result paper. Full-text/historical/registry and Rule30 screening remain incomplete; continuous cutoff unchanged.",
+    "coverageNote": "Rolling24–30November plus supported gap/backfill since20August. Mandatory sources and seven arXiv recent metadata pages retrieved; targeted model/AI searches and selected primary revisions read. Full-text, historical, registry and Rule30 screening remain incomplete; collectionEnded does not advance. No complete-coverage claim is made.",
     "includeConfirmed": [],
     "includeFlagged": [
-      "4351",
-      "4352",
-      "4353",
-      "4354",
-      "4355"
+      "4356",
+      "4357"
     ],
     "provisionalIds": [
-      "4351",
-      "4352",
-      "4353",
-      "4354",
-      "4355"
+      "4336",
+      "4356",
+      "4357"
     ],
-    "existingRecordChanges": [],
+    "existingRecordChanges": [
+      {
+        "id": "4336",
+        "change": "The primary source reports a deterministic algorithm returning one nontrivial divisor of every composite integer N>=4 in worst-case O(exp(3(ln N)^(3/4))) bit operations. It also reports conditional p-minus-one-multiple order splitting and quadratic nonresidues for odd primes in exp(O(sqrt(ln p) ln ln p)) time. Complete factorization at the same bound is not asserted here.",
+        "furtherChecking": "Further checking: Audit number-theoretic lemmas, exponent-annihilation and bit complexity for the stated nontrivial-divisor theorem. Do not infer complete factorization at the same bound. Keep the supplied p-minus-one-multiple hypothesis of algSplit distinct from unconditional algFactor. Claimed completed Lean formalization remains unreleased; no independent replay or artifact execution here."
+      }
+    ],
     "recordDecisions": [
       {
-        "id": "4351",
+        "id": "4356",
         "disposition": "include_flagged",
-        "primary": "https://arxiv.org/html/2611.28771v1",
-        "reason": "Further checking: Independently verify global displacement, full connected isometry-group/centralizer calculations and all dimension exceptions. Compare novelty with the prior Xu-Deng counterexamples explicitly acknowledged by the paper; do not claim first disproof of the general conjecture. Clarify which construction and proof steps came from the model and whether any independent specialist review exists."
+        "primary": "https://arxiv.org/html/2611.32334v3",
+        "reason": "Further checking: Independently audit the shadow-boundary, mean-width and limiting-approximation argument and the standalone Lean statement/dependency closure. Formal checks are author-reported; no artifact was executed or independently replayed here. Confirm manuscript-to-formal correspondence and independent specialist review, especially across the November27 v3 revision. Preserve dimension3 and body-dependent homothety scale; do not claim the general-dimensional conjecture."
       },
       {
-        "id": "4352",
+        "id": "4357",
         "disposition": "include_flagged",
-        "primary": "https://arxiv.org/html/2611.27354v1",
-        "reason": "Further checking: Establish the exact mathematical AI contribution and model versions behind the broad acknowledgement. Independently review the cluster submartingale, finite-ball limits and treatment of explosion, and novelty relative to the authors' earlier informal claim. Author checking is not independent verification; absence of intended journal submission is not a correctness verdict."
-      },
-      {
-        "id": "4353",
-        "disposition": "include_flagged",
-        "primary": "https://arxiv.org/html/2611.26300v1",
-        "reason": "Further checking: Reconcile the April formal theorem and November human-readable interpretation, check exact edge-weight/matching definitions and the D>N restriction argument, and confirm statement correspondence and independent replay scope. Do not date the discovery to the November arXiv exposition or claim this partial range resolves the full conjecture. No downloaded proof was executed here."
-      },
-      {
-        "id": "4354",
-        "disposition": "include_flagged",
-        "primary": "https://arxiv.org/html/2611.32370v1",
-        "reason": "Further checking: Independently review novelty and formal-to-physics definitions for the new results. Preserve finite lattice, hopping-sign, interaction, real-state, gauge and local-time restrictions. The paper identifies unformalized phase extensions, density-identification steps and side remarks. Audit the public Lean dependency closure and theorem correspondence; source-reported kernel acceptance is not a local replay or independent human review. Clarify theorem-level AI roles."
-      },
-      {
-        "id": "4355",
-        "disposition": "include_flagged",
-        "primary": "https://github.com/rrajasek95/krenn-conjecture/blob/ae4d76b08a6d59c1f134de0b52bed2f44cb844b6/README.md",
-        "reason": "Further checking: Independently review the two-replica argument, novelty, exact source chronology and formal-to-physical graph correspondence. The upstream PR is still open and its challenge theorem remains a sorry stub referring to an external proof, not a proof in the challenge itself. The primary thread reports independent replays and Palomar comparison, but no artifact was replayed here and no human expert review is reported. Do not mistake November registration/porting for the September discovery."
+        "primary": "https://arxiv.org/html/2611.32872v1",
+        "reason": "Further checking: Independently verify the residual-extension induction, Hall injection/submodularity argument and dependence on OpenAI's reduction. Establish novelty of this distinct core proof and exact theorem-level human/model allocation; model versions are not surfaced. Author checking is not independent verification, and no formal artifact or independent specialist assessment of this manuscript was established. Do not count this as the first resolution or an audit of OpenAI's full formalization."
       }
     ],
     "quarantinedCandidates": [],
     "excludedCandidates": [
       {
-        "primary": "https://arxiv.org/abs/2611.30274v2",
-        "reason": "Exposition of the existing OpenAI local-smoothing proof, revised with Claude; no separately qualifying new bounded mathematical result established."
-      },
-      {
-        "primary": "https://arxiv.org/abs/2611.31318v1",
-        "reason": "Agent-security evaluation/measurement benchmark, not a qualifying new mathematical proof result."
+        "primary": "https://math.mit.edu/~drew/grh/",
+        "reason": "Already recorded RH verification; no new mathematical result package from unchanged verification page."
       }
     ],
-    "sourceRechecks": "Required Anthropic/Kato/Landis/Sendov14 and OpenAI history retrieved unchanged; recent provisional questions retained. Current review queue read, not fully adjudicated. Primary GHZ manuscript and updated official PR6627 distinguish partial April proof, full September proof and November registration.",
+    "sourceRechecks": "Mandatory Anthropic/Kato/Landis/Sendov14 and OpenAI history retrieved. Hadwiger v3 read; Seymour primary AI statement read; pinned Cogentic divisor theorem read. RH verification unchanged. Existing review queue is pending work, not completed review. Third-party issue anthropics/formal-math57 is not an authoritative correction. Other current tracker leads remain unadjudicated and are not counted as exclusions.",
     "artifactsExecuted": false
   },
-  "description": "4284 source-included, AI-coded, unreviewed."
+  "description": "4286 source-included, AI-coded, unreviewed."
 }

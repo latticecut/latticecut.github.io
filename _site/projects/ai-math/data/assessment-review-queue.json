@@ -1,6 +1,6 @@
 {
   "version": "1.2.0",
-  "assessedAt": "2026-11-27",
+  "assessedAt": "2026-11-30",
   "samplingWeek": 2969,
   "status": "pending selective review; not completed verification",
   "items": [
@@ -34126,6 +34126,16 @@
       ]
     },
     {
+      "id": "4356",
+      "category": "Superhuman",
+      "confidence": "high",
+      "placement": "best-estimate",
+      "priority": 1,
+      "reasons": [
+        "Apparent breakthrough: check human comparator, novelty, proof scope and AI contribution"
+      ]
+    },
+    {
       "id": "gpt5-science-2025:erdos-848",
       "category": "Superhuman",
       "confidence": "high",
@@ -43368,6 +43378,16 @@
     },
     {
       "id": "4354",
+      "category": "Difficult",
+      "confidence": "medium",
+      "placement": "best-estimate",
+      "priority": 3,
+      "reasons": [
+        "Possible breakthrough / disputed difficulty"
+      ]
+    },
+    {
+      "id": "4357",
       "category": "Difficult",
       "confidence": "medium",
       "placement": "best-estimate",
