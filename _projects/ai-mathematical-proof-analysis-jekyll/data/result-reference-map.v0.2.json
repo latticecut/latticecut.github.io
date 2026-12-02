@@ -68334,5 +68334,161 @@
       "url": "https://arxiv.org/abs/2611.32872v1",
       "accessed": "2026-11-30"
     }
+  ],
+  "4358": [
+    {
+      "key": "Daily20261201_4358",
+      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices — pinned primary paper",
+      "url": "https://github.com/anthropics/formal-math/blob/44431b0b294e191241f480adc840c811fda1f44e/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "key": "Daily20261201_4358_role",
+      "title": "Official release, AI attribution and formalization limitations",
+      "url": "https://github.com/anthropics/formal-math/blob/44431b0b294e191241f480adc840c811fda1f44e/lattices/README.md",
+      "accessed": "2026-12-02"
+    },
+    {
+      "key": "Daily20261201_4358_formal",
+      "title": "Primary bounded formal statements, read as inert text",
+      "url": "https://github.com/anthropics/formal-math/blob/44431b0b294e191241f480adc840c811fda1f44e/lattices/PaperDefs/P01/Cases.lean",
+      "accessed": "2026-12-02"
+    },
+    {
+      "key": "Daily20261201_4358_first",
+      "title": "Dated first-public PR66",
+      "url": "https://github.com/anthropics/formal-math/pull/66",
+      "accessed": "2026-12-02"
+    },
+    {
+      "key": "Daily20261201_4358_departures",
+      "title": "Primary statement correspondence and time-model departures",
+      "url": "https://github.com/anthropics/formal-math/blob/44431b0b294e191241f480adc840c811fda1f44e/lattices/docs/departures.md",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "4359": [
+    {
+      "key": "Daily20261201_4359",
+      "title": "Approximate search SVP reduces to SIS and SIVP and, quantumly, to LWE and GapSVP — pinned primary paper",
+      "url": "https://github.com/anthropics/formal-math/blob/44431b0b294e191241f480adc840c811fda1f44e/lattices/papers/02-search-svp-to-sis-and-lwe.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "key": "Daily20261201_4359_role",
+      "title": "Official release, AI attribution and formalization limitations",
+      "url": "https://github.com/anthropics/formal-math/blob/44431b0b294e191241f480adc840c811fda1f44e/lattices/README.md",
+      "accessed": "2026-12-02"
+    },
+    {
+      "key": "Daily20261201_4359_formal",
+      "title": "Primary bounded formal statements, read as inert text",
+      "url": "https://github.com/anthropics/formal-math/blob/44431b0b294e191241f480adc840c811fda1f44e/lattices/PaperDefs/P02.lean",
+      "accessed": "2026-12-02"
+    },
+    {
+      "key": "Daily20261201_4359_first",
+      "title": "Dated first-public PR66",
+      "url": "https://github.com/anthropics/formal-math/pull/66",
+      "accessed": "2026-12-02"
+    },
+    {
+      "key": "Daily20261201_4359_departures",
+      "title": "Primary statement correspondence and time-model departures",
+      "url": "https://github.com/anthropics/formal-math/blob/44431b0b294e191241f480adc840c811fda1f44e/lattices/docs/departures.md",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "4360": [
+    {
+      "key": "Daily20261201_4360",
+      "title": "A converse of the dual attack, and a quantum equivalence of SIVP and LWE at small noise rates — pinned primary paper",
+      "url": "https://github.com/anthropics/formal-math/blob/44431b0b294e191241f480adc840c811fda1f44e/lattices/papers/03-converse-of-the-dual-attack.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "key": "Daily20261201_4360_role",
+      "title": "Official release, AI attribution and formalization limitations",
+      "url": "https://github.com/anthropics/formal-math/blob/44431b0b294e191241f480adc840c811fda1f44e/lattices/README.md",
+      "accessed": "2026-12-02"
+    },
+    {
+      "key": "Daily20261201_4360_formal",
+      "title": "Primary bounded formal statements, read as inert text",
+      "url": "https://github.com/anthropics/formal-math/blob/44431b0b294e191241f480adc840c811fda1f44e/lattices/PaperDefs/P03.lean",
+      "accessed": "2026-12-02"
+    },
+    {
+      "key": "Daily20261201_4360_first",
+      "title": "Dated first-public PR66",
+      "url": "https://github.com/anthropics/formal-math/pull/66",
+      "accessed": "2026-12-02"
+    },
+    {
+      "key": "Daily20261201_4360_departures",
+      "title": "Primary statement correspondence and time-model departures",
+      "url": "https://github.com/anthropics/formal-math/blob/44431b0b294e191241f480adc840c811fda1f44e/lattices/docs/departures.md",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "4361": [
+    {
+      "key": "Daily20261201_4361",
+      "title": "Public-key encryption from GapSVP within Õ(n), classically: an adaptive reduction to decision LWE in dimension kn with exponential modulus — pinned primary paper",
+      "url": "https://github.com/anthropics/formal-math/blob/44431b0b294e191241f480adc840c811fda1f44e/lattices/papers/04-pke-from-gapsvp-classical.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "key": "Daily20261201_4361_role",
+      "title": "Official release, AI attribution and formalization limitations",
+      "url": "https://github.com/anthropics/formal-math/blob/44431b0b294e191241f480adc840c811fda1f44e/lattices/README.md",
+      "accessed": "2026-12-02"
+    },
+    {
+      "key": "Daily20261201_4361_formal",
+      "title": "Primary bounded formal statements, read as inert text",
+      "url": "https://github.com/anthropics/formal-math/blob/44431b0b294e191241f480adc840c811fda1f44e/lattices/PaperDefs/P04.lean",
+      "accessed": "2026-12-02"
+    },
+    {
+      "key": "Daily20261201_4361_first",
+      "title": "Dated first-public PR66",
+      "url": "https://github.com/anthropics/formal-math/pull/66",
+      "accessed": "2026-12-02"
+    },
+    {
+      "key": "Daily20261201_4361_departures",
+      "title": "Primary statement correspondence and time-model departures",
+      "url": "https://github.com/anthropics/formal-math/blob/44431b0b294e191241f480adc840c811fda1f44e/lattices/docs/departures.md",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "4362": [
+    {
+      "key": "Daily20261201_4362",
+      "title": "Monochromatic or rainbow triangles in three dimensions — dated primary claim and provenance",
+      "url": "https://hexagonmath.org/2611.01120v1",
+      "accessed": "2026-12-02"
+    },
+    {
+      "key": "Daily20261201_4362_role",
+      "title": "Primary submitter provenance and version history",
+      "url": "https://hexagonmath.org/2611.01120",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "4363": [
+    {
+      "key": "Daily20261201_4363",
+      "title": "Differential transcendence of cubic and quartic polynomial series — dated primary claim and provenance",
+      "url": "https://hexagonmath.org/2611.01088v2",
+      "accessed": "2026-12-02"
+    },
+    {
+      "key": "Daily20261201_4363_role",
+      "title": "Primary submitter provenance and version history",
+      "url": "https://hexagonmath.org/2611.01088",
+      "accessed": "2026-12-02"
+    }
   ]
 }
