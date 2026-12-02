@@ -6,9 +6,9 @@
     "completionEnvelopeRuleVersion": "1.0.0",
     "legacyChallengePolicyVersion": "0.1.0 (legacy source-history fields only)",
     "classificationUnit": "mathematical result",
-    "corpusStatus": "4286 source-included, AI-coded, unreviewed",
+    "corpusStatus": "4292 source-included, AI-coded, unreviewed",
     "scope": "Source-included, AI-coded, unreviewed v0.2 result corpus with ten retained Full profiles and evidence-backed Minimal profiles for every other result.",
-    "sourceIncludedCount": 4286,
+    "sourceIncludedCount": 4292,
     "sourceIdAliases": {
       "25--1": "deletion-codes-2025:binary-two-deletion",
       "25--2": "alphaevolve-2025:matrix-4x4",
@@ -31,14 +31,14 @@
       "25--19": "human-ai-itp-2025:grover-retraction",
       "25--20": "extremal-descendant-2025:integrals"
     },
-    "recordCount": 4288,
+    "recordCount": 4294,
     "fullRecordCount": 10,
-    "minimalRecordCount": 4278,
-    "pendingTaxonomyCount": 3885,
+    "minimalRecordCount": 4284,
+    "pendingTaxonomyCount": 3891,
     "substantivelyCodedRecordCount": 403,
     "replayedHereCount": 0,
     "completionInvariantIncompleteCount": 180,
-    "ambiguousIncompleteCount": 4008,
+    "ambiguousIncompleteCount": 4014,
     "structurallyIncompleteCount": 0,
     "superhumanAssignedCount": 47,
     "superhumanReachableIncompleteCount": 24,
@@ -48,14 +48,14 @@
     "multiClaimSourceCount": 2,
     "unusedFutureOverlayCount": 0,
     "sourceCorpusCollectionEnded": "2026-08-20",
-    "sourceCorpusRefreshedThrough": "2026-11-30",
-    "sourceCoverageNote": "Rolling24–30November plus supported gap/backfill since20August. Mandatory sources and seven arXiv recent metadata pages retrieved; targeted model/AI searches and selected primary revisions read. Full-text, historical, registry and Rule30 screening remain incomplete; collectionEnded does not advance. No complete-coverage claim is made.",
+    "sourceCorpusRefreshedThrough": "2026-12-02",
+    "sourceCoverageNote": "Rolling25November–1December with spillover checks2December, plus supported gap/backfill since20August. Mandatory Anthropic/Kato/Landis/Sendov and Palomar/OpenAI/math metadata retrieved. Rule30 timed out; all four CS feed requests reset. Full-text, historical and registry screening remain incomplete; continuous collectionEnded is unchanged. Retrieval failures do not bear on independently pinned Anthropic packages.",
     "reviewedCorrectionSetId": "reviewed-source-corrections-2026-10-30",
     "reviewedCorrectionCount": 176,
     "sourceSnapshot": {
-      "scoredLedgerSha256": "316d8cba691d815d54a0830f46cbff1b0ceae8b5bb37281b0cfc3a563414d80f",
-      "referenceMapSha256": "b3c6df4f50702f2c477e7a218e55f5ce45b4d75faa097caef26ac6429cf6d4e1",
-      "analysisLogSha256": "8dd53530bda2b49a96dd64b9e759baf4c35dd1a353e435ecd60b5028a79d5aed"
+      "scoredLedgerSha256": "6ea4c9f10a628f82822577ab74ff264f8fbf9931671cde3fdd8c8ec275277630",
+      "referenceMapSha256": "f312ba70c20a4b07a3b37207ef721eba4a9fb73729f0fe279e7636ce1962913c",
+      "analysisLogSha256": "4d3c1df6ca30215ca8129c9ad78baccbda280b993331384319714667a12647a9"
     },
     "growthValidationBaseline": {
       "baselineId": "source-corpus-2026-08-15",
@@ -66,16 +66,16 @@
       "transitionId": "source-corpus-transition-2026-08-20-519"
     },
     "defaultLeadingIds": [
+      "4363",
+      "4362",
+      "4361",
+      "4360",
+      "4359",
+      "4358",
       "4357",
       "4356",
       "4355",
-      "4354",
-      "4353",
-      "4352",
-      "4351",
-      "4350",
-      "4349",
-      "4348"
+      "4354"
     ],
     "migrationBoundary": "Legacy 0.1.0 and policy 1.0.0 categories remain labelled source history; browse output uses policy 1.1.0 mathematical-history categories with assurance displayed separately.",
     "reviewBoundary": "All AI-assisted corpus codings remain unreviewed until the published two-human-coder release gate is completed."
@@ -1320312,6 +1320312,2130 @@
       "reviewStatus": "unreviewed",
       "reviewer": "unknown",
       "notes": "Further checking: Independently verify the residual-extension induction, Hall injection/submodularity argument and dependence on OpenAI's reduction. Establish novelty of this distinct core proof and exact theorem-level human/model allocation; model versions are not surfaced. Author checking is not independent verification, and no formal artifact or independent specialist assessment of this manuscript was established. Do not count this as the first resolution or an audit of OpenAI's full formalization."
+    }
+  },
+  "4358": {
+    "schemaVersion": "0.2.0",
+    "profile": "minimal",
+    "taxonomyVersion": "0.2.0",
+    "recordRevision": 2,
+    "recordType": "result",
+    "resultId": "result-4358",
+    "sourceIncludedId": "4358",
+    "claim": "The authors report: The primary release reports quasi-polynomial quantum algorithms for specified integral and module-lattice problems. A displayed bounded case solves search Module-LWE for fixed rank, sufficiently large power-of-two cyclotomic degree, admissible moduli and almost all square matrices, in time 2^(O(rank^8 log^2 n)). The result is asymptotic, not a practical attack on current ML-KEM or ML-DSA parameters.",
+    "sources": [
+      {
+        "sourceId": "Daily20261201_4358",
+        "sourceType": "repository",
+        "role": "Primary result and challenge-context evidence",
+        "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices — pinned primary paper",
+        "url": "https://github.com/anthropics/formal-math/blob/44431b0b294e191241f480adc840c811fda1f44e/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+        "accessed": "2026-12-02",
+        "evidenceRelation": "primary_source"
+      },
+      {
+        "sourceId": "Daily20261201_4358_role",
+        "sourceType": "repository",
+        "role": "Supporting or independent evidence",
+        "title": "Official release, AI attribution and formalization limitations",
+        "url": "https://github.com/anthropics/formal-math/blob/44431b0b294e191241f480adc840c811fda1f44e/lattices/README.md",
+        "accessed": "2026-12-02",
+        "evidenceRelation": "secondary_source"
+      },
+      {
+        "sourceId": "Daily20261201_4358_formal",
+        "sourceType": "repository",
+        "role": "Supporting or independent evidence",
+        "title": "Primary bounded formal statements, read as inert text",
+        "url": "https://github.com/anthropics/formal-math/blob/44431b0b294e191241f480adc840c811fda1f44e/lattices/PaperDefs/P01/Cases.lean",
+        "accessed": "2026-12-02",
+        "evidenceRelation": "secondary_source"
+      },
+      {
+        "sourceId": "Daily20261201_4358_first",
+        "sourceType": "repository",
+        "role": "Supporting or independent evidence",
+        "title": "Dated first-public PR66",
+        "url": "https://github.com/anthropics/formal-math/pull/66",
+        "accessed": "2026-12-02",
+        "evidenceRelation": "secondary_source"
+      },
+      {
+        "sourceId": "Daily20261201_4358_departures",
+        "sourceType": "repository",
+        "role": "Supporting or independent evidence",
+        "title": "Primary statement correspondence and time-model departures",
+        "url": "https://github.com/anthropics/formal-math/blob/44431b0b294e191241f480adc840c811fda1f44e/lattices/docs/departures.md",
+        "accessed": "2026-12-02",
+        "evidenceRelation": "secondary_source"
+      }
+    ],
+    "facets": {
+      "mathematics": {
+        "status": "unclassified",
+        "rationale": "The supplied MSC path (68) does not reach a supported M3 code; the former shallow assignment is unpublished until claim-level classification is completed.",
+        "evidenceSourceIds": [
+          "Daily20261201_4358",
+          "Daily20261201_4358_role",
+          "Daily20261201_4358_formal",
+          "Daily20261201_4358_first",
+          "Daily20261201_4358_departures"
+        ],
+        "confidence": "unknown"
+      },
+      "resultApproach": {
+        "r1ContributionFamily": {
+          "status": "coded",
+          "conceptId": "R1-MATHEMATICAL-RESULT",
+          "rationale": "This record contributes a mathematical result whose canonical claim is: The authors report: The primary release reports quasi-polynomial quantum algorithms for specified integral and module-lattice problems. A displayed bounded case solves search Module-LWE for fixed rank, sufficiently large power-of-two cyclotomic degree, admissible moduli and almost all square matrices, in time 2^(O(rank^8 log^2 n)). The result is asymptotic, not a practical attack on current ML-KEM or ML-DSA parameters.",
+          "evidenceSourceIds": [
+            "Daily20261201_4358",
+            "Daily20261201_4358_role",
+            "Daily20261201_4358_formal",
+            "Daily20261201_4358_first",
+            "Daily20261201_4358_departures"
+          ],
+          "confidence": "low"
+        },
+        "r2Outcome": {
+          "status": "coded",
+          "polarity": "settled_yes",
+          "completeness": "settled",
+          "rationale": "The evidence supports an affirmative settlement of the bounded anchor claim. The primary release reports quasi-polynomial quantum algorithms for specified integral and module-lattice problems. A displayed bounded case solves search Module-LWE for fixed rank, sufficiently large power-of-two cyclotomic degree, admissible moduli and almost all square matrices, in time 2^(O(rank^8 log^2 n)). The result is asymptotic, not a practical attack on current ML-KEM or ML-DSA parameters.",
+          "evidenceSourceIds": [
+            "Daily20261201_4358",
+            "Daily20261201_4358_role",
+            "Daily20261201_4358_formal",
+            "Daily20261201_4358_first",
+            "Daily20261201_4358_departures"
+          ],
+          "confidence": "low"
+        },
+        "r3ArgumentForms": {
+          "status": "coded",
+          "primaryConceptId": "R3-DIRECT-PROOF",
+          "additionalConceptIds": [],
+          "rationale": "The material argument forms are supported as follows: The primary release reports quasi-polynomial quantum algorithms for specified integral and module-lattice problems. A displayed bounded case solves search Module-LWE for fixed rank, sufficiently large power-of-two cyclotomic degree, admissible moduli and almost all square matrices, in time 2^(O(rank^8 log^2 n)). The result is asymptotic, not a practical attack on current ML-KEM or ML-DSA parameters.",
+          "evidenceSourceIds": [
+            "Daily20261201_4358",
+            "Daily20261201_4358_role",
+            "Daily20261201_4358_formal",
+            "Daily20261201_4358_first",
+            "Daily20261201_4358_departures"
+          ],
+          "confidence": "low"
+        },
+        "r4SpecialistTechniques": {
+          "status": "not_reported",
+          "rationale": "The Minimal coding pass did not promote a specialist technique into the controlled R4 registry.",
+          "evidenceSourceIds": [
+            "Daily20261201_4358",
+            "Daily20261201_4358_role",
+            "Daily20261201_4358_formal",
+            "Daily20261201_4358_first",
+            "Daily20261201_4358_departures"
+          ],
+          "confidence": "unknown"
+        }
+      },
+      "production": {
+        "p1HumanMachineMode": {
+          "status": "coded",
+          "conceptId": "P1-HUMAN-LED-AI-ASSISTED",
+          "rationale": "The official Anthropic README says an internal research Claude model discovered the results and AI models wrote the formalization. It does not surface the exact model version or a full theorem-level human/model allocation. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led.",
+          "evidenceSourceIds": [
+            "Daily20261201_4358",
+            "Daily20261201_4358_role",
+            "Daily20261201_4358_formal",
+            "Daily20261201_4358_first",
+            "Daily20261201_4358_departures"
+          ],
+          "confidence": "medium",
+          "sourceClaimed": false
+        },
+        "stageTable": [
+          {
+            "stage": "generation",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261201_4358",
+              "Daily20261201_4358_role",
+              "Daily20261201_4358_formal",
+              "Daily20261201_4358_first",
+              "Daily20261201_4358_departures"
+            ]
+          },
+          {
+            "stage": "checking",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261201_4358",
+              "Daily20261201_4358_role",
+              "Daily20261201_4358_formal",
+              "Daily20261201_4358_first",
+              "Daily20261201_4358_departures"
+            ]
+          },
+          {
+            "stage": "write_up",
+            "humanOperations": [
+              "Writing or editorial work described in the production evidence"
+            ],
+            "machineOperations": "not_reported",
+            "reconstructible": true,
+            "evidenceSourceIds": [
+              "Daily20261201_4358",
+              "Daily20261201_4358_role",
+              "Daily20261201_4358_formal",
+              "Daily20261201_4358_first",
+              "Daily20261201_4358_departures"
+            ]
+          }
+        ],
+        "p2ReasoningRepresentation": {
+          "status": "coded",
+          "conceptId": "P2-MIXED-OR-NOT-REPORTED",
+          "rationale": "The official Anthropic README says an internal research Claude model discovered the results and AI models wrote the formalization. It does not surface the exact model version or a full theorem-level human/model allocation.",
+          "evidenceSourceIds": [
+            "Daily20261201_4358",
+            "Daily20261201_4358_role",
+            "Daily20261201_4358_formal",
+            "Daily20261201_4358_first",
+            "Daily20261201_4358_departures"
+          ],
+          "confidence": "medium"
+        },
+        "p3ArchitectureFamily": {
+          "status": "not_reported",
+          "rationale": "The source material does not support a stable architecture-family assignment.",
+          "evidenceSourceIds": [
+            "Daily20261201_4358",
+            "Daily20261201_4358_role",
+            "Daily20261201_4358_formal",
+            "Daily20261201_4358_first",
+            "Daily20261201_4358_departures"
+          ],
+          "confidence": "unknown"
+        },
+        "p4ArchitectureFeatures": {
+          "status": "not_reported",
+          "rationale": "No controlled P4 feature is established by the Minimal source pack.",
+          "evidenceSourceIds": [
+            "Daily20261201_4358",
+            "Daily20261201_4358_role",
+            "Daily20261201_4358_formal",
+            "Daily20261201_4358_first",
+            "Daily20261201_4358_departures"
+          ],
+          "confidence": "unknown"
+        }
+      }
+    },
+    "verification": {
+      "status": "unknown",
+      "events": [],
+      "replayedHere": false,
+      "rationale": "Further checking: Audit the quantum machine, lattice and distribution definitions, all rank/degree/modulus/noise restrictions and average-case success quantifiers. Check manuscript-to-formal correspondence and departures in time, subroutines and explicit thresholds. Independently assess novelty and the algorithm; no downloaded artifact was executed or replayed here. Exact Claude version and theorem-level human/model allocation are not surfaced. Do not infer a practical break of deployed standards. The publisher reports formal checking; this automation has not independently audited definitions or replayed proofs."
+    },
+    "challengeContext": {
+      "policyVersion": "1.1.0",
+      "anchorClaim": "The authors report: The primary release reports quasi-polynomial quantum algorithms for specified integral and module-lattice problems. A displayed bounded case solves search Module-LWE for fixed rank, sufficiently large power-of-two cyclotomic degree, admissible moduli and almost all square matrices, in time 2^(O(rank^8 log^2 n)). The result is asymptotic, not a practical attack on current ML-KEM or ML-DSA parameters.",
+      "significance": {
+        "status": "not_reported",
+        "rationale": "The source pack does not contain a separate exercise, minor, or publishable significance assessment.",
+        "evidenceSourceIds": [
+          "Daily20261201_4358",
+          "Daily20261201_4358_role",
+          "Daily20261201_4358_formal",
+          "Daily20261201_4358_first",
+          "Daily20261201_4358_departures"
+        ],
+        "confidence": "unknown"
+      },
+      "inputs": {
+        "priorTarget": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261201_4358",
+            "Daily20261201_4358_role",
+            "Daily20261201_4358_formal",
+            "Daily20261201_4358_first",
+            "Daily20261201_4358_departures"
+          ]
+        },
+        "advance": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261201_4358",
+            "Daily20261201_4358_role",
+            "Daily20261201_4358_formal",
+            "Daily20261201_4358_first",
+            "Daily20261201_4358_departures"
+          ]
+        },
+        "scope": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261201_4358",
+            "Daily20261201_4358_role",
+            "Daily20261201_4358_formal",
+            "Daily20261201_4358_first",
+            "Daily20261201_4358_departures"
+          ]
+        },
+        "resistance": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261201_4358",
+            "Daily20261201_4358_role",
+            "Daily20261201_4358_formal",
+            "Daily20261201_4358_first",
+            "Daily20261201_4358_departures"
+          ]
+        }
+      },
+      "framingDate": {
+        "status": "not_reported",
+        "rationale": "Official public PR66 opened30November2026 22:42:22UTC and merged22:47:30UTC; commit timestamps alone are not first-public evidence.",
+        "evidenceSourceIds": [
+          "Daily20261201_4358",
+          "Daily20261201_4358_role",
+          "Daily20261201_4358_formal",
+          "Daily20261201_4358_first",
+          "Daily20261201_4358_departures"
+        ]
+      },
+      "solutionDate": {
+        "status": "coded",
+        "value": "2026",
+        "precision": "year",
+        "rationale": "The source ledger records the first solution report.",
+        "evidenceSourceIds": [
+          "Daily20261201_4358",
+          "Daily20261201_4358_role",
+          "Daily20261201_4358_formal",
+          "Daily20261201_4358_first",
+          "Daily20261201_4358_departures"
+        ]
+      },
+      "provisional": true,
+      "superhumanEvidence": {
+        "exactTargetCorrespondence": {
+          "value": "unknown",
+          "rationale": "Target correspondence has not been independently confirmed in the unreviewed v0.2 coding pass.",
+          "evidenceSourceIds": [
+            "Daily20261201_4358",
+            "Daily20261201_4358_role",
+            "Daily20261201_4358_formal",
+            "Daily20261201_4358_first",
+            "Daily20261201_4358_departures"
+          ]
+        },
+        "substantivePriorAttempts": {
+          "value": "unknown",
+          "rationale": "The resistance judgment does not yet supply a second-coder-confirmed count of independent prior attempts.",
+          "evidenceSourceIds": [
+            "Daily20261201_4358",
+            "Daily20261201_4358_role",
+            "Daily20261201_4358_formal",
+            "Daily20261201_4358_first",
+            "Daily20261201_4358_departures"
+          ]
+        }
+      },
+      "derived": {
+        "score": "unknown",
+        "baseCategory": "incomplete",
+        "category": "incomplete",
+        "elapsedYears": "not_reported",
+        "superhumanEligible": false,
+        "qualifyingVerificationEventIds": [],
+        "completionEnvelope": {
+          "policyVersion": "1.1.0",
+          "ruleVersion": "1.0.0",
+          "missingInputs": [
+            "priorTarget",
+            "advance",
+            "scope",
+            "resistance"
+          ],
+          "scoreRange": {
+            "minimum": 0,
+            "maximum": 5
+          },
+          "possibleBaseCategories": [
+            "Expected",
+            "Difficult"
+          ],
+          "possibleFinalCategories": [
+            "Expected",
+            "Difficult"
+          ],
+          "resolution": "ambiguous",
+          "completionInvariantCategory": null
+        }
+      }
+    },
+    "coding": {
+      "coder": "Mathematics Progress v0.2 corpus coding",
+      "assignmentDate": "2026-12-02",
+      "confidence": "low",
+      "rationale": "Dated primary bounded result and direct AI attribution; verification, novelty and correspondence remain flagged.",
+      "reviewStatus": "unreviewed",
+      "reviewer": "unknown",
+      "notes": "Further checking: Audit the quantum machine, lattice and distribution definitions, all rank/degree/modulus/noise restrictions and average-case success quantifiers. Check manuscript-to-formal correspondence and departures in time, subroutines and explicit thresholds. Independently assess novelty and the algorithm; no downloaded artifact was executed or replayed here. Exact Claude version and theorem-level human/model allocation are not surfaced. Do not infer a practical break of deployed standards. Migration provenance: the source-layer P1 attribution was P1-AI-LED; the published P1 assignment was conservatively downgraded because the decisive generation stage is not reconstructible."
+    }
+  },
+  "4359": {
+    "schemaVersion": "0.2.0",
+    "profile": "minimal",
+    "taxonomyVersion": "0.2.0",
+    "recordRevision": 2,
+    "recordType": "result",
+    "resultId": "result-4359",
+    "sourceIncludedId": "4359",
+    "claim": "The authors report: The primary release reports classical reductions from worst-case approximate search SVP and rank-one-lower CVP to SIS, with roughly beta sqrt(n) loss up to logarithms under the stated modulus/success hypotheses, and quantum reductions from search SVP to LWE and GapSVP under explicit parameters. This is a reduction theorem, not an unconditional proof that these problems are hard.",
+    "sources": [
+      {
+        "sourceId": "Daily20261201_4359",
+        "sourceType": "repository",
+        "role": "Primary result and challenge-context evidence",
+        "title": "Approximate search SVP reduces to SIS and SIVP and, quantumly, to LWE and GapSVP — pinned primary paper",
+        "url": "https://github.com/anthropics/formal-math/blob/44431b0b294e191241f480adc840c811fda1f44e/lattices/papers/02-search-svp-to-sis-and-lwe.pdf",
+        "accessed": "2026-12-02",
+        "evidenceRelation": "primary_source"
+      },
+      {
+        "sourceId": "Daily20261201_4359_role",
+        "sourceType": "repository",
+        "role": "Supporting or independent evidence",
+        "title": "Official release, AI attribution and formalization limitations",
+        "url": "https://github.com/anthropics/formal-math/blob/44431b0b294e191241f480adc840c811fda1f44e/lattices/README.md",
+        "accessed": "2026-12-02",
+        "evidenceRelation": "secondary_source"
+      },
+      {
+        "sourceId": "Daily20261201_4359_formal",
+        "sourceType": "repository",
+        "role": "Supporting or independent evidence",
+        "title": "Primary bounded formal statements, read as inert text",
+        "url": "https://github.com/anthropics/formal-math/blob/44431b0b294e191241f480adc840c811fda1f44e/lattices/PaperDefs/P02.lean",
+        "accessed": "2026-12-02",
+        "evidenceRelation": "secondary_source"
+      },
+      {
+        "sourceId": "Daily20261201_4359_first",
+        "sourceType": "repository",
+        "role": "Supporting or independent evidence",
+        "title": "Dated first-public PR66",
+        "url": "https://github.com/anthropics/formal-math/pull/66",
+        "accessed": "2026-12-02",
+        "evidenceRelation": "secondary_source"
+      },
+      {
+        "sourceId": "Daily20261201_4359_departures",
+        "sourceType": "repository",
+        "role": "Supporting or independent evidence",
+        "title": "Primary statement correspondence and time-model departures",
+        "url": "https://github.com/anthropics/formal-math/blob/44431b0b294e191241f480adc840c811fda1f44e/lattices/docs/departures.md",
+        "accessed": "2026-12-02",
+        "evidenceRelation": "secondary_source"
+      }
+    ],
+    "facets": {
+      "mathematics": {
+        "status": "unclassified",
+        "rationale": "The supplied MSC path (68) does not reach a supported M3 code; the former shallow assignment is unpublished until claim-level classification is completed.",
+        "evidenceSourceIds": [
+          "Daily20261201_4359",
+          "Daily20261201_4359_role",
+          "Daily20261201_4359_formal",
+          "Daily20261201_4359_first",
+          "Daily20261201_4359_departures"
+        ],
+        "confidence": "unknown"
+      },
+      "resultApproach": {
+        "r1ContributionFamily": {
+          "status": "coded",
+          "conceptId": "R1-MATHEMATICAL-RESULT",
+          "rationale": "This record contributes a mathematical result whose canonical claim is: The authors report: The primary release reports classical reductions from worst-case approximate search SVP and rank-one-lower CVP to SIS, with roughly beta sqrt(n) loss up to logarithms under the stated modulus/success hypotheses, and quantum reductions from search SVP to LWE and GapSVP under explicit parameters. This is a reduction theorem, not an unconditional proof that these problems are hard.",
+          "evidenceSourceIds": [
+            "Daily20261201_4359",
+            "Daily20261201_4359_role",
+            "Daily20261201_4359_formal",
+            "Daily20261201_4359_first",
+            "Daily20261201_4359_departures"
+          ],
+          "confidence": "low"
+        },
+        "r2Outcome": {
+          "status": "coded",
+          "polarity": "settled_yes",
+          "completeness": "settled",
+          "rationale": "The evidence supports an affirmative settlement of the bounded anchor claim. The primary release reports classical reductions from worst-case approximate search SVP and rank-one-lower CVP to SIS, with roughly beta sqrt(n) loss up to logarithms under the stated modulus/success hypotheses, and quantum reductions from search SVP to LWE and GapSVP under explicit parameters. This is a reduction theorem, not an unconditional proof that these problems are hard.",
+          "evidenceSourceIds": [
+            "Daily20261201_4359",
+            "Daily20261201_4359_role",
+            "Daily20261201_4359_formal",
+            "Daily20261201_4359_first",
+            "Daily20261201_4359_departures"
+          ],
+          "confidence": "low"
+        },
+        "r3ArgumentForms": {
+          "status": "coded",
+          "primaryConceptId": "R3-DIRECT-PROOF",
+          "additionalConceptIds": [],
+          "rationale": "The material argument forms are supported as follows: The primary release reports classical reductions from worst-case approximate search SVP and rank-one-lower CVP to SIS, with roughly beta sqrt(n) loss up to logarithms under the stated modulus/success hypotheses, and quantum reductions from search SVP to LWE and GapSVP under explicit parameters. This is a reduction theorem, not an unconditional proof that these problems are hard.",
+          "evidenceSourceIds": [
+            "Daily20261201_4359",
+            "Daily20261201_4359_role",
+            "Daily20261201_4359_formal",
+            "Daily20261201_4359_first",
+            "Daily20261201_4359_departures"
+          ],
+          "confidence": "low"
+        },
+        "r4SpecialistTechniques": {
+          "status": "not_reported",
+          "rationale": "The Minimal coding pass did not promote a specialist technique into the controlled R4 registry.",
+          "evidenceSourceIds": [
+            "Daily20261201_4359",
+            "Daily20261201_4359_role",
+            "Daily20261201_4359_formal",
+            "Daily20261201_4359_first",
+            "Daily20261201_4359_departures"
+          ],
+          "confidence": "unknown"
+        }
+      },
+      "production": {
+        "p1HumanMachineMode": {
+          "status": "coded",
+          "conceptId": "P1-HUMAN-LED-AI-ASSISTED",
+          "rationale": "The official Anthropic README says an internal research Claude model discovered the results and AI models wrote the formalization. It does not surface the exact model version or a full theorem-level human/model allocation. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led.",
+          "evidenceSourceIds": [
+            "Daily20261201_4359",
+            "Daily20261201_4359_role",
+            "Daily20261201_4359_formal",
+            "Daily20261201_4359_first",
+            "Daily20261201_4359_departures"
+          ],
+          "confidence": "medium",
+          "sourceClaimed": false
+        },
+        "stageTable": [
+          {
+            "stage": "generation",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261201_4359",
+              "Daily20261201_4359_role",
+              "Daily20261201_4359_formal",
+              "Daily20261201_4359_first",
+              "Daily20261201_4359_departures"
+            ]
+          },
+          {
+            "stage": "checking",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261201_4359",
+              "Daily20261201_4359_role",
+              "Daily20261201_4359_formal",
+              "Daily20261201_4359_first",
+              "Daily20261201_4359_departures"
+            ]
+          },
+          {
+            "stage": "write_up",
+            "humanOperations": [
+              "Writing or editorial work described in the production evidence"
+            ],
+            "machineOperations": "not_reported",
+            "reconstructible": true,
+            "evidenceSourceIds": [
+              "Daily20261201_4359",
+              "Daily20261201_4359_role",
+              "Daily20261201_4359_formal",
+              "Daily20261201_4359_first",
+              "Daily20261201_4359_departures"
+            ]
+          }
+        ],
+        "p2ReasoningRepresentation": {
+          "status": "coded",
+          "conceptId": "P2-MIXED-OR-NOT-REPORTED",
+          "rationale": "The official Anthropic README says an internal research Claude model discovered the results and AI models wrote the formalization. It does not surface the exact model version or a full theorem-level human/model allocation.",
+          "evidenceSourceIds": [
+            "Daily20261201_4359",
+            "Daily20261201_4359_role",
+            "Daily20261201_4359_formal",
+            "Daily20261201_4359_first",
+            "Daily20261201_4359_departures"
+          ],
+          "confidence": "medium"
+        },
+        "p3ArchitectureFamily": {
+          "status": "not_reported",
+          "rationale": "The source material does not support a stable architecture-family assignment.",
+          "evidenceSourceIds": [
+            "Daily20261201_4359",
+            "Daily20261201_4359_role",
+            "Daily20261201_4359_formal",
+            "Daily20261201_4359_first",
+            "Daily20261201_4359_departures"
+          ],
+          "confidence": "unknown"
+        },
+        "p4ArchitectureFeatures": {
+          "status": "not_reported",
+          "rationale": "No controlled P4 feature is established by the Minimal source pack.",
+          "evidenceSourceIds": [
+            "Daily20261201_4359",
+            "Daily20261201_4359_role",
+            "Daily20261201_4359_formal",
+            "Daily20261201_4359_first",
+            "Daily20261201_4359_departures"
+          ],
+          "confidence": "unknown"
+        }
+      }
+    },
+    "verification": {
+      "status": "unknown",
+      "events": [],
+      "replayedHere": false,
+      "rationale": "Further checking: Audit the filtration-by-minima, smoothing and oracle reductions, approximation factors, success/rank/modulus hypotheses and classical-versus-quantum scope. Verify novelty and correspondence of machine/circuit statements to the paper; no independent replay or downloaded artifact execution here. Exact Claude version and human/model allocation remain unspecified. Do not turn conditional hardness implications into proven cryptographic security. The publisher reports formal checking; this automation has not independently audited definitions or replayed proofs."
+    },
+    "challengeContext": {
+      "policyVersion": "1.1.0",
+      "anchorClaim": "The authors report: The primary release reports classical reductions from worst-case approximate search SVP and rank-one-lower CVP to SIS, with roughly beta sqrt(n) loss up to logarithms under the stated modulus/success hypotheses, and quantum reductions from search SVP to LWE and GapSVP under explicit parameters. This is a reduction theorem, not an unconditional proof that these problems are hard.",
+      "significance": {
+        "status": "not_reported",
+        "rationale": "The source pack does not contain a separate exercise, minor, or publishable significance assessment.",
+        "evidenceSourceIds": [
+          "Daily20261201_4359",
+          "Daily20261201_4359_role",
+          "Daily20261201_4359_formal",
+          "Daily20261201_4359_first",
+          "Daily20261201_4359_departures"
+        ],
+        "confidence": "unknown"
+      },
+      "inputs": {
+        "priorTarget": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261201_4359",
+            "Daily20261201_4359_role",
+            "Daily20261201_4359_formal",
+            "Daily20261201_4359_first",
+            "Daily20261201_4359_departures"
+          ]
+        },
+        "advance": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261201_4359",
+            "Daily20261201_4359_role",
+            "Daily20261201_4359_formal",
+            "Daily20261201_4359_first",
+            "Daily20261201_4359_departures"
+          ]
+        },
+        "scope": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261201_4359",
+            "Daily20261201_4359_role",
+            "Daily20261201_4359_formal",
+            "Daily20261201_4359_first",
+            "Daily20261201_4359_departures"
+          ]
+        },
+        "resistance": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261201_4359",
+            "Daily20261201_4359_role",
+            "Daily20261201_4359_formal",
+            "Daily20261201_4359_first",
+            "Daily20261201_4359_departures"
+          ]
+        }
+      },
+      "framingDate": {
+        "status": "not_reported",
+        "rationale": "Official public PR66 opened30November2026 22:42:22UTC and merged22:47:30UTC; commit timestamps alone are not first-public evidence.",
+        "evidenceSourceIds": [
+          "Daily20261201_4359",
+          "Daily20261201_4359_role",
+          "Daily20261201_4359_formal",
+          "Daily20261201_4359_first",
+          "Daily20261201_4359_departures"
+        ]
+      },
+      "solutionDate": {
+        "status": "coded",
+        "value": "2026",
+        "precision": "year",
+        "rationale": "The source ledger records the first solution report.",
+        "evidenceSourceIds": [
+          "Daily20261201_4359",
+          "Daily20261201_4359_role",
+          "Daily20261201_4359_formal",
+          "Daily20261201_4359_first",
+          "Daily20261201_4359_departures"
+        ]
+      },
+      "provisional": true,
+      "superhumanEvidence": {
+        "exactTargetCorrespondence": {
+          "value": "unknown",
+          "rationale": "Target correspondence has not been independently confirmed in the unreviewed v0.2 coding pass.",
+          "evidenceSourceIds": [
+            "Daily20261201_4359",
+            "Daily20261201_4359_role",
+            "Daily20261201_4359_formal",
+            "Daily20261201_4359_first",
+            "Daily20261201_4359_departures"
+          ]
+        },
+        "substantivePriorAttempts": {
+          "value": "unknown",
+          "rationale": "The resistance judgment does not yet supply a second-coder-confirmed count of independent prior attempts.",
+          "evidenceSourceIds": [
+            "Daily20261201_4359",
+            "Daily20261201_4359_role",
+            "Daily20261201_4359_formal",
+            "Daily20261201_4359_first",
+            "Daily20261201_4359_departures"
+          ]
+        }
+      },
+      "derived": {
+        "score": "unknown",
+        "baseCategory": "incomplete",
+        "category": "incomplete",
+        "elapsedYears": "not_reported",
+        "superhumanEligible": false,
+        "qualifyingVerificationEventIds": [],
+        "completionEnvelope": {
+          "policyVersion": "1.1.0",
+          "ruleVersion": "1.0.0",
+          "missingInputs": [
+            "priorTarget",
+            "advance",
+            "scope",
+            "resistance"
+          ],
+          "scoreRange": {
+            "minimum": 0,
+            "maximum": 5
+          },
+          "possibleBaseCategories": [
+            "Expected",
+            "Difficult"
+          ],
+          "possibleFinalCategories": [
+            "Expected",
+            "Difficult"
+          ],
+          "resolution": "ambiguous",
+          "completionInvariantCategory": null
+        }
+      }
+    },
+    "coding": {
+      "coder": "Mathematics Progress v0.2 corpus coding",
+      "assignmentDate": "2026-12-02",
+      "confidence": "low",
+      "rationale": "Dated primary bounded result and direct AI attribution; verification, novelty and correspondence remain flagged.",
+      "reviewStatus": "unreviewed",
+      "reviewer": "unknown",
+      "notes": "Further checking: Audit the filtration-by-minima, smoothing and oracle reductions, approximation factors, success/rank/modulus hypotheses and classical-versus-quantum scope. Verify novelty and correspondence of machine/circuit statements to the paper; no independent replay or downloaded artifact execution here. Exact Claude version and human/model allocation remain unspecified. Do not turn conditional hardness implications into proven cryptographic security. Migration provenance: the source-layer P1 attribution was P1-AI-LED; the published P1 assignment was conservatively downgraded because the decisive generation stage is not reconstructible."
+    }
+  },
+  "4360": {
+    "schemaVersion": "0.2.0",
+    "profile": "minimal",
+    "taxonomyVersion": "0.2.0",
+    "recordRevision": 2,
+    "recordType": "result",
+    "resultId": "result-4360",
+    "sourceIncludedId": "4360",
+    "claim": "The authors report: The primary release reports a quantum procedure extracting a short nonzero dual-lattice vector from a circuit distinguishing Gaussian noise modulo a lattice from uniform, with norm roughly sqrt(n)/tau up to logarithms. It derives SIVP-to-LWE reductions and a small-noise quantum equivalence under stated rank/modulus/noise hypotheses. The distinguishers do not have quantum advice; this is not a new practical attack on unstructured-lattice encryption.",
+    "sources": [
+      {
+        "sourceId": "Daily20261201_4360",
+        "sourceType": "repository",
+        "role": "Primary result and challenge-context evidence",
+        "title": "A converse of the dual attack, and a quantum equivalence of SIVP and LWE at small noise rates — pinned primary paper",
+        "url": "https://github.com/anthropics/formal-math/blob/44431b0b294e191241f480adc840c811fda1f44e/lattices/papers/03-converse-of-the-dual-attack.pdf",
+        "accessed": "2026-12-02",
+        "evidenceRelation": "primary_source"
+      },
+      {
+        "sourceId": "Daily20261201_4360_role",
+        "sourceType": "repository",
+        "role": "Supporting or independent evidence",
+        "title": "Official release, AI attribution and formalization limitations",
+        "url": "https://github.com/anthropics/formal-math/blob/44431b0b294e191241f480adc840c811fda1f44e/lattices/README.md",
+        "accessed": "2026-12-02",
+        "evidenceRelation": "secondary_source"
+      },
+      {
+        "sourceId": "Daily20261201_4360_formal",
+        "sourceType": "repository",
+        "role": "Supporting or independent evidence",
+        "title": "Primary bounded formal statements, read as inert text",
+        "url": "https://github.com/anthropics/formal-math/blob/44431b0b294e191241f480adc840c811fda1f44e/lattices/PaperDefs/P03.lean",
+        "accessed": "2026-12-02",
+        "evidenceRelation": "secondary_source"
+      },
+      {
+        "sourceId": "Daily20261201_4360_first",
+        "sourceType": "repository",
+        "role": "Supporting or independent evidence",
+        "title": "Dated first-public PR66",
+        "url": "https://github.com/anthropics/formal-math/pull/66",
+        "accessed": "2026-12-02",
+        "evidenceRelation": "secondary_source"
+      },
+      {
+        "sourceId": "Daily20261201_4360_departures",
+        "sourceType": "repository",
+        "role": "Supporting or independent evidence",
+        "title": "Primary statement correspondence and time-model departures",
+        "url": "https://github.com/anthropics/formal-math/blob/44431b0b294e191241f480adc840c811fda1f44e/lattices/docs/departures.md",
+        "accessed": "2026-12-02",
+        "evidenceRelation": "secondary_source"
+      }
+    ],
+    "facets": {
+      "mathematics": {
+        "status": "unclassified",
+        "rationale": "The supplied MSC path (68) does not reach a supported M3 code; the former shallow assignment is unpublished until claim-level classification is completed.",
+        "evidenceSourceIds": [
+          "Daily20261201_4360",
+          "Daily20261201_4360_role",
+          "Daily20261201_4360_formal",
+          "Daily20261201_4360_first",
+          "Daily20261201_4360_departures"
+        ],
+        "confidence": "unknown"
+      },
+      "resultApproach": {
+        "r1ContributionFamily": {
+          "status": "coded",
+          "conceptId": "R1-MATHEMATICAL-RESULT",
+          "rationale": "This record contributes a mathematical result whose canonical claim is: The authors report: The primary release reports a quantum procedure extracting a short nonzero dual-lattice vector from a circuit distinguishing Gaussian noise modulo a lattice from uniform, with norm roughly sqrt(n)/tau up to logarithms. It derives SIVP-to-LWE reductions and a small-noise quantum equivalence under stated rank/modulus/noise hypotheses. The distinguishers do not have quantum advice; this is not a new practical attack on unstructured-lattice encryption.",
+          "evidenceSourceIds": [
+            "Daily20261201_4360",
+            "Daily20261201_4360_role",
+            "Daily20261201_4360_formal",
+            "Daily20261201_4360_first",
+            "Daily20261201_4360_departures"
+          ],
+          "confidence": "low"
+        },
+        "r2Outcome": {
+          "status": "coded",
+          "polarity": "settled_yes",
+          "completeness": "settled",
+          "rationale": "The evidence supports an affirmative settlement of the bounded anchor claim. The primary release reports a quantum procedure extracting a short nonzero dual-lattice vector from a circuit distinguishing Gaussian noise modulo a lattice from uniform, with norm roughly sqrt(n)/tau up to logarithms. It derives SIVP-to-LWE reductions and a small-noise quantum equivalence under stated rank/modulus/noise hypotheses. The distinguishers do not have quantum advice; this is not a new practical attack on unstructured-lattice encryption.",
+          "evidenceSourceIds": [
+            "Daily20261201_4360",
+            "Daily20261201_4360_role",
+            "Daily20261201_4360_formal",
+            "Daily20261201_4360_first",
+            "Daily20261201_4360_departures"
+          ],
+          "confidence": "low"
+        },
+        "r3ArgumentForms": {
+          "status": "coded",
+          "primaryConceptId": "R3-DIRECT-PROOF",
+          "additionalConceptIds": [],
+          "rationale": "The material argument forms are supported as follows: The primary release reports a quantum procedure extracting a short nonzero dual-lattice vector from a circuit distinguishing Gaussian noise modulo a lattice from uniform, with norm roughly sqrt(n)/tau up to logarithms. It derives SIVP-to-LWE reductions and a small-noise quantum equivalence under stated rank/modulus/noise hypotheses. The distinguishers do not have quantum advice; this is not a new practical attack on unstructured-lattice encryption.",
+          "evidenceSourceIds": [
+            "Daily20261201_4360",
+            "Daily20261201_4360_role",
+            "Daily20261201_4360_formal",
+            "Daily20261201_4360_first",
+            "Daily20261201_4360_departures"
+          ],
+          "confidence": "low"
+        },
+        "r4SpecialistTechniques": {
+          "status": "not_reported",
+          "rationale": "The Minimal coding pass did not promote a specialist technique into the controlled R4 registry.",
+          "evidenceSourceIds": [
+            "Daily20261201_4360",
+            "Daily20261201_4360_role",
+            "Daily20261201_4360_formal",
+            "Daily20261201_4360_first",
+            "Daily20261201_4360_departures"
+          ],
+          "confidence": "unknown"
+        }
+      },
+      "production": {
+        "p1HumanMachineMode": {
+          "status": "coded",
+          "conceptId": "P1-HUMAN-LED-AI-ASSISTED",
+          "rationale": "The official Anthropic README says an internal research Claude model discovered the results and AI models wrote the formalization. It does not surface the exact model version or a full theorem-level human/model allocation. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led.",
+          "evidenceSourceIds": [
+            "Daily20261201_4360",
+            "Daily20261201_4360_role",
+            "Daily20261201_4360_formal",
+            "Daily20261201_4360_first",
+            "Daily20261201_4360_departures"
+          ],
+          "confidence": "medium",
+          "sourceClaimed": false
+        },
+        "stageTable": [
+          {
+            "stage": "generation",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261201_4360",
+              "Daily20261201_4360_role",
+              "Daily20261201_4360_formal",
+              "Daily20261201_4360_first",
+              "Daily20261201_4360_departures"
+            ]
+          },
+          {
+            "stage": "checking",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261201_4360",
+              "Daily20261201_4360_role",
+              "Daily20261201_4360_formal",
+              "Daily20261201_4360_first",
+              "Daily20261201_4360_departures"
+            ]
+          },
+          {
+            "stage": "write_up",
+            "humanOperations": [
+              "Writing or editorial work described in the production evidence"
+            ],
+            "machineOperations": "not_reported",
+            "reconstructible": true,
+            "evidenceSourceIds": [
+              "Daily20261201_4360",
+              "Daily20261201_4360_role",
+              "Daily20261201_4360_formal",
+              "Daily20261201_4360_first",
+              "Daily20261201_4360_departures"
+            ]
+          }
+        ],
+        "p2ReasoningRepresentation": {
+          "status": "coded",
+          "conceptId": "P2-MIXED-OR-NOT-REPORTED",
+          "rationale": "The official Anthropic README says an internal research Claude model discovered the results and AI models wrote the formalization. It does not surface the exact model version or a full theorem-level human/model allocation.",
+          "evidenceSourceIds": [
+            "Daily20261201_4360",
+            "Daily20261201_4360_role",
+            "Daily20261201_4360_formal",
+            "Daily20261201_4360_first",
+            "Daily20261201_4360_departures"
+          ],
+          "confidence": "medium"
+        },
+        "p3ArchitectureFamily": {
+          "status": "not_reported",
+          "rationale": "The source material does not support a stable architecture-family assignment.",
+          "evidenceSourceIds": [
+            "Daily20261201_4360",
+            "Daily20261201_4360_role",
+            "Daily20261201_4360_formal",
+            "Daily20261201_4360_first",
+            "Daily20261201_4360_departures"
+          ],
+          "confidence": "unknown"
+        },
+        "p4ArchitectureFeatures": {
+          "status": "not_reported",
+          "rationale": "No controlled P4 feature is established by the Minimal source pack.",
+          "evidenceSourceIds": [
+            "Daily20261201_4360",
+            "Daily20261201_4360_role",
+            "Daily20261201_4360_formal",
+            "Daily20261201_4360_first",
+            "Daily20261201_4360_departures"
+          ],
+          "confidence": "unknown"
+        }
+      }
+    },
+    "verification": {
+      "status": "unknown",
+      "events": [],
+      "replayedHere": false,
+      "rationale": "Further checking: Audit coherent circuit access, Gaussian distinguisher advantage, dual-vector extraction and small-noise equivalence parameters. Preserve the no-quantum-advice restriction and time-model/polylogarithmic departures. Check novelty, definitions and manuscript/formal correspondence; no artifact execution or independent replay here. Exact model version and theorem-level human contribution remain unspecified. The publisher reports formal checking; this automation has not independently audited definitions or replayed proofs."
+    },
+    "challengeContext": {
+      "policyVersion": "1.1.0",
+      "anchorClaim": "The authors report: The primary release reports a quantum procedure extracting a short nonzero dual-lattice vector from a circuit distinguishing Gaussian noise modulo a lattice from uniform, with norm roughly sqrt(n)/tau up to logarithms. It derives SIVP-to-LWE reductions and a small-noise quantum equivalence under stated rank/modulus/noise hypotheses. The distinguishers do not have quantum advice; this is not a new practical attack on unstructured-lattice encryption.",
+      "significance": {
+        "status": "not_reported",
+        "rationale": "The source pack does not contain a separate exercise, minor, or publishable significance assessment.",
+        "evidenceSourceIds": [
+          "Daily20261201_4360",
+          "Daily20261201_4360_role",
+          "Daily20261201_4360_formal",
+          "Daily20261201_4360_first",
+          "Daily20261201_4360_departures"
+        ],
+        "confidence": "unknown"
+      },
+      "inputs": {
+        "priorTarget": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261201_4360",
+            "Daily20261201_4360_role",
+            "Daily20261201_4360_formal",
+            "Daily20261201_4360_first",
+            "Daily20261201_4360_departures"
+          ]
+        },
+        "advance": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261201_4360",
+            "Daily20261201_4360_role",
+            "Daily20261201_4360_formal",
+            "Daily20261201_4360_first",
+            "Daily20261201_4360_departures"
+          ]
+        },
+        "scope": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261201_4360",
+            "Daily20261201_4360_role",
+            "Daily20261201_4360_formal",
+            "Daily20261201_4360_first",
+            "Daily20261201_4360_departures"
+          ]
+        },
+        "resistance": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261201_4360",
+            "Daily20261201_4360_role",
+            "Daily20261201_4360_formal",
+            "Daily20261201_4360_first",
+            "Daily20261201_4360_departures"
+          ]
+        }
+      },
+      "framingDate": {
+        "status": "not_reported",
+        "rationale": "Official public PR66 opened30November2026 22:42:22UTC and merged22:47:30UTC; commit timestamps alone are not first-public evidence.",
+        "evidenceSourceIds": [
+          "Daily20261201_4360",
+          "Daily20261201_4360_role",
+          "Daily20261201_4360_formal",
+          "Daily20261201_4360_first",
+          "Daily20261201_4360_departures"
+        ]
+      },
+      "solutionDate": {
+        "status": "coded",
+        "value": "2026",
+        "precision": "year",
+        "rationale": "The source ledger records the first solution report.",
+        "evidenceSourceIds": [
+          "Daily20261201_4360",
+          "Daily20261201_4360_role",
+          "Daily20261201_4360_formal",
+          "Daily20261201_4360_first",
+          "Daily20261201_4360_departures"
+        ]
+      },
+      "provisional": true,
+      "superhumanEvidence": {
+        "exactTargetCorrespondence": {
+          "value": "unknown",
+          "rationale": "Target correspondence has not been independently confirmed in the unreviewed v0.2 coding pass.",
+          "evidenceSourceIds": [
+            "Daily20261201_4360",
+            "Daily20261201_4360_role",
+            "Daily20261201_4360_formal",
+            "Daily20261201_4360_first",
+            "Daily20261201_4360_departures"
+          ]
+        },
+        "substantivePriorAttempts": {
+          "value": "unknown",
+          "rationale": "The resistance judgment does not yet supply a second-coder-confirmed count of independent prior attempts.",
+          "evidenceSourceIds": [
+            "Daily20261201_4360",
+            "Daily20261201_4360_role",
+            "Daily20261201_4360_formal",
+            "Daily20261201_4360_first",
+            "Daily20261201_4360_departures"
+          ]
+        }
+      },
+      "derived": {
+        "score": "unknown",
+        "baseCategory": "incomplete",
+        "category": "incomplete",
+        "elapsedYears": "not_reported",
+        "superhumanEligible": false,
+        "qualifyingVerificationEventIds": [],
+        "completionEnvelope": {
+          "policyVersion": "1.1.0",
+          "ruleVersion": "1.0.0",
+          "missingInputs": [
+            "priorTarget",
+            "advance",
+            "scope",
+            "resistance"
+          ],
+          "scoreRange": {
+            "minimum": 0,
+            "maximum": 5
+          },
+          "possibleBaseCategories": [
+            "Expected",
+            "Difficult"
+          ],
+          "possibleFinalCategories": [
+            "Expected",
+            "Difficult"
+          ],
+          "resolution": "ambiguous",
+          "completionInvariantCategory": null
+        }
+      }
+    },
+    "coding": {
+      "coder": "Mathematics Progress v0.2 corpus coding",
+      "assignmentDate": "2026-12-02",
+      "confidence": "low",
+      "rationale": "Dated primary bounded result and direct AI attribution; verification, novelty and correspondence remain flagged.",
+      "reviewStatus": "unreviewed",
+      "reviewer": "unknown",
+      "notes": "Further checking: Audit coherent circuit access, Gaussian distinguisher advantage, dual-vector extraction and small-noise equivalence parameters. Preserve the no-quantum-advice restriction and time-model/polylogarithmic departures. Check novelty, definitions and manuscript/formal correspondence; no artifact execution or independent replay here. Exact model version and theorem-level human contribution remain unspecified. Migration provenance: the source-layer P1 attribution was P1-AI-LED; the published P1 assignment was conservatively downgraded because the decisive generation stage is not reconstructible."
+    }
+  },
+  "4361": {
+    "schemaVersion": "0.2.0",
+    "profile": "minimal",
+    "taxonomyVersion": "0.2.0",
+    "recordRevision": 2,
+    "recordType": "result",
+    "resultId": "result-4361",
+    "sourceIncludedId": "4361",
+    "claim": "The authors report: The primary release reports a classical adaptive reduction from rank-n GapSVP within roughly k n alpha^(-1/k), up to logarithms, to decision LWE in dimension kn with exponential modulus. For Regev encryption it gives conditional security from GapSVP within n^(1+1/k) times explicit logarithms for fixed k, approaching near-linear factors for suitable growing k. Hardness itself remains an assumption; this is not concrete-parameter security certification.",
+    "sources": [
+      {
+        "sourceId": "Daily20261201_4361",
+        "sourceType": "repository",
+        "role": "Primary result and challenge-context evidence",
+        "title": "Public-key encryption from GapSVP within Õ(n), classically: an adaptive reduction to decision LWE in dimension kn with exponential modulus — pinned primary paper",
+        "url": "https://github.com/anthropics/formal-math/blob/44431b0b294e191241f480adc840c811fda1f44e/lattices/papers/04-pke-from-gapsvp-classical.pdf",
+        "accessed": "2026-12-02",
+        "evidenceRelation": "primary_source"
+      },
+      {
+        "sourceId": "Daily20261201_4361_role",
+        "sourceType": "repository",
+        "role": "Supporting or independent evidence",
+        "title": "Official release, AI attribution and formalization limitations",
+        "url": "https://github.com/anthropics/formal-math/blob/44431b0b294e191241f480adc840c811fda1f44e/lattices/README.md",
+        "accessed": "2026-12-02",
+        "evidenceRelation": "secondary_source"
+      },
+      {
+        "sourceId": "Daily20261201_4361_formal",
+        "sourceType": "repository",
+        "role": "Supporting or independent evidence",
+        "title": "Primary bounded formal statements, read as inert text",
+        "url": "https://github.com/anthropics/formal-math/blob/44431b0b294e191241f480adc840c811fda1f44e/lattices/PaperDefs/P04.lean",
+        "accessed": "2026-12-02",
+        "evidenceRelation": "secondary_source"
+      },
+      {
+        "sourceId": "Daily20261201_4361_first",
+        "sourceType": "repository",
+        "role": "Supporting or independent evidence",
+        "title": "Dated first-public PR66",
+        "url": "https://github.com/anthropics/formal-math/pull/66",
+        "accessed": "2026-12-02",
+        "evidenceRelation": "secondary_source"
+      },
+      {
+        "sourceId": "Daily20261201_4361_departures",
+        "sourceType": "repository",
+        "role": "Supporting or independent evidence",
+        "title": "Primary statement correspondence and time-model departures",
+        "url": "https://github.com/anthropics/formal-math/blob/44431b0b294e191241f480adc840c811fda1f44e/lattices/docs/departures.md",
+        "accessed": "2026-12-02",
+        "evidenceRelation": "secondary_source"
+      }
+    ],
+    "facets": {
+      "mathematics": {
+        "status": "unclassified",
+        "rationale": "The supplied MSC path (68) does not reach a supported M3 code; the former shallow assignment is unpublished until claim-level classification is completed.",
+        "evidenceSourceIds": [
+          "Daily20261201_4361",
+          "Daily20261201_4361_role",
+          "Daily20261201_4361_formal",
+          "Daily20261201_4361_first",
+          "Daily20261201_4361_departures"
+        ],
+        "confidence": "unknown"
+      },
+      "resultApproach": {
+        "r1ContributionFamily": {
+          "status": "coded",
+          "conceptId": "R1-MATHEMATICAL-RESULT",
+          "rationale": "This record contributes a mathematical result whose canonical claim is: The authors report: The primary release reports a classical adaptive reduction from rank-n GapSVP within roughly k n alpha^(-1/k), up to logarithms, to decision LWE in dimension kn with exponential modulus. For Regev encryption it gives conditional security from GapSVP within n^(1+1/k) times explicit logarithms for fixed k, approaching near-linear factors for suitable growing k. Hardness itself remains an assumption; this is not concrete-parameter security certification.",
+          "evidenceSourceIds": [
+            "Daily20261201_4361",
+            "Daily20261201_4361_role",
+            "Daily20261201_4361_formal",
+            "Daily20261201_4361_first",
+            "Daily20261201_4361_departures"
+          ],
+          "confidence": "low"
+        },
+        "r2Outcome": {
+          "status": "coded",
+          "polarity": "settled_yes",
+          "completeness": "settled",
+          "rationale": "The evidence supports an affirmative settlement of the bounded anchor claim. The primary release reports a classical adaptive reduction from rank-n GapSVP within roughly k n alpha^(-1/k), up to logarithms, to decision LWE in dimension kn with exponential modulus. For Regev encryption it gives conditional security from GapSVP within n^(1+1/k) times explicit logarithms for fixed k, approaching near-linear factors for suitable growing k. Hardness itself remains an assumption; this is not concrete-parameter security certification.",
+          "evidenceSourceIds": [
+            "Daily20261201_4361",
+            "Daily20261201_4361_role",
+            "Daily20261201_4361_formal",
+            "Daily20261201_4361_first",
+            "Daily20261201_4361_departures"
+          ],
+          "confidence": "low"
+        },
+        "r3ArgumentForms": {
+          "status": "coded",
+          "primaryConceptId": "R3-DIRECT-PROOF",
+          "additionalConceptIds": [],
+          "rationale": "The material argument forms are supported as follows: The primary release reports a classical adaptive reduction from rank-n GapSVP within roughly k n alpha^(-1/k), up to logarithms, to decision LWE in dimension kn with exponential modulus. For Regev encryption it gives conditional security from GapSVP within n^(1+1/k) times explicit logarithms for fixed k, approaching near-linear factors for suitable growing k. Hardness itself remains an assumption; this is not concrete-parameter security certification.",
+          "evidenceSourceIds": [
+            "Daily20261201_4361",
+            "Daily20261201_4361_role",
+            "Daily20261201_4361_formal",
+            "Daily20261201_4361_first",
+            "Daily20261201_4361_departures"
+          ],
+          "confidence": "low"
+        },
+        "r4SpecialistTechniques": {
+          "status": "not_reported",
+          "rationale": "The Minimal coding pass did not promote a specialist technique into the controlled R4 registry.",
+          "evidenceSourceIds": [
+            "Daily20261201_4361",
+            "Daily20261201_4361_role",
+            "Daily20261201_4361_formal",
+            "Daily20261201_4361_first",
+            "Daily20261201_4361_departures"
+          ],
+          "confidence": "unknown"
+        }
+      },
+      "production": {
+        "p1HumanMachineMode": {
+          "status": "coded",
+          "conceptId": "P1-HUMAN-LED-AI-ASSISTED",
+          "rationale": "The official Anthropic README says an internal research Claude model discovered the results and AI models wrote the formalization. It does not surface the exact model version or a full theorem-level human/model allocation. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led.",
+          "evidenceSourceIds": [
+            "Daily20261201_4361",
+            "Daily20261201_4361_role",
+            "Daily20261201_4361_formal",
+            "Daily20261201_4361_first",
+            "Daily20261201_4361_departures"
+          ],
+          "confidence": "medium",
+          "sourceClaimed": false
+        },
+        "stageTable": [
+          {
+            "stage": "generation",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261201_4361",
+              "Daily20261201_4361_role",
+              "Daily20261201_4361_formal",
+              "Daily20261201_4361_first",
+              "Daily20261201_4361_departures"
+            ]
+          },
+          {
+            "stage": "checking",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261201_4361",
+              "Daily20261201_4361_role",
+              "Daily20261201_4361_formal",
+              "Daily20261201_4361_first",
+              "Daily20261201_4361_departures"
+            ]
+          },
+          {
+            "stage": "write_up",
+            "humanOperations": [
+              "Writing or editorial work described in the production evidence"
+            ],
+            "machineOperations": "not_reported",
+            "reconstructible": true,
+            "evidenceSourceIds": [
+              "Daily20261201_4361",
+              "Daily20261201_4361_role",
+              "Daily20261201_4361_formal",
+              "Daily20261201_4361_first",
+              "Daily20261201_4361_departures"
+            ]
+          }
+        ],
+        "p2ReasoningRepresentation": {
+          "status": "coded",
+          "conceptId": "P2-MIXED-OR-NOT-REPORTED",
+          "rationale": "The official Anthropic README says an internal research Claude model discovered the results and AI models wrote the formalization. It does not surface the exact model version or a full theorem-level human/model allocation.",
+          "evidenceSourceIds": [
+            "Daily20261201_4361",
+            "Daily20261201_4361_role",
+            "Daily20261201_4361_formal",
+            "Daily20261201_4361_first",
+            "Daily20261201_4361_departures"
+          ],
+          "confidence": "medium"
+        },
+        "p3ArchitectureFamily": {
+          "status": "not_reported",
+          "rationale": "The source material does not support a stable architecture-family assignment.",
+          "evidenceSourceIds": [
+            "Daily20261201_4361",
+            "Daily20261201_4361_role",
+            "Daily20261201_4361_formal",
+            "Daily20261201_4361_first",
+            "Daily20261201_4361_departures"
+          ],
+          "confidence": "unknown"
+        },
+        "p4ArchitectureFeatures": {
+          "status": "not_reported",
+          "rationale": "No controlled P4 feature is established by the Minimal source pack.",
+          "evidenceSourceIds": [
+            "Daily20261201_4361",
+            "Daily20261201_4361_role",
+            "Daily20261201_4361_formal",
+            "Daily20261201_4361_first",
+            "Daily20261201_4361_departures"
+          ],
+          "confidence": "unknown"
+        }
+      }
+    },
+    "verification": {
+      "status": "unknown",
+      "events": [],
+      "replayedHere": false,
+      "rationale": "Further checking: Audit adaptive reduction, exponential-modulus and parameter-growth conditions, runtime uniformity and encryption correctness/security quantifiers. Distinguish the polynomial-modulus corollary with its increased dimension. Remark7.17 is conditional on an open question and is not an unconditional theorem. Independently check novelty and paper-to-formal definitions/departures; no artifact execution or replay here. Exact Claude version and human/model allocation are not surfaced. The publisher reports formal checking; this automation has not independently audited definitions or replayed proofs."
+    },
+    "challengeContext": {
+      "policyVersion": "1.1.0",
+      "anchorClaim": "The authors report: The primary release reports a classical adaptive reduction from rank-n GapSVP within roughly k n alpha^(-1/k), up to logarithms, to decision LWE in dimension kn with exponential modulus. For Regev encryption it gives conditional security from GapSVP within n^(1+1/k) times explicit logarithms for fixed k, approaching near-linear factors for suitable growing k. Hardness itself remains an assumption; this is not concrete-parameter security certification.",
+      "significance": {
+        "status": "not_reported",
+        "rationale": "The source pack does not contain a separate exercise, minor, or publishable significance assessment.",
+        "evidenceSourceIds": [
+          "Daily20261201_4361",
+          "Daily20261201_4361_role",
+          "Daily20261201_4361_formal",
+          "Daily20261201_4361_first",
+          "Daily20261201_4361_departures"
+        ],
+        "confidence": "unknown"
+      },
+      "inputs": {
+        "priorTarget": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261201_4361",
+            "Daily20261201_4361_role",
+            "Daily20261201_4361_formal",
+            "Daily20261201_4361_first",
+            "Daily20261201_4361_departures"
+          ]
+        },
+        "advance": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261201_4361",
+            "Daily20261201_4361_role",
+            "Daily20261201_4361_formal",
+            "Daily20261201_4361_first",
+            "Daily20261201_4361_departures"
+          ]
+        },
+        "scope": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261201_4361",
+            "Daily20261201_4361_role",
+            "Daily20261201_4361_formal",
+            "Daily20261201_4361_first",
+            "Daily20261201_4361_departures"
+          ]
+        },
+        "resistance": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261201_4361",
+            "Daily20261201_4361_role",
+            "Daily20261201_4361_formal",
+            "Daily20261201_4361_first",
+            "Daily20261201_4361_departures"
+          ]
+        }
+      },
+      "framingDate": {
+        "status": "not_reported",
+        "rationale": "Official public PR66 opened30November2026 22:42:22UTC and merged22:47:30UTC; commit timestamps alone are not first-public evidence.",
+        "evidenceSourceIds": [
+          "Daily20261201_4361",
+          "Daily20261201_4361_role",
+          "Daily20261201_4361_formal",
+          "Daily20261201_4361_first",
+          "Daily20261201_4361_departures"
+        ]
+      },
+      "solutionDate": {
+        "status": "coded",
+        "value": "2026",
+        "precision": "year",
+        "rationale": "The source ledger records the first solution report.",
+        "evidenceSourceIds": [
+          "Daily20261201_4361",
+          "Daily20261201_4361_role",
+          "Daily20261201_4361_formal",
+          "Daily20261201_4361_first",
+          "Daily20261201_4361_departures"
+        ]
+      },
+      "provisional": true,
+      "superhumanEvidence": {
+        "exactTargetCorrespondence": {
+          "value": "unknown",
+          "rationale": "Target correspondence has not been independently confirmed in the unreviewed v0.2 coding pass.",
+          "evidenceSourceIds": [
+            "Daily20261201_4361",
+            "Daily20261201_4361_role",
+            "Daily20261201_4361_formal",
+            "Daily20261201_4361_first",
+            "Daily20261201_4361_departures"
+          ]
+        },
+        "substantivePriorAttempts": {
+          "value": "unknown",
+          "rationale": "The resistance judgment does not yet supply a second-coder-confirmed count of independent prior attempts.",
+          "evidenceSourceIds": [
+            "Daily20261201_4361",
+            "Daily20261201_4361_role",
+            "Daily20261201_4361_formal",
+            "Daily20261201_4361_first",
+            "Daily20261201_4361_departures"
+          ]
+        }
+      },
+      "derived": {
+        "score": "unknown",
+        "baseCategory": "incomplete",
+        "category": "incomplete",
+        "elapsedYears": "not_reported",
+        "superhumanEligible": false,
+        "qualifyingVerificationEventIds": [],
+        "completionEnvelope": {
+          "policyVersion": "1.1.0",
+          "ruleVersion": "1.0.0",
+          "missingInputs": [
+            "priorTarget",
+            "advance",
+            "scope",
+            "resistance"
+          ],
+          "scoreRange": {
+            "minimum": 0,
+            "maximum": 5
+          },
+          "possibleBaseCategories": [
+            "Expected",
+            "Difficult"
+          ],
+          "possibleFinalCategories": [
+            "Expected",
+            "Difficult"
+          ],
+          "resolution": "ambiguous",
+          "completionInvariantCategory": null
+        }
+      }
+    },
+    "coding": {
+      "coder": "Mathematics Progress v0.2 corpus coding",
+      "assignmentDate": "2026-12-02",
+      "confidence": "low",
+      "rationale": "Dated primary bounded result and direct AI attribution; verification, novelty and correspondence remain flagged.",
+      "reviewStatus": "unreviewed",
+      "reviewer": "unknown",
+      "notes": "Further checking: Audit adaptive reduction, exponential-modulus and parameter-growth conditions, runtime uniformity and encryption correctness/security quantifiers. Distinguish the polynomial-modulus corollary with its increased dimension. Remark7.17 is conditional on an open question and is not an unconditional theorem. Independently check novelty and paper-to-formal definitions/departures; no artifact execution or replay here. Exact Claude version and human/model allocation are not surfaced. Migration provenance: the source-layer P1 attribution was P1-AI-LED; the published P1 assignment was conservatively downgraded because the decisive generation stage is not reconstructible."
+    }
+  },
+  "4362": {
+    "schemaVersion": "0.2.0",
+    "profile": "minimal",
+    "taxonomyVersion": "0.2.0",
+    "recordRevision": 2,
+    "recordType": "result",
+    "resultId": "result-4362",
+    "sourceIncludedId": "4362",
+    "claim": "The preprint reports: The preprint reports that every coloring of R^3, with arbitrarily many possibly infinitely many colors, contains a monochromatic or rainbow congruent copy of every prescribed nondegenerate triangle. It proposes an elementary three-circle and sphere-chain argument; this is a dimension-three canonical Ramsey claim, not the earlier acute-triangle or dimension-four result.",
+    "sources": [
+      {
+        "sourceId": "Daily20261201_4362",
+        "sourceType": "paper",
+        "role": "Primary result and challenge-context evidence",
+        "title": "Monochromatic or rainbow triangles in three dimensions — dated primary claim and provenance",
+        "url": "https://hexagonmath.org/2611.01120v1",
+        "accessed": "2026-12-02",
+        "evidenceRelation": "primary_source"
+      },
+      {
+        "sourceId": "Daily20261201_4362_role",
+        "sourceType": "paper",
+        "role": "Supporting or independent evidence",
+        "title": "Primary submitter provenance and version history",
+        "url": "https://hexagonmath.org/2611.01120",
+        "accessed": "2026-12-02",
+        "evidenceRelation": "secondary_source"
+      }
+    ],
+    "facets": {
+      "mathematics": {
+        "status": "unclassified",
+        "rationale": "The supplied MSC path (05) does not reach a supported M3 code; the former shallow assignment is unpublished until claim-level classification is completed.",
+        "evidenceSourceIds": [
+          "Daily20261201_4362",
+          "Daily20261201_4362_role"
+        ],
+        "confidence": "unknown"
+      },
+      "resultApproach": {
+        "r1ContributionFamily": {
+          "status": "coded",
+          "conceptId": "R1-MATHEMATICAL-RESULT",
+          "rationale": "This record contributes a mathematical result whose canonical claim is: The preprint reports: The preprint reports that every coloring of R^3, with arbitrarily many possibly infinitely many colors, contains a monochromatic or rainbow congruent copy of every prescribed nondegenerate triangle. It proposes an elementary three-circle and sphere-chain argument; this is a dimension-three canonical Ramsey claim, not the earlier acute-triangle or dimension-four result.",
+          "evidenceSourceIds": [
+            "Daily20261201_4362",
+            "Daily20261201_4362_role"
+          ],
+          "confidence": "low"
+        },
+        "r2Outcome": {
+          "status": "coded",
+          "polarity": "settled_yes",
+          "completeness": "settled",
+          "rationale": "The evidence supports an affirmative settlement of the bounded anchor claim. The preprint reports that every coloring of R^3, with arbitrarily many possibly infinitely many colors, contains a monochromatic or rainbow congruent copy of every prescribed nondegenerate triangle. It proposes an elementary three-circle and sphere-chain argument; this is a dimension-three canonical Ramsey claim, not the earlier acute-triangle or dimension-four result.",
+          "evidenceSourceIds": [
+            "Daily20261201_4362",
+            "Daily20261201_4362_role"
+          ],
+          "confidence": "low"
+        },
+        "r3ArgumentForms": {
+          "status": "coded",
+          "primaryConceptId": "R3-DIRECT-PROOF",
+          "additionalConceptIds": [],
+          "rationale": "The material argument forms are supported as follows: The preprint reports that every coloring of R^3, with arbitrarily many possibly infinitely many colors, contains a monochromatic or rainbow congruent copy of every prescribed nondegenerate triangle. It proposes an elementary three-circle and sphere-chain argument; this is a dimension-three canonical Ramsey claim, not the earlier acute-triangle or dimension-four result.",
+          "evidenceSourceIds": [
+            "Daily20261201_4362",
+            "Daily20261201_4362_role"
+          ],
+          "confidence": "low"
+        },
+        "r4SpecialistTechniques": {
+          "status": "not_reported",
+          "rationale": "The Minimal coding pass did not promote a specialist technique into the controlled R4 registry.",
+          "evidenceSourceIds": [
+            "Daily20261201_4362",
+            "Daily20261201_4362_role"
+          ],
+          "confidence": "unknown"
+        }
+      },
+      "production": {
+        "p1HumanMachineMode": {
+          "status": "coded",
+          "conceptId": "P1-HUMAN-LED-AI-ASSISTED",
+          "rationale": "The primary provenance credits ChatGPT-6 Pro with the complete paper from one prompt apart from mild editing. Submitter Igor Pak expressly disclaims mathematical contribution, checking and credit; the platform marks human understanding as no parts. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led.",
+          "evidenceSourceIds": [
+            "Daily20261201_4362",
+            "Daily20261201_4362_role"
+          ],
+          "confidence": "medium",
+          "sourceClaimed": false
+        },
+        "stageTable": [
+          {
+            "stage": "generation",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261201_4362",
+              "Daily20261201_4362_role"
+            ]
+          },
+          {
+            "stage": "checking",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261201_4362",
+              "Daily20261201_4362_role"
+            ]
+          },
+          {
+            "stage": "write_up",
+            "humanOperations": [
+              "Writing or editorial work described in the production evidence"
+            ],
+            "machineOperations": "not_reported",
+            "reconstructible": true,
+            "evidenceSourceIds": [
+              "Daily20261201_4362",
+              "Daily20261201_4362_role"
+            ]
+          }
+        ],
+        "p2ReasoningRepresentation": {
+          "status": "coded",
+          "conceptId": "P2-MIXED-OR-NOT-REPORTED",
+          "rationale": "The primary provenance credits ChatGPT-6 Pro with the complete paper from one prompt apart from mild editing. Submitter Igor Pak expressly disclaims mathematical contribution, checking and credit; the platform marks human understanding as no parts.",
+          "evidenceSourceIds": [
+            "Daily20261201_4362",
+            "Daily20261201_4362_role"
+          ],
+          "confidence": "medium"
+        },
+        "p3ArchitectureFamily": {
+          "status": "not_reported",
+          "rationale": "The source material does not support a stable architecture-family assignment.",
+          "evidenceSourceIds": [
+            "Daily20261201_4362",
+            "Daily20261201_4362_role"
+          ],
+          "confidence": "unknown"
+        },
+        "p4ArchitectureFeatures": {
+          "status": "not_reported",
+          "rationale": "No controlled P4 feature is established by the Minimal source pack.",
+          "evidenceSourceIds": [
+            "Daily20261201_4362",
+            "Daily20261201_4362_role"
+          ],
+          "confidence": "unknown"
+        }
+      }
+    },
+    "verification": {
+      "status": "unknown",
+      "events": [],
+      "replayedHere": false,
+      "rationale": "Further checking: The submitter explicitly has not checked the results. Independently audit the odd three-circle cycle, equal-step sphere chain and passage to arbitrary colorings. Establish novelty relative to acute-triangle, dimension-four and existing OpenAI canonical Ramsey packages, and verify submission provenance. No independent expert review, formalization or artifact replay established; do not present this source claim as a checked theorem."
+    },
+    "challengeContext": {
+      "policyVersion": "1.1.0",
+      "anchorClaim": "The preprint reports: The preprint reports that every coloring of R^3, with arbitrarily many possibly infinitely many colors, contains a monochromatic or rainbow congruent copy of every prescribed nondegenerate triangle. It proposes an elementary three-circle and sphere-chain argument; this is a dimension-three canonical Ramsey claim, not the earlier acute-triangle or dimension-four result.",
+      "significance": {
+        "status": "not_reported",
+        "rationale": "The source pack does not contain a separate exercise, minor, or publishable significance assessment.",
+        "evidenceSourceIds": [
+          "Daily20261201_4362",
+          "Daily20261201_4362_role"
+        ],
+        "confidence": "unknown"
+      },
+      "inputs": {
+        "priorTarget": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261201_4362",
+            "Daily20261201_4362_role"
+          ]
+        },
+        "advance": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261201_4362",
+            "Daily20261201_4362_role"
+          ]
+        },
+        "scope": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261201_4362",
+            "Daily20261201_4362_role"
+          ]
+        },
+        "resistance": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261201_4362",
+            "Daily20261201_4362_role"
+          ]
+        }
+      },
+      "framingDate": {
+        "status": "not_reported",
+        "rationale": "Hexagon first-version date; chronology uncertainty for4363 retained in visible notes.",
+        "evidenceSourceIds": [
+          "Daily20261201_4362",
+          "Daily20261201_4362_role"
+        ]
+      },
+      "solutionDate": {
+        "status": "coded",
+        "value": "2026",
+        "precision": "year",
+        "rationale": "The source ledger records the first solution report.",
+        "evidenceSourceIds": [
+          "Daily20261201_4362",
+          "Daily20261201_4362_role"
+        ]
+      },
+      "provisional": true,
+      "superhumanEvidence": {
+        "exactTargetCorrespondence": {
+          "value": "unknown",
+          "rationale": "Target correspondence has not been independently confirmed in the unreviewed v0.2 coding pass.",
+          "evidenceSourceIds": [
+            "Daily20261201_4362",
+            "Daily20261201_4362_role"
+          ]
+        },
+        "substantivePriorAttempts": {
+          "value": "unknown",
+          "rationale": "The resistance judgment does not yet supply a second-coder-confirmed count of independent prior attempts.",
+          "evidenceSourceIds": [
+            "Daily20261201_4362",
+            "Daily20261201_4362_role"
+          ]
+        }
+      },
+      "derived": {
+        "score": "unknown",
+        "baseCategory": "incomplete",
+        "category": "incomplete",
+        "elapsedYears": "not_reported",
+        "superhumanEligible": false,
+        "qualifyingVerificationEventIds": [],
+        "completionEnvelope": {
+          "policyVersion": "1.1.0",
+          "ruleVersion": "1.0.0",
+          "missingInputs": [
+            "priorTarget",
+            "advance",
+            "scope",
+            "resistance"
+          ],
+          "scoreRange": {
+            "minimum": 0,
+            "maximum": 5
+          },
+          "possibleBaseCategories": [
+            "Expected",
+            "Difficult"
+          ],
+          "possibleFinalCategories": [
+            "Expected",
+            "Difficult"
+          ],
+          "resolution": "ambiguous",
+          "completionInvariantCategory": null
+        }
+      }
+    },
+    "coding": {
+      "coder": "Mathematics Progress v0.2 corpus coding",
+      "assignmentDate": "2026-12-02",
+      "confidence": "low",
+      "rationale": "Dated primary bounded result and direct AI attribution; verification, novelty and correspondence remain flagged.",
+      "reviewStatus": "unreviewed",
+      "reviewer": "unknown",
+      "notes": "Further checking: The submitter explicitly has not checked the results. Independently audit the odd three-circle cycle, equal-step sphere chain and passage to arbitrary colorings. Establish novelty relative to acute-triangle, dimension-four and existing OpenAI canonical Ramsey packages, and verify submission provenance. No independent expert review, formalization or artifact replay established; do not present this source claim as a checked theorem. Migration provenance: the source-layer P1 attribution was P1-AI-LED; the published P1 assignment was conservatively downgraded because the decisive generation stage is not reconstructible."
+    }
+  },
+  "4363": {
+    "schemaVersion": "0.2.0",
+    "profile": "minimal",
+    "taxonomyVersion": "0.2.0",
+    "recordRevision": 2,
+    "recordType": "result",
+    "resultId": "result-4363",
+    "sourceIncludedId": "4363",
+    "claim": "The preprint reports: The preprint reports differential transcendence of the characteristic generating function of values of every integer-valued quartic polynomial with positive leading coefficient, including restriction of its nonnegative inputs to a nonempty union of residue classes. It claims the fourth-power Chowla–Chowla case, extending the cited earlier cubic result rather than first proving that cubic case.",
+    "sources": [
+      {
+        "sourceId": "Daily20261201_4363",
+        "sourceType": "paper",
+        "role": "Primary result and challenge-context evidence",
+        "title": "Differential transcendence of cubic and quartic polynomial series — dated primary claim and provenance",
+        "url": "https://hexagonmath.org/2611.01088v2",
+        "accessed": "2026-12-02",
+        "evidenceRelation": "primary_source"
+      },
+      {
+        "sourceId": "Daily20261201_4363_role",
+        "sourceType": "paper",
+        "role": "Supporting or independent evidence",
+        "title": "Primary submitter provenance and version history",
+        "url": "https://hexagonmath.org/2611.01088",
+        "accessed": "2026-12-02",
+        "evidenceRelation": "secondary_source"
+      }
+    ],
+    "facets": {
+      "mathematics": {
+        "status": "unclassified",
+        "rationale": "The supplied MSC path (30) does not reach a supported M3 code; the former shallow assignment is unpublished until claim-level classification is completed.",
+        "evidenceSourceIds": [
+          "Daily20261201_4363",
+          "Daily20261201_4363_role"
+        ],
+        "confidence": "unknown"
+      },
+      "resultApproach": {
+        "r1ContributionFamily": {
+          "status": "coded",
+          "conceptId": "R1-MATHEMATICAL-RESULT",
+          "rationale": "This record contributes a mathematical result whose canonical claim is: The preprint reports: The preprint reports differential transcendence of the characteristic generating function of values of every integer-valued quartic polynomial with positive leading coefficient, including restriction of its nonnegative inputs to a nonempty union of residue classes. It claims the fourth-power Chowla–Chowla case, extending the cited earlier cubic result rather than first proving that cubic case.",
+          "evidenceSourceIds": [
+            "Daily20261201_4363",
+            "Daily20261201_4363_role"
+          ],
+          "confidence": "low"
+        },
+        "r2Outcome": {
+          "status": "coded",
+          "polarity": "settled_yes",
+          "completeness": "settled",
+          "rationale": "The evidence supports an affirmative settlement of the bounded anchor claim. The preprint reports differential transcendence of the characteristic generating function of values of every integer-valued quartic polynomial with positive leading coefficient, including restriction of its nonnegative inputs to a nonempty union of residue classes. It claims the fourth-power Chowla–Chowla case, extending the cited earlier cubic result rather than first proving that cubic case.",
+          "evidenceSourceIds": [
+            "Daily20261201_4363",
+            "Daily20261201_4363_role"
+          ],
+          "confidence": "low"
+        },
+        "r3ArgumentForms": {
+          "status": "coded",
+          "primaryConceptId": "R3-DIRECT-PROOF",
+          "additionalConceptIds": [],
+          "rationale": "The material argument forms are supported as follows: The preprint reports differential transcendence of the characteristic generating function of values of every integer-valued quartic polynomial with positive leading coefficient, including restriction of its nonnegative inputs to a nonempty union of residue classes. It claims the fourth-power Chowla–Chowla case, extending the cited earlier cubic result rather than first proving that cubic case.",
+          "evidenceSourceIds": [
+            "Daily20261201_4363",
+            "Daily20261201_4363_role"
+          ],
+          "confidence": "low"
+        },
+        "r4SpecialistTechniques": {
+          "status": "not_reported",
+          "rationale": "The Minimal coding pass did not promote a specialist technique into the controlled R4 registry.",
+          "evidenceSourceIds": [
+            "Daily20261201_4363",
+            "Daily20261201_4363_role"
+          ],
+          "confidence": "unknown"
+        }
+      },
+      "production": {
+        "p1HumanMachineMode": {
+          "status": "coded",
+          "conceptId": "P1-HUMAN-LED-AI-ASSISTED",
+          "rationale": "The primary provenance says ChatGPT-6 Pro wrote the paper from one prompt apart from introductory/reference editing. Submitter Igor Pak says he made no mathematical contribution and no effort to verify validity, and takes no credit. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led.",
+          "evidenceSourceIds": [
+            "Daily20261201_4363",
+            "Daily20261201_4363_role"
+          ],
+          "confidence": "medium",
+          "sourceClaimed": false
+        },
+        "stageTable": [
+          {
+            "stage": "generation",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261201_4363",
+              "Daily20261201_4363_role"
+            ]
+          },
+          {
+            "stage": "checking",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261201_4363",
+              "Daily20261201_4363_role"
+            ]
+          },
+          {
+            "stage": "write_up",
+            "humanOperations": [
+              "Writing or editorial work described in the production evidence"
+            ],
+            "machineOperations": "not_reported",
+            "reconstructible": true,
+            "evidenceSourceIds": [
+              "Daily20261201_4363",
+              "Daily20261201_4363_role"
+            ]
+          }
+        ],
+        "p2ReasoningRepresentation": {
+          "status": "coded",
+          "conceptId": "P2-MIXED-OR-NOT-REPORTED",
+          "rationale": "The primary provenance says ChatGPT-6 Pro wrote the paper from one prompt apart from introductory/reference editing. Submitter Igor Pak says he made no mathematical contribution and no effort to verify validity, and takes no credit.",
+          "evidenceSourceIds": [
+            "Daily20261201_4363",
+            "Daily20261201_4363_role"
+          ],
+          "confidence": "medium"
+        },
+        "p3ArchitectureFamily": {
+          "status": "not_reported",
+          "rationale": "The source material does not support a stable architecture-family assignment.",
+          "evidenceSourceIds": [
+            "Daily20261201_4363",
+            "Daily20261201_4363_role"
+          ],
+          "confidence": "unknown"
+        },
+        "p4ArchitectureFeatures": {
+          "status": "not_reported",
+          "rationale": "No controlled P4 feature is established by the Minimal source pack.",
+          "evidenceSourceIds": [
+            "Daily20261201_4363",
+            "Daily20261201_4363_role"
+          ],
+          "confidence": "unknown"
+        }
+      }
+    },
+    "verification": {
+      "status": "unknown",
+      "events": [],
+      "replayedHere": false,
+      "rationale": "Further checking: The submitter explicitly has not checked validity. Independently verify the analytic quartic estimates, Fourier separation and Stokes–Vandermonde argument, arbitrary polynomial/residue-class scope and priority relative to Helminen. Confirm first-public chronology: version history labels v1 November25 while profile/current presentation says November26; v2 is a typesetting revision. No independent verification, formal artifact or replay established. Do not count the previously proved cubic case as new."
+    },
+    "challengeContext": {
+      "policyVersion": "1.1.0",
+      "anchorClaim": "The preprint reports: The preprint reports differential transcendence of the characteristic generating function of values of every integer-valued quartic polynomial with positive leading coefficient, including restriction of its nonnegative inputs to a nonempty union of residue classes. It claims the fourth-power Chowla–Chowla case, extending the cited earlier cubic result rather than first proving that cubic case.",
+      "significance": {
+        "status": "not_reported",
+        "rationale": "The source pack does not contain a separate exercise, minor, or publishable significance assessment.",
+        "evidenceSourceIds": [
+          "Daily20261201_4363",
+          "Daily20261201_4363_role"
+        ],
+        "confidence": "unknown"
+      },
+      "inputs": {
+        "priorTarget": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261201_4363",
+            "Daily20261201_4363_role"
+          ]
+        },
+        "advance": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261201_4363",
+            "Daily20261201_4363_role"
+          ]
+        },
+        "scope": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261201_4363",
+            "Daily20261201_4363_role"
+          ]
+        },
+        "resistance": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261201_4363",
+            "Daily20261201_4363_role"
+          ]
+        }
+      },
+      "framingDate": {
+        "status": "not_reported",
+        "rationale": "Hexagon first-version date; chronology uncertainty for4363 retained in visible notes.",
+        "evidenceSourceIds": [
+          "Daily20261201_4363",
+          "Daily20261201_4363_role"
+        ]
+      },
+      "solutionDate": {
+        "status": "coded",
+        "value": "2026",
+        "precision": "year",
+        "rationale": "The source ledger records the first solution report.",
+        "evidenceSourceIds": [
+          "Daily20261201_4363",
+          "Daily20261201_4363_role"
+        ]
+      },
+      "provisional": true,
+      "superhumanEvidence": {
+        "exactTargetCorrespondence": {
+          "value": "unknown",
+          "rationale": "Target correspondence has not been independently confirmed in the unreviewed v0.2 coding pass.",
+          "evidenceSourceIds": [
+            "Daily20261201_4363",
+            "Daily20261201_4363_role"
+          ]
+        },
+        "substantivePriorAttempts": {
+          "value": "unknown",
+          "rationale": "The resistance judgment does not yet supply a second-coder-confirmed count of independent prior attempts.",
+          "evidenceSourceIds": [
+            "Daily20261201_4363",
+            "Daily20261201_4363_role"
+          ]
+        }
+      },
+      "derived": {
+        "score": "unknown",
+        "baseCategory": "incomplete",
+        "category": "incomplete",
+        "elapsedYears": "not_reported",
+        "superhumanEligible": false,
+        "qualifyingVerificationEventIds": [],
+        "completionEnvelope": {
+          "policyVersion": "1.1.0",
+          "ruleVersion": "1.0.0",
+          "missingInputs": [
+            "priorTarget",
+            "advance",
+            "scope",
+            "resistance"
+          ],
+          "scoreRange": {
+            "minimum": 0,
+            "maximum": 5
+          },
+          "possibleBaseCategories": [
+            "Expected",
+            "Difficult"
+          ],
+          "possibleFinalCategories": [
+            "Expected",
+            "Difficult"
+          ],
+          "resolution": "ambiguous",
+          "completionInvariantCategory": null
+        }
+      }
+    },
+    "coding": {
+      "coder": "Mathematics Progress v0.2 corpus coding",
+      "assignmentDate": "2026-12-02",
+      "confidence": "low",
+      "rationale": "Dated primary bounded result and direct AI attribution; verification, novelty and correspondence remain flagged.",
+      "reviewStatus": "unreviewed",
+      "reviewer": "unknown",
+      "notes": "Further checking: The submitter explicitly has not checked validity. Independently verify the analytic quartic estimates, Fourier separation and Stokes–Vandermonde argument, arbitrary polynomial/residue-class scope and priority relative to Helminen. Confirm first-public chronology: version history labels v1 November25 while profile/current presentation says November26; v2 is a typesetting revision. No independent verification, formal artifact or replay established. Do not count the previously proved cubic case as new. Migration provenance: the source-layer P1 attribution was P1-AI-LED; the published P1 assignment was conservatively downgraded because the decisive generation stage is not reconstructible."
     }
   }
 }

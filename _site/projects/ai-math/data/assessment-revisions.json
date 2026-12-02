@@ -232878,5 +232878,204 @@
         }
       }
     ]
+  },
+  {
+    "version": "1.2.0",
+    "assessedAt": "2026-12-02",
+    "snapshotHash": "2a67de1d4375cac3429f5769dc55c32ab2cd5dab123ddff3d4f5997804b92d75",
+    "changes": [
+      {
+        "id": "4358",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The reported asymptotic quantum algorithm changes the structured-lattice algorithmic frontier, but practical consequences and exact historical target comparison remain bounded by strong parameter restrictions. Difficult is a medium-confidence human comparator; independent verification and formal correspondence are separate.",
+          "alternatives": [
+            "Expected",
+            "Superhuman"
+          ],
+          "comparator": "The human lattice-algorithm and cryptographic-reduction frontier before this30November package, restricted to its precise asymptotic oracle and parameter model.",
+          "sourceHash": "0b2384fe12d1198f5d12a2cdb3aa2b89f17acf5959d024eaf62607f2d411637d",
+          "assessedAt": "2026-12-02",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "source-pinned reported attribution; not reconstructed",
+            "rationale": "The official Anthropic README says an internal research Claude model discovered the results and AI models wrote the formalization. It does not surface the exact model version or a full theorem-level human/model allocation. Preserve the publisher-reported discovery role separately from conservative strict allocation."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-02",
+            "reportedDate": "2026-11-30",
+            "dateBasis": "Primary source read during the1December scheduled run, completing2December; official PR66 establishes public release30November. Earlier private disclosure and commit authorship are not publication.",
+            "originalPublicationDate": "2026-11-30",
+            "collectionKind": "backfill"
+          }
+        }
+      },
+      {
+        "id": "4359",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The reported new lattice reduction improves the theoretical relation between worst-case and average-case problems under explicit parameters; it is substantial non-routine research, not a proof of unconditional hardness. Difficult is a medium-confidence human comparator; independent verification and formal correspondence are separate.",
+          "alternatives": [
+            "Expected",
+            "Superhuman"
+          ],
+          "comparator": "The human lattice-algorithm and cryptographic-reduction frontier before this30November package, restricted to its precise asymptotic oracle and parameter model.",
+          "sourceHash": "19d11dcfa6331f4f906def62fe16baf53de904bcfc6fb859172603b101e209eb",
+          "assessedAt": "2026-12-02",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "source-pinned reported attribution; not reconstructed",
+            "rationale": "The official Anthropic README says an internal research Claude model discovered the results and AI models wrote the formalization. It does not surface the exact model version or a full theorem-level human/model allocation. Preserve the publisher-reported discovery role separately from conservative strict allocation."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-02",
+            "reportedDate": "2026-11-30",
+            "dateBasis": "Primary source read during the1December scheduled run, completing2December; official PR66 establishes public release30November. Earlier private disclosure and commit authorship are not publication.",
+            "originalPublicationDate": "2026-11-30",
+            "collectionKind": "backfill"
+          }
+        }
+      },
+      {
+        "id": "4360",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The reported new lattice reduction improves the theoretical relation between worst-case and average-case problems under explicit parameters; it is substantial non-routine research, not a proof of unconditional hardness. Difficult is a medium-confidence human comparator; independent verification and formal correspondence are separate.",
+          "alternatives": [
+            "Expected",
+            "Superhuman"
+          ],
+          "comparator": "The human lattice-algorithm and cryptographic-reduction frontier before this30November package, restricted to its precise asymptotic oracle and parameter model.",
+          "sourceHash": "2f9d0eb4aee18ccee23ff3a0ba64a77465ee5aca3abdc9d0d659f78bc4091e71",
+          "assessedAt": "2026-12-02",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "source-pinned reported attribution; not reconstructed",
+            "rationale": "The official Anthropic README says an internal research Claude model discovered the results and AI models wrote the formalization. It does not surface the exact model version or a full theorem-level human/model allocation. Preserve the publisher-reported discovery role separately from conservative strict allocation."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-02",
+            "reportedDate": "2026-11-30",
+            "dateBasis": "Primary source read during the1December scheduled run, completing2December; official PR66 establishes public release30November. Earlier private disclosure and commit authorship are not publication.",
+            "originalPublicationDate": "2026-11-30",
+            "collectionKind": "backfill"
+          }
+        }
+      },
+      {
+        "id": "4361",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The reported new lattice reduction improves the theoretical relation between worst-case and average-case problems under explicit parameters; it is substantial non-routine research, not a proof of unconditional hardness. Difficult is a medium-confidence human comparator; independent verification and formal correspondence are separate.",
+          "alternatives": [
+            "Expected",
+            "Superhuman"
+          ],
+          "comparator": "The human lattice-algorithm and cryptographic-reduction frontier before this30November package, restricted to its precise asymptotic oracle and parameter model.",
+          "sourceHash": "ca100c1499083f63eee27b0e3b8dd5c419cc2d11a0688b0412c3fe485a8abf89",
+          "assessedAt": "2026-12-02",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "source-pinned reported attribution; not reconstructed",
+            "rationale": "The official Anthropic README says an internal research Claude model discovered the results and AI models wrote the formalization. It does not surface the exact model version or a full theorem-level human/model allocation. Preserve the publisher-reported discovery role separately from conservative strict allocation."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-02",
+            "reportedDate": "2026-11-30",
+            "dateBasis": "Primary source read during the1December scheduled run, completing2December; official PR66 establishes public release30November. Earlier private disclosure and commit authorship are not publication.",
+            "originalPublicationDate": "2026-11-30",
+            "collectionKind": "backfill"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "version": "1.2.0",
+    "assessedAt": "2026-12-02",
+    "snapshotHash": "d02eb04312c3549e80bdaa7a43673d518f6ec426cdb5a9bbbb48e3b67b686b5b",
+    "changes": [
+      {
+        "id": "4362",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "A dimension-three canonical Ramsey theorem for every nondegenerate triangle would improve the stated prior acute-triangle and dimension-four frontier. Difficult reflects a substantial bounded advance, not an adjudicated first settlement of all Euclidean Ramsey problems.",
+          "alternatives": [
+            "Expected",
+            "Superhuman"
+          ],
+          "comparator": "The arbitrary-triangle dimension-three case before this report; not the known acute-triangle or dimension-four statements.",
+          "sourceHash": "8ea5878e680e738aa8146241a1424ba18ff4fdfd201e279abbb1296eeb6d1766",
+          "assessedAt": "2026-12-02",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "source-pinned reported attribution; not reconstructed",
+            "rationale": "The primary provenance credits ChatGPT-6 Pro with the complete paper from one prompt apart from mild editing. Submitter Igor Pak expressly disclaims mathematical contribution, checking and credit; the platform marks human understanding as no parts. Preserve the publisher-reported discovery role separately from conservative strict allocation."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-02",
+            "reportedDate": "2026-11-26",
+            "dateBasis": "Hexagon version history;4363 v1 date25November differs from26November profile/current revision; unresolved date concern retained, not equated.",
+            "originalPublicationDate": "2026-11-26",
+            "collectionKind": "backfill"
+          }
+        }
+      },
+      {
+        "id": "4363",
+        "from": null,
+        "to": {
+          "category": "Superhuman",
+          "confidence": "high",
+          "placement": "best-estimate",
+          "frontierContribution": {
+            "status": "material",
+            "role": "AI-led (reported)",
+            "rationale": "The primary provenance says ChatGPT-6 Pro wrote the paper from one prompt apart from introductory/reference editing. Submitter Igor Pak says he made no mathematical contribution and no effort to verify validity, and takes no credit. The provenance attributes the entire mathematical paper, not just editing, to the model.",
+            "evidenceSourceIds": [
+              "Daily20261201_4363",
+              "Daily20261201_4363_role"
+            ],
+            "sourceHash": "ff28489e46e4de68633713273ba9d07a663376096b11005d1226722dcd490e10",
+            "assessedAt": "2026-12-02",
+            "evidenceSummary": "Direct primary AI-generation statement and explicit fourth-power target read. Submitter checking is expressly absent; no correctness verdict is inferred."
+          },
+          "rationale": "The reported fourth-power case of the explicit1984 Chowla–Chowla target is a complete settlement of that long-standing bounded case. High historical classification confidence is separate from the unchecked proof and unresolved publication-date detail. The earlier cubic result is not new.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The specific fourth-power Chowla–Chowla differential-transcendence case before this report, not all polynomial degrees or the already proved cubic case.",
+          "sourceHash": "ff28489e46e4de68633713273ba9d07a663376096b11005d1226722dcd490e10",
+          "assessedAt": "2026-12-02",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "individual source reading; reported allocation, not reconstructed",
+            "rationale": "The primary provenance says ChatGPT-6 Pro wrote the paper from one prompt apart from introductory/reference editing. Submitter Igor Pak says he made no mathematical contribution and no effort to verify validity, and takes no credit. The provenance attributes the entire mathematical paper, not just editing, to the model."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-02",
+            "reportedDate": "2026-11-25",
+            "dateBasis": "Hexagon version history;4363 v1 date25November differs from26November profile/current revision; unresolved date concern retained, not equated.",
+            "originalPublicationDate": "2026-11-25",
+            "collectionKind": "backfill"
+          }
+        }
+      }
+    ]
   }
 ]

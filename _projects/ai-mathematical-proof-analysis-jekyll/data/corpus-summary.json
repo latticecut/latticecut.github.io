@@ -1,61 +1,98 @@
 {
-  "sourceCount": 4286,
+  "sourceCount": 4292,
   "latestRun": {
-    "id": "2026-11-30-primary-refresh",
-    "recordedAt": "2026-11-30",
-    "refreshedThrough": "2026-11-30",
-    "runDateEuropeLondon": "2026-11-30",
+    "id": "2026-12-01-primary-refresh",
+    "recordedAt": "2026-12-02",
+    "refreshedThrough": "2026-12-02",
+    "runDateEuropeLondon": "2026-12-01",
     "collectionEnded": "2026-08-20",
-    "entryCount": 4286,
-    "claimCount": 4288,
-    "evidenceCutoff": "2026-11-30",
+    "entryCount": 4292,
+    "claimCount": 4294,
+    "evidenceCutoff": "2026-12-02",
     "model": null,
     "modelStatus": "Runtime model identifier not surfaced",
-    "summary": "Two flagged primary proof packages4356/4357; narrow4336 to the primary nontrivial-divisor theorem.",
+    "summary": "Six provisional packages: four Anthropic lattice papers and two Pak-submitted ChatGPT preprints. No independent validation inferred.",
     "changes": [
-      "Add provisional4356/4357; correct4336 theorem scope, retaining provisional status."
+      "Add six source-attributed provisional packages; no existing assertion or flag changed."
     ],
-    "coverageNote": "Rolling24–30November plus supported gap/backfill since20August. Mandatory sources and seven arXiv recent metadata pages retrieved; targeted model/AI searches and selected primary revisions read. Full-text, historical, registry and Rule30 screening remain incomplete; collectionEnded does not advance. No complete-coverage claim is made.",
+    "coverageNote": "Rolling25November–1December with spillover checks2December, plus supported gap/backfill since20August. Mandatory Anthropic/Kato/Landis/Sendov and Palomar/OpenAI/math metadata retrieved. Rule30 timed out; all four CS feed requests reset. Full-text, historical and registry screening remain incomplete; continuous collectionEnded is unchanged. Retrieval failures do not bear on independently pinned Anthropic packages.",
     "includeConfirmed": [],
     "includeFlagged": [
-      "4356",
-      "4357"
+      "4358",
+      "4359",
+      "4360",
+      "4361",
+      "4362",
+      "4363"
     ],
     "provisionalIds": [
-      "4336",
-      "4356",
-      "4357"
+      "4358",
+      "4359",
+      "4360",
+      "4361",
+      "4362",
+      "4363"
     ],
-    "existingRecordChanges": [
-      {
-        "id": "4336",
-        "change": "The primary source reports a deterministic algorithm returning one nontrivial divisor of every composite integer N>=4 in worst-case O(exp(3(ln N)^(3/4))) bit operations. It also reports conditional p-minus-one-multiple order splitting and quadratic nonresidues for odd primes in exp(O(sqrt(ln p) ln ln p)) time. Complete factorization at the same bound is not asserted here.",
-        "furtherChecking": "Further checking: Audit number-theoretic lemmas, exponent-annihilation and bit complexity for the stated nontrivial-divisor theorem. Do not infer complete factorization at the same bound. Keep the supplied p-minus-one-multiple hypothesis of algSplit distinct from unconditional algFactor. Claimed completed Lean formalization remains unreleased; no independent replay or artifact execution here."
-      }
-    ],
+    "existingRecordChanges": [],
     "recordDecisions": [
       {
-        "id": "4356",
+        "id": "4358",
         "disposition": "include_flagged",
-        "primary": "https://arxiv.org/html/2611.32334v3",
-        "reason": "Further checking: Independently audit the shadow-boundary, mean-width and limiting-approximation argument and the standalone Lean statement/dependency closure. Formal checks are author-reported; no artifact was executed or independently replayed here. Confirm manuscript-to-formal correspondence and independent specialist review, especially across the November27 v3 revision. Preserve dimension3 and body-dependent homothety scale; do not claim the general-dimensional conjecture."
+        "primary": "https://github.com/anthropics/formal-math/blob/44431b0b294e191241f480adc840c811fda1f44e/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+        "reason": "Further checking: Audit the quantum machine, lattice and distribution definitions, all rank/degree/modulus/noise restrictions and average-case success quantifiers. Check manuscript-to-formal correspondence and departures in time, subroutines and explicit thresholds. Independently assess novelty and the algorithm; no downloaded artifact was executed or replayed here. Exact Claude version and theorem-level human/model allocation are not surfaced. Do not infer a practical break of deployed standards."
       },
       {
-        "id": "4357",
+        "id": "4359",
         "disposition": "include_flagged",
-        "primary": "https://arxiv.org/html/2611.32872v1",
-        "reason": "Further checking: Independently verify the residual-extension induction, Hall injection/submodularity argument and dependence on OpenAI's reduction. Establish novelty of this distinct core proof and exact theorem-level human/model allocation; model versions are not surfaced. Author checking is not independent verification, and no formal artifact or independent specialist assessment of this manuscript was established. Do not count this as the first resolution or an audit of OpenAI's full formalization."
+        "primary": "https://github.com/anthropics/formal-math/blob/44431b0b294e191241f480adc840c811fda1f44e/lattices/papers/02-search-svp-to-sis-and-lwe.pdf",
+        "reason": "Further checking: Audit the filtration-by-minima, smoothing and oracle reductions, approximation factors, success/rank/modulus hypotheses and classical-versus-quantum scope. Verify novelty and correspondence of machine/circuit statements to the paper; no independent replay or downloaded artifact execution here. Exact Claude version and human/model allocation remain unspecified. Do not turn conditional hardness implications into proven cryptographic security."
+      },
+      {
+        "id": "4360",
+        "disposition": "include_flagged",
+        "primary": "https://github.com/anthropics/formal-math/blob/44431b0b294e191241f480adc840c811fda1f44e/lattices/papers/03-converse-of-the-dual-attack.pdf",
+        "reason": "Further checking: Audit coherent circuit access, Gaussian distinguisher advantage, dual-vector extraction and small-noise equivalence parameters. Preserve the no-quantum-advice restriction and time-model/polylogarithmic departures. Check novelty, definitions and manuscript/formal correspondence; no artifact execution or independent replay here. Exact model version and theorem-level human contribution remain unspecified."
+      },
+      {
+        "id": "4361",
+        "disposition": "include_flagged",
+        "primary": "https://github.com/anthropics/formal-math/blob/44431b0b294e191241f480adc840c811fda1f44e/lattices/papers/04-pke-from-gapsvp-classical.pdf",
+        "reason": "Further checking: Audit adaptive reduction, exponential-modulus and parameter-growth conditions, runtime uniformity and encryption correctness/security quantifiers. Distinguish the polynomial-modulus corollary with its increased dimension. Remark7.17 is conditional on an open question and is not an unconditional theorem. Independently check novelty and paper-to-formal definitions/departures; no artifact execution or replay here. Exact Claude version and human/model allocation are not surfaced."
+      },
+      {
+        "id": "4362",
+        "disposition": "include_flagged",
+        "primary": "https://hexagonmath.org/2611.01120v1",
+        "reason": "Further checking: The submitter explicitly has not checked the results. Independently audit the odd three-circle cycle, equal-step sphere chain and passage to arbitrary colorings. Establish novelty relative to acute-triangle, dimension-four and existing OpenAI canonical Ramsey packages, and verify submission provenance. No independent expert review, formalization or artifact replay established; do not present this source claim as a checked theorem."
+      },
+      {
+        "id": "4363",
+        "disposition": "include_flagged",
+        "primary": "https://hexagonmath.org/2611.01088v2",
+        "reason": "Further checking: The submitter explicitly has not checked validity. Independently verify the analytic quartic estimates, Fourier separation and Stokes–Vandermonde argument, arbitrary polynomial/residue-class scope and priority relative to Helminen. Confirm first-public chronology: version history labels v1 November25 while profile/current presentation says November26; v2 is a typesetting revision. No independent verification, formal artifact or replay established. Do not count the previously proved cubic case as new."
       }
     ],
     "quarantinedCandidates": [],
     "excludedCandidates": [
       {
+        "primary": "https://arxiv.org/abs/2611.32334",
+        "reason": "Already recorded4356, stillv3; duplicate package, no new revision."
+      },
+      {
+        "primary": "https://arxiv.org/abs/2611.32872",
+        "reason": "Already recorded4357, unchangedv1; duplicate package."
+      },
+      {
         "primary": "https://math.mit.edu/~drew/grh/",
-        "reason": "Already recorded RH verification; no new mathematical result package from unchanged verification page."
+        "reason": "Unchanged existing RH verification, not a new result package."
       }
     ],
-    "sourceRechecks": "Mandatory Anthropic/Kato/Landis/Sendov14 and OpenAI history retrieved. Hadwiger v3 read; Seymour primary AI statement read; pinned Cogentic divisor theorem read. RH verification unchanged. Existing review queue is pending work, not completed review. Third-party issue anthropics/formal-math57 is not an authoritative correction. Other current tracker leads remain unadjudicated and are not counted as exclusions.",
+    "sourceRechecks": "Read current4087-item pending review queue. Rechecked recent4356/4357 and RH verification, mandatory sources and OpenAI history. Direct official Anthropic README, PR history, PaperDefs headers/statements and departures read; CIRG30November initial response read as context, not proof certification. Sample-compression lead deduplicated4343. Other tracker leads are unadjudicated, not exclusions.",
+    "retrievalFailures": [
+      "Rule30 read timeout",
+      "arXiv CS pages0/2000/4000/6000 connection reset"
+    ],
     "artifactsExecuted": false
   },
-  "description": "4286 source-included, AI-coded, unreviewed."
+  "description": "4292 source-included, AI-coded, unreviewed."
 }
