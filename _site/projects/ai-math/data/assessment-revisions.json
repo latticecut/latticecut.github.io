@@ -233077,5 +233077,461 @@
         }
       }
     ]
+  },
+  {
+    "version": "1.2.0",
+    "assessedAt": "2026-12-02",
+    "snapshotHash": "c8025efbaf0e3f7444c42ce5e90745ea349f0bc273abf48fced7ef852d75f80a",
+    "changes": [
+      {
+        "id": "4364",
+        "from": null,
+        "to": {
+          "category": "Superhuman",
+          "confidence": "high",
+          "placement": "best-estimate",
+          "frontierContribution": {
+            "status": "material",
+            "role": "Shared (reported)",
+            "rationale": "The primary disclosure credits the original proof and Lean formalization to ChatGPT GPT-6.2 under author direction; Maga reformulated, simplified and checked the argument. The primary attribution concerns proof development of this exact frontier result, not solely editing.",
+            "evidenceSourceIds": [
+              "Daily20261202_4364",
+              "Daily20261202_4364_role"
+            ],
+            "sourceHash": "8d7899b5d72511e952814c83233b6803e1f3ccdf47fcab8a9d8e19d978c9d775",
+            "assessedAt": "2026-12-02",
+            "evidenceSummary": "Source-specific bounded claim and mathematical AI contribution read. High historical classification confidence is not independent proof certification; provisional status is retained."
+          },
+          "rationale": "The reported optimal planar rate settles the exact Gates of Hell target posed in the cited2016/2018 work, not the arbitrary-dimensional parent. The original model proof and human reformulation are one package.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human frontier before The planar Gates of Hell problem via recursive matrix sparsification, restricted to the stated bounded target, not a broader parent conjecture, later exposition or earlier known special case.",
+          "sourceHash": "8d7899b5d72511e952814c83233b6803e1f3ccdf47fcab8a9d8e19d978c9d775",
+          "assessedAt": "2026-12-02",
+          "contribution": {
+            "label": "Shared (reported)",
+            "basis": "individual source reading; reported allocation, not reconstructed",
+            "rationale": "The primary disclosure credits the original proof and Lean formalization to ChatGPT GPT-6.2 under author direction; Maga reformulated, simplified and checked the argument. The primary attribution concerns proof development of this exact frontier result, not solely editing."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-02",
+            "reportedDate": "2026-11-30",
+            "dateBasis": "First qualifying package is Hexagon2611.01465v1, November30; the later arXiv version identifies it as the original AI proof.",
+            "originalPublicationDate": "2026-11-30",
+            "collectionKind": "backfill"
+          }
+        }
+      },
+      {
+        "id": "4365",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The bounded new theorem or construction is substantial non-routine specialist work. Difficult is conditional on the explicit hypotheses and dependencies; scope, novelty, exact AI role and proof verification remain separately flagged.",
+          "alternatives": [
+            "Expected",
+            "Superhuman"
+          ],
+          "comparator": "The human frontier before On the geometry of K-semistable manifolds, restricted to the stated bounded target, not a broader parent conjecture, later exposition or earlier known special case.",
+          "sourceHash": "cfab72b0b4c6aed38fcede321cf64ded44d34ad49fe00e35863e2998220c8c64",
+          "assessedAt": "2026-12-02",
+          "contribution": {
+            "label": "Not established",
+            "basis": "insufficient allocation evidence",
+            "rationale": "The authors label the primary submission AI-assisted, without a theorem-level allocation or exact model in the retrieved metadata."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-02",
+            "reportedDate": "2026-12-02",
+            "dateBasis": "Earliest supported public arXiv mathematics listing day, distinguished from the v1 submission timestamp; current metadata snapshots are retained in the run audit.",
+            "originalPublicationDate": "2026-12-02",
+            "collectionKind": "new"
+          }
+        }
+      },
+      {
+        "id": "4366",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The bounded new theorem or construction is substantial non-routine specialist work. Difficult is conditional on the explicit hypotheses and dependencies; scope, novelty, exact AI role and proof verification remain separately flagged.",
+          "alternatives": [
+            "Expected",
+            "Superhuman"
+          ],
+          "comparator": "The human frontier before Fundamental Limits and Surprises in Statistical Inference for Mean, restricted to the stated bounded target, not a broader parent conjecture, later exposition or earlier known special case.",
+          "sourceHash": "fca31a3b26e8767a67b2c3893af0f90b4769d810f80f15d1f217bbc3624be3e5",
+          "assessedAt": "2026-12-02",
+          "contribution": {
+            "label": "Not established",
+            "basis": "insufficient allocation evidence",
+            "rationale": "The author says the draft was developed in active collaboration with ChatGPT-6; the exact division between mathematical reasoning and exposition is not surfaced."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-02",
+            "reportedDate": "2026-12-02",
+            "dateBasis": "Earliest supported public arXiv mathematics listing day, distinguished from the v1 submission timestamp; current metadata snapshots are retained in the run audit.",
+            "originalPublicationDate": "2026-12-02",
+            "collectionKind": "new"
+          }
+        }
+      },
+      {
+        "id": "4367",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The bounded new theorem or construction is substantial non-routine specialist work. Difficult is conditional on the explicit hypotheses and dependencies; scope, novelty, exact AI role and proof verification remain separately flagged.",
+          "alternatives": [
+            "Expected",
+            "Superhuman"
+          ],
+          "comparator": "The human frontier before Higher integral Riemann--Roch, restricted to the stated bounded target, not a broader parent conjecture, later exposition or earlier known special case.",
+          "sourceHash": "b79ad5f9a2dc8047d69d02f362b781f4275c6609004bf17f733e52ed8bd548a2",
+          "assessedAt": "2026-12-02",
+          "contribution": {
+            "label": "Shared (reported)",
+            "basis": "source-pinned reported attribution; not reconstructed",
+            "rationale": "The authors explicitly used ChatGPT and Claude to adapt the Dundas--Ostvaer calculation in Section3 and report their own computational checking; exact versions are not specified. Retain direct reported mathematical contribution separately from conservative strict allocation."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-02",
+            "reportedDate": "2026-12-01",
+            "dateBasis": "Earliest supported public arXiv mathematics listing day, distinguished from the v1 submission timestamp; current metadata snapshots are retained in the run audit.",
+            "originalPublicationDate": "2026-12-01",
+            "collectionKind": "new"
+          }
+        }
+      },
+      {
+        "id": "4368",
+        "from": null,
+        "to": {
+          "category": "Superhuman",
+          "confidence": "high",
+          "placement": "best-estimate",
+          "frontierContribution": {
+            "status": "material",
+            "role": "Shared (reported)",
+            "rationale": "The paper credits Kimi and Codex agents with proof exploration/development/review and Lean work under human direction, with Claude Opus reviewing the formalization. The primary attribution concerns proof development of this exact frontier result, not solely editing.",
+            "evidenceSourceIds": [
+              "Daily20261202_4368",
+              "Daily20261202_4368_role"
+            ],
+            "sourceHash": "3b47b3c4cb083c9431b9f340f6ebd1dd603a2aee1b5a70aa0eabf4eae30476c2",
+            "assessedAt": "2026-12-02",
+            "evidenceSummary": "Source-specific bounded claim and mathematical AI contribution read. High historical classification confidence is not independent proof certification; provisional status is retained."
+          },
+          "rationale": "The even-order subcubic theorem settles the named2-quasi-bisection target from2015/2017, not the stronger exact-bisection conjecture. This is an exact historical-frontier settlement.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human frontier before Every Cubic Graph Admits a 2-Quasi-Bisection, restricted to the stated bounded target, not a broader parent conjecture, later exposition or earlier known special case.",
+          "sourceHash": "3b47b3c4cb083c9431b9f340f6ebd1dd603a2aee1b5a70aa0eabf4eae30476c2",
+          "assessedAt": "2026-12-02",
+          "contribution": {
+            "label": "Shared (reported)",
+            "basis": "individual source reading; reported allocation, not reconstructed",
+            "rationale": "The paper credits Kimi and Codex agents with proof exploration/development/review and Lean work under human direction, with Claude Opus reviewing the formalization. The primary attribution concerns proof development of this exact frontier result, not solely editing."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-02",
+            "reportedDate": "2026-12-01",
+            "dateBasis": "Earliest supported public arXiv mathematics listing day, distinguished from the v1 submission timestamp; current metadata snapshots are retained in the run audit.",
+            "originalPublicationDate": "2026-12-01",
+            "collectionKind": "new"
+          }
+        }
+      },
+      {
+        "id": "4369",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The bounded new theorem or construction is substantial non-routine specialist work. Difficult is conditional on the explicit hypotheses and dependencies; scope, novelty, exact AI role and proof verification remain separately flagged.",
+          "alternatives": [
+            "Expected",
+            "Superhuman"
+          ],
+          "comparator": "The human frontier before Comparing p-adic representations and Langlands parameters by reduction to depth zero, restricted to the stated bounded target, not a broader parent conjecture, later exposition or earlier known special case.",
+          "sourceHash": "2e2bc69d2867e10e61e4a3e3b1f592bb0050a1861b10c9c595fb5f6ae440d9b5",
+          "assessedAt": "2026-12-02",
+          "contribution": {
+            "label": "Shared (reported)",
+            "basis": "source-pinned reported attribution; not reconstructed",
+            "rationale": "Mishra explicitly credits ChatGPT with developing parts of the mathematical arguments and editing; exact model versions and theorem-level allocation are not surfaced. Retain direct reported mathematical contribution separately from conservative strict allocation."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-02",
+            "reportedDate": "2026-12-01",
+            "dateBasis": "Earliest supported public arXiv mathematics listing day, distinguished from the v1 submission timestamp; current metadata snapshots are retained in the run audit.",
+            "originalPublicationDate": "2026-12-01",
+            "collectionKind": "new"
+          }
+        }
+      },
+      {
+        "id": "4370",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The bounded new theorem or construction is substantial non-routine specialist work. Difficult is conditional on the explicit hypotheses and dependencies; scope, novelty, exact AI role and proof verification remain separately flagged.",
+          "alternatives": [
+            "Expected",
+            "Superhuman"
+          ],
+          "comparator": "The human frontier before Linear forms in logarithms of algebraic numbers and the rank of conjugate tuples, restricted to the stated bounded target, not a broader parent conjecture, later exposition or earlier known special case.",
+          "sourceHash": "ae71ad2952090c66b703af59f5c87d4ee8b124acb50c70f5cb5f466628fc2dd4",
+          "assessedAt": "2026-12-02",
+          "contribution": {
+            "label": "Shared (reported)",
+            "basis": "source-pinned reported attribution; not reconstructed",
+            "rationale": "The primary paper says its argument, Lean4 formalization and text were written with Claude Opus5.5 and Claude Fable5.2. Retain direct reported mathematical contribution separately from conservative strict allocation."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-02",
+            "reportedDate": "2026-12-01",
+            "dateBasis": "Earliest supported public arXiv mathematics listing day, distinguished from the v1 submission timestamp; current metadata snapshots are retained in the run audit.",
+            "originalPublicationDate": "2026-12-01",
+            "collectionKind": "new"
+          }
+        }
+      },
+      {
+        "id": "4371",
+        "from": null,
+        "to": {
+          "category": "Expected",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The fixed-parameter multichain asymptotic extends known pair formulas using explicit tableau constants. Expected is a normal-specialist research comparison, not a triviality or correctness verdict.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human frontier before The Growth Constant for Multichains in Young's Lattice, restricted to the stated bounded target, not a broader parent conjecture, later exposition or earlier known special case.",
+          "sourceHash": "8fb279e9cc721ef7b966158e297df15ee0d3cce84d83b44bac8d9b71e9996d3e",
+          "assessedAt": "2026-12-02",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "source-pinned reported attribution; not reconstructed",
+            "rationale": "The disclosure says Claude Fable5.2 found the main theorem, constants and proofs, wrote SageMath computations and Lean formalization, and drafted text under author direction. Retain direct reported mathematical contribution separately from conservative strict allocation."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-02",
+            "reportedDate": "2026-11-30",
+            "dateBasis": "Earliest supported public arXiv mathematics listing day, distinguished from the v1 submission timestamp; current metadata snapshots are retained in the run audit.",
+            "originalPublicationDate": "2026-11-30",
+            "collectionKind": "backfill"
+          }
+        }
+      },
+      {
+        "id": "4372",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The bounded new theorem or construction is substantial non-routine specialist work. Difficult is conditional on the explicit hypotheses and dependencies; scope, novelty, exact AI role and proof verification remain separately flagged.",
+          "alternatives": [
+            "Expected",
+            "Superhuman"
+          ],
+          "comparator": "The human frontier before Construction and exhaustion of enhanced supercuspidal Langlands parameters from Galois-side Yu data, restricted to the stated bounded target, not a broader parent conjecture, later exposition or earlier known special case.",
+          "sourceHash": "bc63b20edf4f4ffa5b6a8a4c9efa062f3711733cb2b0325c0dc1188edf34bdd3",
+          "assessedAt": "2026-12-02",
+          "contribution": {
+            "label": "Shared (reported)",
+            "basis": "source-pinned reported attribution; not reconstructed",
+            "rationale": "The author explicitly credits ChatGPT with development of mathematical arguments and exposition; exact model and theorem-level allocation are not specified. Retain direct reported mathematical contribution separately from conservative strict allocation."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-02",
+            "reportedDate": "2026-11-30",
+            "dateBasis": "Earliest supported public arXiv mathematics listing day, distinguished from the v1 submission timestamp; current metadata snapshots are retained in the run audit.",
+            "originalPublicationDate": "2026-11-30",
+            "collectionKind": "backfill"
+          }
+        }
+      },
+      {
+        "id": "4373",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The bounded new theorem or construction is substantial non-routine specialist work. Difficult is conditional on the explicit hypotheses and dependencies; scope, novelty, exact AI role and proof verification remain separately flagged.",
+          "alternatives": [
+            "Expected",
+            "Superhuman"
+          ],
+          "comparator": "The human frontier before On the value distribution theory of J-holomorphic Brody curves, restricted to the stated bounded target, not a broader parent conjecture, later exposition or earlier known special case.",
+          "sourceHash": "97d8f74f190bdeb6dec5336800eb42f45619fdbe7872582192a6d3d0cc4c4530",
+          "assessedAt": "2026-12-02",
+          "contribution": {
+            "label": "Not established",
+            "basis": "insufficient allocation evidence",
+            "rationale": "The primary submission explicitly says AI-assisted, but the retrieved attribution does not identify the model or mathematical contribution."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-02",
+            "reportedDate": "2026-11-30",
+            "dateBasis": "Earliest supported public arXiv mathematics listing day, distinguished from the v1 submission timestamp; current metadata snapshots are retained in the run audit.",
+            "originalPublicationDate": "2026-11-30",
+            "collectionKind": "backfill"
+          }
+        }
+      },
+      {
+        "id": "4374",
+        "from": null,
+        "to": {
+          "category": "Superhuman",
+          "confidence": "high",
+          "placement": "best-estimate",
+          "frontierContribution": {
+            "status": "material",
+            "role": "Shared (reported)",
+            "rationale": "The authors explicitly credit ChatGPT6.2 Astra with mathematical argument development, explicit calculations and verification programs. The primary attribution concerns proof development of this exact frontier result, not solely editing.",
+            "evidenceSourceIds": [
+              "Daily20261202_4374",
+              "Daily20261202_4374_role"
+            ],
+            "sourceHash": "d644b2fb6ba1c1019adb5abfc7ce90f5e6870810aa0a92e0a4bce98a5363fb6f",
+            "assessedAt": "2026-12-02",
+            "evidenceSummary": "Source-specific bounded claim and mathematical AI contribution read. High historical classification confidence is not independent proof certification; provisional status is retained."
+          },
+          "rationale": "The specific class-eight/rank-two counterexample refutes the stated1988 free-nilpotent normal-zeta uniformity target. It is not a disproof of the full Higman PORC conjecture.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human frontier before Non-PORC ideal counting in two-generator free nilpotent Lie rings, restricted to the stated bounded target, not a broader parent conjecture, later exposition or earlier known special case.",
+          "sourceHash": "d644b2fb6ba1c1019adb5abfc7ce90f5e6870810aa0a92e0a4bce98a5363fb6f",
+          "assessedAt": "2026-12-02",
+          "contribution": {
+            "label": "Shared (reported)",
+            "basis": "individual source reading; reported allocation, not reconstructed",
+            "rationale": "The authors explicitly credit ChatGPT6.2 Astra with mathematical argument development, explicit calculations and verification programs. The primary attribution concerns proof development of this exact frontier result, not solely editing."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-02",
+            "reportedDate": "2026-11-30",
+            "dateBasis": "Earliest supported public arXiv mathematics listing day, distinguished from the v1 submission timestamp; current metadata snapshots are retained in the run audit.",
+            "originalPublicationDate": "2026-11-30",
+            "collectionKind": "backfill"
+          }
+        }
+      },
+      {
+        "id": "4375",
+        "from": null,
+        "to": {
+          "category": "Superhuman",
+          "confidence": "high",
+          "placement": "best-estimate",
+          "frontierContribution": {
+            "status": "material",
+            "role": "Shared (reported)",
+            "rationale": "The arXiv comment credits the main argument to ChatGPT6 Astra; the manuscript acknowledgement instead says ChatGPT6 Pro, followed by human-guided simplification, editing and checking. The primary attribution concerns proof development of this exact frontier result, not solely editing.",
+            "evidenceSourceIds": [
+              "Daily20261202_4375",
+              "Daily20261202_4375_role"
+            ],
+            "sourceHash": "d5ba7ad449364d993fe9a045ddc36fcff950d1c338ecced7ac714ec30145990b",
+            "assessedAt": "2026-12-02",
+            "evidenceSummary": "Source-specific bounded claim and mathematical AI contribution read. High historical classification confidence is not independent proof certification; provisional status is retained."
+          },
+          "rationale": "The paper reports complete resolution of the explicit squared-antipode conjecture from2000 under its characteristic-zero hypotheses. Model-version ambiguity is separate from the clear historical target.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human frontier before The squared antipode of a twisted function algebra is locally unipotent, restricted to the stated bounded target, not a broader parent conjecture, later exposition or earlier known special case.",
+          "sourceHash": "d5ba7ad449364d993fe9a045ddc36fcff950d1c338ecced7ac714ec30145990b",
+          "assessedAt": "2026-12-02",
+          "contribution": {
+            "label": "Shared (reported)",
+            "basis": "individual source reading; reported allocation, not reconstructed",
+            "rationale": "The arXiv comment credits the main argument to ChatGPT6 Astra; the manuscript acknowledgement instead says ChatGPT6 Pro, followed by human-guided simplification, editing and checking. The primary attribution concerns proof development of this exact frontier result, not solely editing."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-02",
+            "reportedDate": "2026-11-26",
+            "dateBasis": "Earliest supported public arXiv mathematics listing day, distinguished from the v1 submission timestamp; current metadata snapshots are retained in the run audit.",
+            "originalPublicationDate": "2026-11-26",
+            "collectionKind": "backfill"
+          }
+        }
+      },
+      {
+        "id": "4376",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The bounded new theorem or construction is substantial non-routine specialist work. Difficult is conditional on the explicit hypotheses and dependencies; scope, novelty, exact AI role and proof verification remain separately flagged.",
+          "alternatives": [
+            "Expected",
+            "Superhuman"
+          ],
+          "comparator": "The human frontier before Polar Carleson zeto set preventing Dirichlet cyclicity, restricted to the stated bounded target, not a broader parent conjecture, later exposition or earlier known special case.",
+          "sourceHash": "30f941ddc671ad7b74cdba358d86f30c73461ff7aa70a7f1f2d3b1dd4acd0a2c",
+          "assessedAt": "2026-12-02",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "source-pinned reported attribution; not reconstructed",
+            "rationale": "The primary comment credits all substantive results to ChatGPT6.0 Astra, described by the author as the Oracle. Retain direct reported mathematical contribution separately from conservative strict allocation."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-02",
+            "reportedDate": "2026-11-25",
+            "dateBasis": "Earliest supported public arXiv mathematics listing day, distinguished from the v1 submission timestamp; current metadata snapshots are retained in the run audit.",
+            "originalPublicationDate": "2026-11-25",
+            "collectionKind": "backfill"
+          }
+        }
+      },
+      {
+        "id": "4377",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The bounded new theorem or construction is substantial non-routine specialist work. Difficult is conditional on the explicit hypotheses and dependencies; scope, novelty, exact AI role and proof verification remain separately flagged.",
+          "alternatives": [
+            "Expected",
+            "Superhuman"
+          ],
+          "comparator": "The human frontier before Euclidean prices for tensors and graphs, restricted to the stated bounded target, not a broader parent conjecture, later exposition or earlier known special case.",
+          "sourceHash": "f29a3c3fa32d4b5bcd28d12fdcc66faf20fc7664210031645ce31bf7c964daef",
+          "assessedAt": "2026-12-02",
+          "contribution": {
+            "label": "Not established",
+            "basis": "insufficient allocation evidence",
+            "rationale": "Indexed primary PDF acknowledgements explicitly credit generative AI with code, analyses and drafting under author direction; exact model and mathematical-versus-expository allocation are not established."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-02",
+            "reportedDate": "2026-12-02",
+            "dateBasis": "Dated primary Hexagon version and indexed primary PDF, December2; not an arXiv identifier.",
+            "originalPublicationDate": "2026-12-02",
+            "collectionKind": "new"
+          }
+        }
+      }
+    ]
   }
 ]
