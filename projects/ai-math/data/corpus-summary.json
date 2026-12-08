@@ -1,157 +1,134 @@
 {
-  "sourceCount": 4306,
+  "sourceCount": 4312,
   "latestRun": {
-    "id": "2026-12-02-primary-refresh",
-    "recordedAt": "2026-12-02",
-    "refreshedThrough": "2026-12-02",
-    "runDateEuropeLondon": "2026-12-02",
+    "id": "2026-12-08-primary-refresh",
+    "recordedAt": "2026-12-08",
+    "refreshedThrough": "2026-12-08",
+    "runDateEuropeLondon": "2026-12-08",
     "collectionEnded": "2026-08-20",
-    "entryCount": 4306,
-    "claimCount": 4308,
-    "evidenceCutoff": "2026-12-02",
+    "entryCount": 4312,
+    "claimCount": 4314,
+    "evidenceCutoff": "2026-12-08",
     "model": null,
     "modelStatus": "Runtime model identifier not surfaced",
-    "summary": "Fourteen source-attributed provisional packages4364–4377; no existing assertions changed.",
+    "summary": "Six flagged primary packages4378–4383, recovering the unpublished interrupted run; no existing rows changed.",
     "changes": [
-      "Add14 flagged packages; preserve source-specific first-public dates, dependencies and AI-role uncertainties."
+      "Add6 provisional packages with explicit AI-role, novelty, chronology and verification questions. Kimberling novelty narrowed using v2 correction before first publication."
     ],
-    "coverageNote": "Rolling26November–2December plus supported backfill since20August, including November25 Malman and November30 original Gates proof. All14 mandatory/feed requests succeeded.3537 recent math metadata items screened for explicit AI disclosures; selected primary abstracts and sections read. Full-text, CS, registry, Rule30 and historical screening remain incomplete; continuous cutoff unchanged. Hexagon recent pages and Euclidean-prices full HTML retrieval failed, while indexed primary PDF/abstract text supports the flagged latter package.",
+    "coverageNote": "Rolling2–8December plus supported rechecks/backfill since20August. All14 collector requests succeeded; full-text, relevant-CS, registry, Rule30 and historical coverage remain partial. Mandatory sources fetched and selected primary claims/revisions read. No advance to continuous collectionEnded. Former3December temporary checkout disappeared before commit; this is a new clean publication attempt, not continuation of an unverified build.",
     "includeConfirmed": [],
     "includeFlagged": [
-      "4364",
-      "4365",
-      "4366",
-      "4367",
-      "4368",
-      "4369",
-      "4370",
-      "4371",
-      "4372",
-      "4373",
-      "4374",
-      "4375",
-      "4376",
-      "4377"
+      "4378",
+      "4379",
+      "4380",
+      "4381",
+      "4382",
+      "4383"
     ],
     "provisionalIds": [
-      "4364",
-      "4365",
-      "4366",
-      "4367",
-      "4368",
-      "4369",
-      "4370",
-      "4371",
-      "4372",
-      "4373",
-      "4374",
-      "4375",
-      "4376",
-      "4377"
+      "4378",
+      "4379",
+      "4380",
+      "4381",
+      "4382",
+      "4383"
     ],
     "existingRecordChanges": [],
     "recordDecisions": [
       {
-        "id": "4364",
+        "id": "4378",
         "disposition": "include_flagged",
-        "primary": "https://arxiv.org/abs/2612.02393v1",
-        "reason": "Further checking: Audit recursive rounding, arbitrary-measure quantile transport and formal-statement correspondence. Author checking is not an independent replay. Preserve points outside the original support and dimension two. The first package is Hexagon2611.01465v1 on November30; the December arXiv reformulation is not a second discovery."
+        "primary": "https://github.com/anthropics/formal-math/blob/9d13dac5bac6f5906b044da4b0d7fb114271117b/isp-hilbert-spaces/paper.tex",
+        "reason": "Further checking: Independently audit the construction, Reach/Split/Limit argument and Lean correspondence. DEVIATIONS.md substitutes a strong-limit construction and restricted estimates for norm-limit extensions, with 2delta_N instead of delta_N; check preservation of the theorem. Kernel checking is source-reported, not replayed here. Resolve opposite2023 claims and distinguish prior OpenAI hyperinvariant work. November14 is private proof production, not first publication."
       },
       {
-        "id": "4365",
+        "id": "4379",
         "disposition": "include_flagged",
-        "primary": "https://arxiv.org/abs/2612.01921v1",
-        "reason": "Further checking: Establish the exact mathematical AI role and model, and separate new examples/equivalence results from exposition and Liu's earlier example. Audit hypotheses on polarization, reductivity and singular metrics; full proof/novelty review and independent verification remain missing."
+        "primary": "https://hexagonmath.org/2612.00293v1",
+        "reason": "Further checking: Audit boundary preimages, propagation and modular-rank certificates and their Lean correspondence. Establish novelty beyond earlier sixth-power/quadratic-stabilization OpenAI family210, record3798, without counting that work again. No independent human proof review or local replay established. Retain partial tenth-power scope and distinguish a formalization claim from independent certification."
       },
       {
-        "id": "4366",
+        "id": "4380",
         "disposition": "include_flagged",
-        "primary": "https://arxiv.org/abs/2612.00728v1",
-        "reason": "Further checking: Verify lower-bound models, uniformity and variance-restricted subclasses, rate attainment and second-order impossibility, and novelty against the cited interval constructions. Clarify mathematical AI allocation. Educational/non-journal intent is not verification or an exclusion; no independent proof audit was established."
+        "primary": "https://hexagonmath.org/2612.00285v2",
+        "reason": "Further checking: Recover the precise AI declaration and any earlier qualifying version; audit flag-algebra certificates, equality/stability and Lean correspondence. The primary verification section uses native_decide, adding compiler correctness to the trusted basis rather than pure-kernel-only computation. Do not infer material frontier proof invention from the model acknowledgement. December3 is the sole public version event shown in the retrieved history, labeledv2; priority/version chronology remains provisional."
       },
       {
-        "id": "4367",
+        "id": "4381",
         "disposition": "include_flagged",
-        "primary": "https://arxiv.org/abs/2611.41681v1",
-        "reason": "Further checking: Independently check the Section3 calculation, slice truncations, localization and Gysin hypotheses, and distinguish the proved field result from the sketched arithmetic analogue. Author confidence and early circulation do not replace specialist review; exact model/theorem-level roles and full verification remain open."
+        "primary": "https://hexagonmath.org/2612.00290v1",
+        "reason": "Further checking: Audit the ratio-limit factorization, analyticity, endpoints and rational counterexample; compare with KoaOkano and classical zero-counting work. The earlier version omitted the prior full-interval proof; narrow novelty to the separately claimed factorization/ratio/counterexample rather than signs or monotonicity. Version history gives v1December3 and v2December4 despite a conflicting page-header date; preserve that discrepancy. No independent proof replay or novelty audit established."
       },
       {
-        "id": "4368",
+        "id": "4382",
         "disposition": "include_flagged",
-        "primary": "https://arxiv.org/abs/2611.41176v1",
-        "reason": "Further checking: Audit weighted cactus gaps, bridge contraction and repair chains, the exact even-order/simple/subcubic hypotheses and manuscript-to-Lean statement closure. Formal checking and correspondence are author-reported; no artifact was executed here. Confirm independent replay and precise model versions; do not conflate quasi-bisection with exact bisection."
+        "primary": "https://hexagonmath.org/2612.00235v1",
+        "reason": "Further checking: Inspect the printed game and191-equilibrium certificates, upper-bound proof and facet construction; establish audit performer, independence and scope. Check for earlier qualifying repository versions. No program was executed here. Keep distinct from the four-player exact45 and2x2x3 packages; a source-reported audit is not locally reproduced certification."
       },
       {
-        "id": "4369",
+        "id": "4383",
         "disposition": "include_flagged",
-        "primary": "https://arxiv.org/abs/2611.40645v1",
-        "reason": "Further checking: Check matching-data and non-singularity hypotheses, twisted extended-quotient multipliers, stabilizer algebras and compatibility/uniqueness. Establish novelty and dependencies within the author's series, including the distinct Galois-side construction package; independently audit proofs and exact AI roles."
-      },
-      {
-        "id": "4370",
-        "disposition": "include_flagged",
-        "primary": "https://arxiv.org/abs/2611.39117v1",
-        "reason": "Further checking: Audit conjugate-tuple rank, interpolation determinants, all embeddings and the noneffective constant. Compare scope with the earlier rational-logarithm paper and verify new-case novelty. Inspect the formal dependency/statement correspondence and what Section15 leaves unformalized; no independent replay or proof execution here."
-      },
-      {
-        "id": "4371",
-        "disposition": "include_flagged",
-        "primary": "https://arxiv.org/abs/2611.37603v1",
-        "reason": "Further checking: Verify asymptotic error/uniformity for fixed k,m, tableau weights and computed constants; compare genuinely new longer-chain results with earlier pair formulas. Author and model checks are not independent verification. Audit Lean statement correspondence and computations without inferring that all analytics or tables were independently replayed here."
-      },
-      {
-        "id": "4372",
-        "disposition": "include_flagged",
-        "primary": "https://arxiv.org/abs/2611.37564v1",
-        "reason": "Further checking: Audit residue-characteristic/tameness and relevance hypotheses, removal of positive-depth factors and the equivalence criterion. Distinguish this Galois-side construction from the later representation-to-parameter comparison paper and an unrestricted local Langlands theorem. Independent specialist review and detailed AI contribution evidence remain missing."
-      },
-      {
-        "id": "4373",
-        "disposition": "include_flagged",
-        "primary": "https://arxiv.org/abs/2611.37427v1",
-        "reason": "Further checking: Clarify the exact mathematical AI contribution and model behind the vague acknowledgement. Audit tameness, Brody/general-position assumptions, counting functions and error term, and novelty relative to Da Costa--Duval and Gaussier--Tsukamoto. No independent proof review or formal verification established."
-      },
-      {
-        "id": "4374",
-        "disposition": "include_flagged",
-        "primary": "https://arxiv.org/abs/2611.37339v1",
-        "reason": "Further checking: Obtain the full account announced as in preparation and independently check the nonzero root-count coefficient, all-to-graded ideal transfer, Lazard restrictions and Chebotarev argument. Verify conjecture scope and novelty; no programs were run here and the announcement is not independent verification. Preserve the specific class/rank/index, not a general Higman claim."
-      },
-      {
-        "id": "4375",
-        "disposition": "include_flagged",
-        "primary": "https://arxiv.org/abs/2611.33512v1",
-        "reason": "Further checking: Audit the trace criterion, Koszul/Fourier/Newton-sum argument and passage to the twisted antipode under the stated field/functor assumptions. Resolve the Astra-versus-Pro attribution discrepancy from primary metadata and manuscript. Confirm novelty and independent review; author checking is not a local replay or correctness certification."
-      },
-      {
-        "id": "4376",
-        "disposition": "include_flagged",
-        "primary": "https://arxiv.org/abs/2611.32235v1",
-        "reason": "Further checking: Audit polar/Carleson properties and the cyclicity obstruction under Holder and Dirichlet assumptions; compare novelty with the earlier Brown--Shields counterexamples and preserve the not-first-refutation distinction. Determine author verification and any independent review/formal evidence; none was established here."
-      },
-      {
-        "id": "4377",
-        "disposition": "include_flagged",
-        "primary": "https://hexagonmath.org/2612.00226v1",
-        "reason": "Further checking: Recover the currently inaccessible full primary HTML and audit the conditional tensor-geometry inputs, interval certificates, graph-rank cases and unconditional C7 construction. Indexed primary abstract/PDF text supports the claim and AI acknowledgement, not a full-proof audit. Lean covers only selected elementary parts, not the Python certificates; no artifact executed. Resolve exact AI role. Keep Hexagon2612.00226 and aiXiv2612.01066 distinct from the unrelated arXiv2612.01066."
+        "primary": "https://github.com/openai/math/blob/14ea6cac63e09eabec378c78c21b8c106640cc33/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/README.md",
+        "reason": "Further checking: Audit both constructions, invariants and companion dependencies, novelty and exact formal-statement correspondence. The Lean catalogue and Comparator configuration name a smooth-four-dimensional counterexample, but do not establish that a build or Comparator ran; no build log or independent replay was established. Do not describe all six papers as formally verified. Reconcile the publisherDecember4 edition/history label with the first observed repository commitDecember5 00:56:16UTC. The ledger uses the supported public commit day; priority remains provisional."
       }
     ],
-    "quarantinedCandidates": [],
+    "quarantinedCandidates": [
+      {
+        "primary": "https://hexagonmath.org/2612.00295v1",
+        "reason": "Earlier Zenodo chronology/claim correspondence not recovered."
+      },
+      {
+        "primary": "https://hexagonmath.org/2612.00292v1",
+        "reason": "Conflicting indexed title associations; exact identity unresolved."
+      },
+      {
+        "primary": "https://hexagonmath.org/2612.00291v1",
+        "reason": "Nash versus quantum-message identity and earlier chronology unresolved."
+      },
+      {
+        "primary": "https://hexagonmath.org/2612.00277v1",
+        "reason": "Exact Davenport-Heilbronn identifier unresolved."
+      },
+      {
+        "primary": "https://hexagonmath.org/2612.00264v1",
+        "reason": "Earlier chronology and primary AI connection not recovered."
+      },
+      {
+        "primary": "https://hexagonmath.org/2612.00262v1",
+        "reason": "AI attribution found, bounded theorem/dependencies not safely retrieved."
+      },
+      {
+        "primary": "https://hexagonmath.org/2612.00267v1",
+        "reason": "AI attribution found, exact radical-testing input model and hypotheses not recovered."
+      },
+      {
+        "primary": "https://hexagonmath.org/2612.00740v2",
+        "reason": "Primary AI provenance found, but exact bounded theorem not retrieved."
+      },
+      {
+        "primary": "https://alpo.ge/",
+        "reason": "New abc/multiple-conjecture announcement is a secondary lead; a dated primary bounded statement and safe package ownership not yet recovered."
+      }
+    ],
     "excludedCandidates": [
       {
         "primary": "https://arxiv.org/abs/2612.00887",
-        "reason": "Exposition/recombination of the existing Alpoege-Claude RH package, not a separately qualifying new result established."
+        "reason": "Existing RH exposition, no separately qualifying result."
       },
       {
-        "primary": "https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/README.md",
-        "reason": "Already recorded family379 as4344; new news coverage is not a new result."
+        "primary": "https://arxiv.org/abs/2612.05057",
+        "reason": "Email-only unverified AI notes do not establish a public bounded AI result; no inference that the tilting theorem is AI-generated."
+      },
+      {
+        "primary": "https://www.anthropic.com/research/finding-logic-bugs",
+        "reason": "Historical software benchmark, outside mathematical-result corpus."
       }
     ],
-    "sourceRechecks": "Read4093-item pending review queue; rotating ordinary record1233 has unchanged v1. Hadwiger/Seymour and MIT RH checks unchanged. Anthropic lattice history unchanged; issue57 has no author response and is not an authoritative correction. Mandatory Kato/Landis/Sendov14/OpenAI history unchanged; Anthropic August zeta claim unchanged. Recent4362/4363 Hexagon retrieval failed; retain their flags, no unsupported correction or clearance. Source dates use saved public listing days, not automatically arXiv submission timestamps.",
+    "sourceRechecks": "Pending review queue read, not treated as completed verification. Kato/Landis/Sendov14 unchanged hashes. OpenAI family381 new relative to published corpus; no earlier exotic-four-sphere row found. Anthropic invariant-subspace path remains first release. Kimberling revision acknowledges prior monotonicity and gives direct Codex proof attribution. Existing recent/provisional metadata and MIT RH status rechecked; no supported correction or flag clearance established.",
     "retrievalFailures": [
-      "Hexagon4362/4363 and Euclidean-prices full HTML inaccessible through web retrieval; indexed primary text used only where expressly recorded"
+      "Some new Hexagon and author-page leads inaccessible; bounded claims/identity not inferred from secondary coverage."
     ],
     "artifactsExecuted": false
   },
-  "description": "4306 source-included, AI-coded, unreviewed."
+  "description": "4312 source-included, AI-coded, unreviewed."
 }

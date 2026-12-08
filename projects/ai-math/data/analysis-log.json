@@ -67796,5 +67796,135 @@
       "Hexagon4362/4363 and Euclidean-prices full HTML inaccessible through web retrieval; indexed primary text used only where expressly recorded"
     ],
     "artifactsExecuted": false
+  },
+  {
+    "id": "2026-12-08-primary-refresh",
+    "recordedAt": "2026-12-08",
+    "refreshedThrough": "2026-12-08",
+    "runDateEuropeLondon": "2026-12-08",
+    "collectionEnded": "2026-08-20",
+    "entryCount": 4312,
+    "claimCount": 4314,
+    "evidenceCutoff": "2026-12-08",
+    "model": null,
+    "modelStatus": "Runtime model identifier not surfaced",
+    "summary": "Six flagged primary packages4378–4383, recovering the unpublished interrupted run; no existing rows changed.",
+    "changes": [
+      "Add6 provisional packages with explicit AI-role, novelty, chronology and verification questions. Kimberling novelty narrowed using v2 correction before first publication."
+    ],
+    "coverageNote": "Rolling2–8December plus supported rechecks/backfill since20August. All14 collector requests succeeded; full-text, relevant-CS, registry, Rule30 and historical coverage remain partial. Mandatory sources fetched and selected primary claims/revisions read. No advance to continuous collectionEnded. Former3December temporary checkout disappeared before commit; this is a new clean publication attempt, not continuation of an unverified build.",
+    "includeConfirmed": [],
+    "includeFlagged": [
+      "4378",
+      "4379",
+      "4380",
+      "4381",
+      "4382",
+      "4383"
+    ],
+    "provisionalIds": [
+      "4378",
+      "4379",
+      "4380",
+      "4381",
+      "4382",
+      "4383"
+    ],
+    "existingRecordChanges": [],
+    "recordDecisions": [
+      {
+        "id": "4378",
+        "disposition": "include_flagged",
+        "primary": "https://github.com/anthropics/formal-math/blob/9d13dac5bac6f5906b044da4b0d7fb114271117b/isp-hilbert-spaces/paper.tex",
+        "reason": "Further checking: Independently audit the construction, Reach/Split/Limit argument and Lean correspondence. DEVIATIONS.md substitutes a strong-limit construction and restricted estimates for norm-limit extensions, with 2delta_N instead of delta_N; check preservation of the theorem. Kernel checking is source-reported, not replayed here. Resolve opposite2023 claims and distinguish prior OpenAI hyperinvariant work. November14 is private proof production, not first publication."
+      },
+      {
+        "id": "4379",
+        "disposition": "include_flagged",
+        "primary": "https://hexagonmath.org/2612.00293v1",
+        "reason": "Further checking: Audit boundary preimages, propagation and modular-rank certificates and their Lean correspondence. Establish novelty beyond earlier sixth-power/quadratic-stabilization OpenAI family210, record3798, without counting that work again. No independent human proof review or local replay established. Retain partial tenth-power scope and distinguish a formalization claim from independent certification."
+      },
+      {
+        "id": "4380",
+        "disposition": "include_flagged",
+        "primary": "https://hexagonmath.org/2612.00285v2",
+        "reason": "Further checking: Recover the precise AI declaration and any earlier qualifying version; audit flag-algebra certificates, equality/stability and Lean correspondence. The primary verification section uses native_decide, adding compiler correctness to the trusted basis rather than pure-kernel-only computation. Do not infer material frontier proof invention from the model acknowledgement. December3 is the sole public version event shown in the retrieved history, labeledv2; priority/version chronology remains provisional."
+      },
+      {
+        "id": "4381",
+        "disposition": "include_flagged",
+        "primary": "https://hexagonmath.org/2612.00290v1",
+        "reason": "Further checking: Audit the ratio-limit factorization, analyticity, endpoints and rational counterexample; compare with KoaOkano and classical zero-counting work. The earlier version omitted the prior full-interval proof; narrow novelty to the separately claimed factorization/ratio/counterexample rather than signs or monotonicity. Version history gives v1December3 and v2December4 despite a conflicting page-header date; preserve that discrepancy. No independent proof replay or novelty audit established."
+      },
+      {
+        "id": "4382",
+        "disposition": "include_flagged",
+        "primary": "https://hexagonmath.org/2612.00235v1",
+        "reason": "Further checking: Inspect the printed game and191-equilibrium certificates, upper-bound proof and facet construction; establish audit performer, independence and scope. Check for earlier qualifying repository versions. No program was executed here. Keep distinct from the four-player exact45 and2x2x3 packages; a source-reported audit is not locally reproduced certification."
+      },
+      {
+        "id": "4383",
+        "disposition": "include_flagged",
+        "primary": "https://github.com/openai/math/blob/14ea6cac63e09eabec378c78c21b8c106640cc33/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/README.md",
+        "reason": "Further checking: Audit both constructions, invariants and companion dependencies, novelty and exact formal-statement correspondence. The Lean catalogue and Comparator configuration name a smooth-four-dimensional counterexample, but do not establish that a build or Comparator ran; no build log or independent replay was established. Do not describe all six papers as formally verified. Reconcile the publisherDecember4 edition/history label with the first observed repository commitDecember5 00:56:16UTC. The ledger uses the supported public commit day; priority remains provisional."
+      }
+    ],
+    "quarantinedCandidates": [
+      {
+        "primary": "https://hexagonmath.org/2612.00295v1",
+        "reason": "Earlier Zenodo chronology/claim correspondence not recovered."
+      },
+      {
+        "primary": "https://hexagonmath.org/2612.00292v1",
+        "reason": "Conflicting indexed title associations; exact identity unresolved."
+      },
+      {
+        "primary": "https://hexagonmath.org/2612.00291v1",
+        "reason": "Nash versus quantum-message identity and earlier chronology unresolved."
+      },
+      {
+        "primary": "https://hexagonmath.org/2612.00277v1",
+        "reason": "Exact Davenport-Heilbronn identifier unresolved."
+      },
+      {
+        "primary": "https://hexagonmath.org/2612.00264v1",
+        "reason": "Earlier chronology and primary AI connection not recovered."
+      },
+      {
+        "primary": "https://hexagonmath.org/2612.00262v1",
+        "reason": "AI attribution found, bounded theorem/dependencies not safely retrieved."
+      },
+      {
+        "primary": "https://hexagonmath.org/2612.00267v1",
+        "reason": "AI attribution found, exact radical-testing input model and hypotheses not recovered."
+      },
+      {
+        "primary": "https://hexagonmath.org/2612.00740v2",
+        "reason": "Primary AI provenance found, but exact bounded theorem not retrieved."
+      },
+      {
+        "primary": "https://alpo.ge/",
+        "reason": "New abc/multiple-conjecture announcement is a secondary lead; a dated primary bounded statement and safe package ownership not yet recovered."
+      }
+    ],
+    "excludedCandidates": [
+      {
+        "primary": "https://arxiv.org/abs/2612.00887",
+        "reason": "Existing RH exposition, no separately qualifying result."
+      },
+      {
+        "primary": "https://arxiv.org/abs/2612.05057",
+        "reason": "Email-only unverified AI notes do not establish a public bounded AI result; no inference that the tilting theorem is AI-generated."
+      },
+      {
+        "primary": "https://www.anthropic.com/research/finding-logic-bugs",
+        "reason": "Historical software benchmark, outside mathematical-result corpus."
+      }
+    ],
+    "sourceRechecks": "Pending review queue read, not treated as completed verification. Kato/Landis/Sendov14 unchanged hashes. OpenAI family381 new relative to published corpus; no earlier exotic-four-sphere row found. Anthropic invariant-subspace path remains first release. Kimberling revision acknowledges prior monotonicity and gives direct Codex proof attribution. Existing recent/provisional metadata and MIT RH status rechecked; no supported correction or flag clearance established.",
+    "retrievalFailures": [
+      "Some new Hexagon and author-page leads inaccessible; bounded claims/identity not inferred from secondary coverage."
+    ],
+    "artifactsExecuted": false
   }
 ]
