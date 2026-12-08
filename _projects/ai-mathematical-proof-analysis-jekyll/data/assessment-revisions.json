@@ -233533,5 +233533,212 @@
         }
       }
     ]
+  },
+  {
+    "version": "1.2.0",
+    "assessedAt": "2026-12-08",
+    "snapshotHash": "513ed058b6a569914ef1643e19ceb0ff924737634dd86d6440eab28e1593fba9",
+    "changes": [
+      {
+        "id": "4378",
+        "from": null,
+        "to": {
+          "category": "Superhuman",
+          "confidence": "high",
+          "placement": "best-estimate",
+          "frontierContribution": {
+            "status": "material",
+            "role": "AI-led (reported)",
+            "rationale": "An internal Claude research model produced the proof and Lean formalization; Anthropic researchers report reading and confirming the argument and improving its presentation. Exact internal model version is not surfaced. Reported generation concerns this mathematical result, not solely later formalization or editing.",
+            "evidenceSourceIds": [
+              "Daily20261208_4378",
+              "Daily20261208_4378_role"
+            ],
+            "sourceHash": "b78d56c4e1a8e7be3c16a7ba34fbf58968cf1fab8429649845ad9010596142f2",
+            "assessedAt": "2026-12-08",
+            "evidenceSummary": "Primary bounded claim and generation provenance read. No artifact executed; independent checking, correspondence and chronology remain flagged."
+          },
+          "rationale": "The reported contraction completely answers the classical complex Hilbert-space invariant subspace problem negatively, not merely the hyperinvariant variant. Correctness remains provisional.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human frontier before A counterexample to the invariant subspace problem on l2, restricted to the exact bounded claim, prior subcases and dependencies rather than broader conjectures or verification status.",
+          "sourceHash": "b78d56c4e1a8e7be3c16a7ba34fbf58968cf1fab8429649845ad9010596142f2",
+          "assessedAt": "2026-12-08",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "individual source reading; reported allocation, not reconstructed",
+            "rationale": "An internal Claude research model produced the proof and Lean formalization; Anthropic researchers report reading and confirming the argument and improving its presentation. Exact internal model version is not surfaced. Reported generation concerns this mathematical result, not solely later formalization or editing."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-03",
+            "reportedDate": "2026-12-02",
+            "dateBasis": "First supported official public package is PR72 on December2, created18:10:48UTC, merged18:16:58UTC, head9d13dac; private productionNovember14 is not public release.",
+            "originalPublicationDate": "2026-12-02",
+            "collectionKind": "new"
+          }
+        }
+      },
+      {
+        "id": "4379",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "Seventh-through-ninth symmetric powers and the sharpened boundary are substantial subcases beyond earlier sixth-power work, not unrestricted Foulkes.",
+          "alternatives": [
+            "Expected",
+            "Superhuman"
+          ],
+          "comparator": "The human frontier before Foulkes' conjecture at the quadratic boundary and for the seventh, eighth and ninth symmetric powers, restricted to the exact bounded claim, prior subcases and dependencies rather than broader conjectures or verification status.",
+          "sourceHash": "ff7f352f7a67e7fe6074d10c9ad9bb1d908b356c5bb3424fd497edfba92d31b7",
+          "assessedAt": "2026-12-08",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "source-pinned reported attribution; not reconstructed",
+            "rationale": "The dated primary provenance credits GPT-6.2 Astra with all mathematical proofs, and GPT-6.2 Astra plus GPT-6.1 Sol with Lean formalization; no human understanding is declared."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-03",
+            "reportedDate": "2026-12-03",
+            "dateBasis": "Dated primary version1, December3, with direct proof/model attribution.",
+            "originalPublicationDate": "2026-12-03",
+            "collectionKind": "new"
+          }
+        }
+      },
+      {
+        "id": "4380",
+        "from": null,
+        "to": {
+          "category": "Superhuman",
+          "confidence": "high",
+          "placement": "tentative",
+          "frontierContribution": {
+            "status": "unclear",
+            "role": "Not established",
+            "rationale": "A focused source reading has not yet established the AI's mathematical contribution to this frontier result.",
+            "evidenceSourceIds": []
+          },
+          "rationale": "The reported sharp density settles the exact1984 Frankl-Furedi target. High historical confidence is separate from unclear AI allocation, leaving AI-frontier placement tentative.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human frontier before The Turan density of K4-minus is 2/7, restricted to the exact bounded claim, prior subcases and dependencies rather than broader conjectures or verification status.",
+          "sourceHash": "f31178aad2da9e2f58d66a93273170bbdda0f1eae4fe0378b715dcfa698bebbc",
+          "assessedAt": "2026-12-08",
+          "contribution": {
+            "label": "Not established",
+            "basis": "insufficient allocation evidence",
+            "rationale": "The primary abstract explicitly acknowledges Claude Fable5.2; authors say they checked the overall approach and many parts but have not digested every detail. Exact mathematical-versus-drafting AI allocation is not recovered."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-03",
+            "reportedDate": "2026-12-03",
+            "dateBasis": "Primary history shows a single public version event, v2 onDecember3; manuscript label and public history preserved rather than inventing a v1 date.",
+            "originalPublicationDate": "2026-12-03",
+            "collectionKind": "new"
+          }
+        }
+      },
+      {
+        "id": "4381",
+        "from": null,
+        "to": {
+          "category": "Expected",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The factorization, ratio analysis and finite counterexample are plausibly normal specialist research. Prior monotonicity is removed from novelty credit. Expected is not a correctness endorsement.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human frontier before Signs and ratio limits for Kimberling's reciprocal floor series, restricted to the exact bounded claim, prior subcases and dependencies rather than broader conjectures or verification status.",
+          "sourceHash": "8b5c35d3aaad8e228e41393d75495a15fd76359f27a4202f5868c76bf1b73500",
+          "assessedAt": "2026-12-08",
+          "contribution": {
+            "label": "Shared (reported)",
+            "basis": "source-pinned reported attribution; not reconstructed",
+            "rationale": "The primary v2 provenance credits OpenAI Codex with the factorization, counterexample, arithmetic checks and drafting under Tan direction; exact model version is not reported."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-03",
+            "reportedDate": "2026-12-03",
+            "dateBasis": "First-public v1December3; revised v2 historyDecember4 is a correction event, not a second discovery. Header/history discrepancy explicitly retained.",
+            "originalPublicationDate": "2026-12-03",
+            "collectionKind": "new"
+          }
+        }
+      },
+      {
+        "id": "4382",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "Certified finite lower bounds and larger-player upper bounds are substantial specialist progress, not a matching five-player optimum.",
+          "alternatives": [
+            "Expected",
+            "Superhuman"
+          ],
+          "comparator": "The human frontier before Bounds on Nash equilibria in five-player binary games, restricted to the exact bounded claim, prior subcases and dependencies rather than broader conjectures or verification status.",
+          "sourceHash": "71a91de77ef3d93cb05c4bcefb47aafd80c49b009eebfc233bf565c8696dd593",
+          "assessedAt": "2026-12-08",
+          "contribution": {
+            "label": "Shared (reported)",
+            "basis": "source-pinned reported attribution; not reconstructed",
+            "rationale": "Primary provenance credits Codex GPT-6.2-Astra max with arguments, computational certificates and manuscript under contributor direction; the contributor reports independent audits and only partial understanding."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-03",
+            "reportedDate": "2026-12-02",
+            "dateBasis": "Dated primary version1December2 with direct mathematical AI attribution.",
+            "originalPublicationDate": "2026-12-02",
+            "collectionKind": "new"
+          }
+        }
+      },
+      {
+        "id": "4383",
+        "from": null,
+        "to": {
+          "category": "Superhuman",
+          "confidence": "high",
+          "placement": "best-estimate",
+          "frontierContribution": {
+            "status": "material",
+            "role": "AI-led (reported)",
+            "rationale": "OpenAI directly attributes repository manuscripts and proof artifacts to an unnamed internal model. Exact family-level human/model allocation and model identity are not surfaced. Reported generation concerns this mathematical result, not solely later formalization or editing.",
+            "evidenceSourceIds": [
+              "Daily20261208_4383",
+              "Daily20261208_4383_role"
+            ],
+            "sourceHash": "8b7cb3ebf5a3e72d4e600190082d447d3f764a0539c02071c2d0c474cba8f984",
+            "assessedAt": "2026-12-08",
+            "evidenceSummary": "Primary bounded claim and generation provenance read. No artifact executed; independent checking, correspondence and chronology remain flagged."
+          },
+          "rationale": "The reported exotic smooth four-sphere would negatively settle the exact long-standing smooth dimension-four Poincare target. This historical judgment is not proof acceptance or verification of all companion claims.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human frontier before OpenAI family381: exotic four-spheres and the smooth Poincare conjecture, restricted to the exact bounded claim, prior subcases and dependencies rather than broader conjectures or verification status.",
+          "sourceHash": "8b7cb3ebf5a3e72d4e600190082d447d3f764a0539c02071c2d0c474cba8f984",
+          "assessedAt": "2026-12-08",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "individual source reading; reported allocation, not reconstructed",
+            "rationale": "OpenAI directly attributes repository manuscripts and proof artifacts to an unnamed internal model. Exact family-level human/model allocation and model identity are not surfaced. Reported generation concerns this mathematical result, not solely later formalization or editing."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-07",
+            "reportedDate": "2026-12-05",
+            "dateBasis": "First observed versioned repository publication14ea6cac December5 00:56:16UTC; manuscripts/history labelDecember4. Use observed public commit day, retain discrepancy and recheck earlier announcement evidence.",
+            "originalPublicationDate": "2026-12-05",
+            "collectionKind": "new"
+          }
+        }
+      }
+    ]
   }
 ]
