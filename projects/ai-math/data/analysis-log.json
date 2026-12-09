@@ -68109,5 +68109,96 @@
       "Earlier linked Zenodo release dates/theorem correspondence inaccessible; flagged per record."
     ],
     "artifactsExecuted": false
+  },
+  {
+    "id": "2026-12-09-z-coverage-catchup",
+    "recordedAt": "2026-12-09",
+    "refreshedThrough": "2026-12-09",
+    "runDateEuropeLondon": "2026-12-09",
+    "collectionEnded": "2026-08-20",
+    "entryCount": 4324,
+    "claimCount": 4326,
+    "evidenceCutoff": "2026-12-09",
+    "model": null,
+    "modelStatus": "Runtime model identifier not surfaced",
+    "summary": "One provisional historical omission4395; durable retrospective catch-up started, not complete.",
+    "changes": [
+      "Add the source-reported principal-block Eaton-Moreto inequality with precise shared AI role and date/verification caveats."
+    ],
+    "coverageNote": "Requested retrospective catch-up from21August to9December, including auditing earlier completeness. Durable version inventory is being harvested from official OAI, explicitly a retrospective superset rather than an exact historical announcement replay. Full-text/disposition work remains incomplete; continuous collectionEnded stays20August. This independently supported omission predates even that boundary, so prior claims of exhaustive detection need auditing rather than merely advancing a date.",
+    "includeConfirmed": [],
+    "includeFlagged": [
+      "4395"
+    ],
+    "provisionalIds": [
+      "4395"
+    ],
+    "existingRecordChanges": [],
+    "recordDecisions": [
+      {
+        "id": "4395",
+        "disposition": "include_flagged",
+        "primary": "https://arxiv.org/abs/2608.16398v1",
+        "reason": "Further checking: Audit the character-degree inequality, principal-block restriction and CFSG/strong-McKay dependencies; retain the Dade conditional rather than announcing a full unconditional Eaton-Moreto solution. Map retained AI steps after human simplification and establish independent verification and novelty. The dated arXivv1 was submitted17August; historical public-listing evidence suggests18August but the exact primary announcement archive was not recovered. The ledger retains the dated version day with this explicit first-public uncertainty. No proof artifact was executed."
+      }
+    ],
+    "quarantinedCandidates": [
+      {
+        "primary": "https://hexagonmath.org/2612.00295v1",
+        "reason": "Earlier Zenodo chronology/claim correspondence not recovered."
+      },
+      {
+        "primary": "https://hexagonmath.org/2612.00292v1",
+        "reason": "Conflicting indexed title associations; exact identity unresolved."
+      },
+      {
+        "primary": "https://hexagonmath.org/2612.00291v1",
+        "reason": "Nash versus quantum-message identity and earlier chronology unresolved."
+      },
+      {
+        "primary": "https://hexagonmath.org/2612.00277v1",
+        "reason": "Exact Davenport-Heilbronn identifier unresolved."
+      },
+      {
+        "primary": "https://hexagonmath.org/2612.00264v1",
+        "reason": "Earlier chronology and primary AI connection not recovered."
+      },
+      {
+        "primary": "https://hexagonmath.org/2612.00262v1",
+        "reason": "AI attribution found, bounded theorem/dependencies not safely retrieved."
+      },
+      {
+        "primary": "https://hexagonmath.org/2612.00267v1",
+        "reason": "AI attribution found, exact radical-testing input model and hypotheses not recovered."
+      },
+      {
+        "primary": "https://hexagonmath.org/2612.00740v2",
+        "reason": "Primary AI provenance found, but exact bounded theorem not retrieved."
+      },
+      {
+        "primary": "https://alpo.ge/",
+        "reason": "New abc/multiple-conjecture announcement is a secondary lead; a dated primary bounded statement and safe package ownership not yet recovered."
+      },
+      {
+        "primary": "https://alpo.ge/statements_only.tar.gz",
+        "reason": "Recovered linked primary lead, but dated bounded statements, ownership/package identity and AI attribution not inspected; archive not executed."
+      }
+    ],
+    "excludedCandidates": [
+      {
+        "primary": "https://arxiv.org/html/2602.06900v1",
+        "reason": "Automated AI hits are conference/bibliography names, not direct mathematical AI contribution."
+      },
+      {
+        "primary": "https://arxiv.org/pdf/math/0402195",
+        "reason": "Historical formula-sign typo correction alone does not establish a separately qualifying new result."
+      }
+    ],
+    "sourceRechecks": "Primary v1 abstract, theorem and AI provenance for2608.16398 read. Full corpus identifier/title/claim deduplication found no owning package. No existing record correction or clearance established.",
+    "retrievalFailures": [
+      "Historical26August announcement-action manifest unavailable; current OAI metadata cannot exactly replay it.",
+      "Full-text and relevant-CS/non-arXiv inventories remain unfinished; see durable coverage-catchup/status.json."
+    ],
+    "artifactsExecuted": false
   }
 ]

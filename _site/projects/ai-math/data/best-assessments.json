@@ -2,22 +2,22 @@
   "_meta": {
     "version": "1.2.0",
     "assessedAt": "2026-12-09",
-    "recordCount": 4325,
-    "sourceHash": "e9986743b14cdd5fd7af61c43d4d2b5c43f71526322ed1be8b0c90ceebd01a08",
+    "recordCount": 4326,
+    "sourceHash": "34dc2f7ec3d0e7c5573f3d77c0de2f34d789aeb995115761adec244004940fcb",
     "method": "Transparent batch triage plus source-pinned individual AI assessments and contribution readings; no new proof verification or human review",
-    "individuallyAssessed": 3634,
+    "individuallyAssessed": 3635,
     "frontierContributionReviews": 554,
     "comparator": "The human mathematical frontier immediately before the report. Ordinary specialist research is Expected; substantial non-routine work is Difficult; a reported complete settlement of a genuinely open long-standing target crosses that task-specific frontier. A timed human comparison is not required.",
     "counts": {
       "Expected": 1854,
-      "Difficult": 1822,
+      "Difficult": 1823,
       "Superhuman": 556,
       "Unassessed": 93
     },
     "bandCounts": {
       "assigned:Expected": 106,
       "candidate:Expected": 1748,
-      "assigned:Difficult": 588,
+      "assigned:Difficult": 589,
       "candidate:Difficult": 1234,
       "assigned:Superhuman": 525,
       "candidate:Superhuman": 31,
@@ -153528,6 +153528,39 @@
         "dateBasis": "arXiv v1 submitted December7 08:57:05UTC, publicly listed December8; submission date is the version date, and December8 the supported listing/observation date.",
         "originalPublicationDate": "2026-12-07",
         "collectionKind": "new"
+      },
+      "reviewReasons": [
+        "Possible breakthrough / disputed difficulty"
+      ]
+    },
+    "4395": {
+      "category": "Difficult",
+      "confidence": "medium",
+      "rationale": "The principal-block inequality is substantial finite-group character-theory progress with CFSG and strong McKay dependencies. It proves one direction and a conditional corollary, not the full unconditional Eaton-Moreto conjecture. Human revision and AI contribution are separately recorded.",
+      "alternatives": [
+        "Expected",
+        "Superhuman"
+      ],
+      "comparator": "Specialist frontier for the exact principal-block inequality, not unconditional settlement of the full conjecture.",
+      "evidenceSourceIds": [
+        "Catchup20261209_4395",
+        "Catchup20261209_4395_role"
+      ],
+      "sourceHash": "40f5df6a288e1b23d103229bf82f43509555583040f0c77c63a2c773c93a3650",
+      "assessedAt": "2026-12-09",
+      "method": "individual-AI-assessment",
+      "placement": "best-estimate",
+      "contribution": {
+        "label": "Shared (reported)",
+        "basis": "source-pinned reported attribution; not reconstructed",
+        "rationale": "Arranz, Gomez-Serrano, Navarro and Schaeffer Fry describe a ChatGPT-5.6-Sol/Claude Fable5 workflow producing an initial block-free proof under human direction, then helping obtain the stronger principal-block result. Humans simplified/revised and wrote the presented proof; sole-AI authorship is not claimed."
+      },
+      "collection": {
+        "firstCollectedDate": "2026-12-09",
+        "reportedDate": "2026-08-17",
+        "dateBasis": "Dated primary arXivv1 submitted2026-08-17 10:52:57UTC; first public announcement day is uncertain (18August corroborated by an external listing), not treated as a new December result.",
+        "originalPublicationDate": "2026-08-17",
+        "collectionKind": "backfill"
       },
       "reviewReasons": [
         "Possible breakthrough / disputed difficulty"
