@@ -6,9 +6,9 @@
     "completionEnvelopeRuleVersion": "1.0.0",
     "legacyChallengePolicyVersion": "0.1.0 (legacy source-history fields only)",
     "classificationUnit": "mathematical result",
-    "corpusStatus": "4323 source-included, AI-coded, unreviewed",
+    "corpusStatus": "4324 source-included, AI-coded, unreviewed",
     "scope": "Source-included, AI-coded, unreviewed v0.2 result corpus with ten retained Full profiles and evidence-backed Minimal profiles for every other result.",
-    "sourceIncludedCount": 4323,
+    "sourceIncludedCount": 4324,
     "sourceIdAliases": {
       "25--1": "deletion-codes-2025:binary-two-deletion",
       "25--2": "alphaevolve-2025:matrix-4x4",
@@ -31,14 +31,14 @@
       "25--19": "human-ai-itp-2025:grover-retraction",
       "25--20": "extremal-descendant-2025:integrals"
     },
-    "recordCount": 4325,
+    "recordCount": 4326,
     "fullRecordCount": 10,
-    "minimalRecordCount": 4315,
-    "pendingTaxonomyCount": 3922,
+    "minimalRecordCount": 4316,
+    "pendingTaxonomyCount": 3923,
     "substantivelyCodedRecordCount": 403,
     "replayedHereCount": 0,
     "completionInvariantIncompleteCount": 180,
-    "ambiguousIncompleteCount": 4045,
+    "ambiguousIncompleteCount": 4046,
     "structurallyIncompleteCount": 0,
     "superhumanAssignedCount": 47,
     "superhumanReachableIncompleteCount": 24,
@@ -49,13 +49,13 @@
     "unusedFutureOverlayCount": 0,
     "sourceCorpusCollectionEnded": "2026-08-20",
     "sourceCorpusRefreshedThrough": "2026-12-09",
-    "sourceCoverageNote": "Retry of December8 23:59 Europe/London refresh, rolling2–8December. December9 work rechecks these pinned primary pages, not a completed new daily search. Mathematics/CS metadata screened; historical/full-text/registry/Rule30 coverage partial. Initial registry DNS failure later recovered but feed screening incomplete; linked Zenodo chronology inaccessible. Continuous collectionEnded remains August20.",
+    "sourceCoverageNote": "Requested retrospective catch-up from21August to9December, including auditing earlier completeness. Durable version inventory is being harvested from official OAI, explicitly a retrospective superset rather than an exact historical announcement replay. Full-text/disposition work remains incomplete; continuous collectionEnded stays20August. This independently supported omission predates even that boundary, so prior claims of exhaustive detection need auditing rather than merely advancing a date.",
     "reviewedCorrectionSetId": "reviewed-source-corrections-2026-10-30",
     "reviewedCorrectionCount": 176,
     "sourceSnapshot": {
-      "scoredLedgerSha256": "2c56bc9dbefba3658c1e0aad9d39367248bb43ab8743fbeaa49297dfb6cb3bd0",
-      "referenceMapSha256": "177be9c93f65df34d17e29ab9c61b390afb7ba19aaa07df744cf21280e83fd0c",
-      "analysisLogSha256": "5d860eb07a8f60d023c22da38a806ef00fae8087c627725f7d625993cb488608"
+      "scoredLedgerSha256": "a51467b7ede91831f5f5435833b4277bb2b1352c4446c1e31d4e21a15db25d4c",
+      "referenceMapSha256": "a271ae9e39158ba05ecfb70be779aa8d6c7f666593c17d7f47c5bd1617975bee",
+      "analysisLogSha256": "f00572042622fc6bf8d06638b0f7adb1ed3a6d4aad80867b2240f473186c9817"
     },
     "growthValidationBaseline": {
       "baselineId": "source-corpus-2026-08-15",
@@ -66,6 +66,7 @@
       "transitionId": "source-corpus-transition-2026-08-20-519"
     },
     "defaultLeadingIds": [
+      "4395",
       "4394",
       "4393",
       "4392",
@@ -74,8 +75,7 @@
       "4389",
       "4388",
       "4387",
-      "4386",
-      "4385"
+      "4386"
     ],
     "migrationBoundary": "Legacy 0.1.0 and policy 1.0.0 categories remain labelled source history; browse output uses policy 1.1.0 mathematical-history categories with assurance displayed separately.",
     "reviewBoundary": "All AI-assisted corpus codings remain unreviewed until the published two-human-coder release gate is completed."
@@ -1331374,6 +1331374,300 @@
       "reviewStatus": "unreviewed",
       "reviewer": "unknown",
       "notes": "Further checking:audit component actions, multiplicity-space projective modules, prescribed normalization and conditional extension beyond cuspidal series. Verify corrections/dependencies on the revised Arote–Mishra paper and Ohara comparison. It is not unrestricted local Langlands. Compare with existing4369/4372 to retain distinct finite-quotient/depth-zero scope; no matching title/identifier found in the full-corpus scan. Exact model/theorem allocation and independent review remain missing. First-public basis: arXiv v1 submitted December7 08:57:05UTC, publicly listed December8; submission date is the version date, and December8 the supported listing/observation date."
+    }
+  },
+  "4395": {
+    "schemaVersion": "0.2.0",
+    "profile": "minimal",
+    "taxonomyVersion": "0.2.0",
+    "recordRevision": 2,
+    "recordType": "result",
+    "resultId": "result-4395",
+    "sourceIncludedId": "4395",
+    "claim": "The paper reports that, for a finite group G with nonabelian Sylow p-subgroup P and smallest nonlinear irreducible character degree m(P), some irreducible character in the principal p-block has p-part of its degree strictly greater than one and at most m(P). This proves one inequality; the full principal-block Eaton-Moreto conclusion is conditional on Dade's Projective conjecture.",
+    "sources": [
+      {
+        "sourceId": "Catchup20261209_4395",
+        "sourceType": "preprint",
+        "role": "Primary result and challenge-context evidence",
+        "title": "On the Eaton-Moreto conjecture for principal blocks of finite groups — dated primary version and bounded claim",
+        "url": "https://arxiv.org/abs/2608.16398v1",
+        "accessed": "2026-12-09",
+        "evidenceRelation": "primary_source"
+      },
+      {
+        "sourceId": "Catchup20261209_4395_role",
+        "sourceType": "preprint",
+        "role": "Supporting or independent evidence",
+        "title": "Primary proof contribution and human revision acknowledgement",
+        "url": "https://arxiv.org/html/2608.16398v1",
+        "accessed": "2026-12-09",
+        "evidenceRelation": "secondary_source"
+      }
+    ],
+    "facets": {
+      "mathematics": {
+        "status": "unclassified",
+        "rationale": "The supplied MSC path (20) does not reach a supported M3 code; the former shallow assignment is unpublished until claim-level classification is completed.",
+        "evidenceSourceIds": [
+          "Catchup20261209_4395",
+          "Catchup20261209_4395_role"
+        ],
+        "confidence": "unknown"
+      },
+      "resultApproach": {
+        "r1ContributionFamily": {
+          "status": "coded",
+          "conceptId": "R1-MATHEMATICAL-RESULT",
+          "rationale": "This record contributes a mathematical result whose canonical claim is: The paper reports that, for a finite group G with nonabelian Sylow p-subgroup P and smallest nonlinear irreducible character degree m(P), some irreducible character in the principal p-block has p-part of its degree strictly greater than one and at most m(P). This proves one inequality; the full principal-block Eaton-Moreto conclusion is conditional on Dade's Projective conjecture.",
+          "evidenceSourceIds": [
+            "Catchup20261209_4395",
+            "Catchup20261209_4395_role"
+          ],
+          "confidence": "low"
+        },
+        "r2Outcome": {
+          "status": "coded",
+          "polarity": "settled_yes",
+          "completeness": "partial",
+          "rationale": "The bounded theorem or construction is established affirmatively as material partial progress. The paper reports that, for a finite group G with nonabelian Sylow p-subgroup P and smallest nonlinear irreducible character degree m(P), some irreducible character in the principal p-block has p-part of its degree strictly greater than one and at most m(P). This proves one inequality; the full principal-block Eaton-Moreto conclusion is conditional on Dade's Projective conjecture.",
+          "evidenceSourceIds": [
+            "Catchup20261209_4395",
+            "Catchup20261209_4395_role"
+          ],
+          "confidence": "low"
+        },
+        "r3ArgumentForms": {
+          "status": "coded",
+          "primaryConceptId": "R3-DIRECT-PROOF",
+          "additionalConceptIds": [],
+          "rationale": "The material argument forms are supported as follows: The paper reports that, for a finite group G with nonabelian Sylow p-subgroup P and smallest nonlinear irreducible character degree m(P), some irreducible character in the principal p-block has p-part of its degree strictly greater than one and at most m(P). This proves one inequality; the full principal-block Eaton-Moreto conclusion is conditional on Dade's Projective conjecture.",
+          "evidenceSourceIds": [
+            "Catchup20261209_4395",
+            "Catchup20261209_4395_role"
+          ],
+          "confidence": "low"
+        },
+        "r4SpecialistTechniques": {
+          "status": "not_reported",
+          "rationale": "The Minimal coding pass did not promote a specialist technique into the controlled R4 registry.",
+          "evidenceSourceIds": [
+            "Catchup20261209_4395",
+            "Catchup20261209_4395_role"
+          ],
+          "confidence": "unknown"
+        }
+      },
+      "production": {
+        "p1HumanMachineMode": {
+          "status": "coded",
+          "conceptId": "P1-HUMAN-LED-AI-ASSISTED",
+          "rationale": "Arranz, Gomez-Serrano, Navarro and Schaeffer Fry describe a ChatGPT-5.6-Sol/Claude Fable5 workflow producing an initial block-free proof under human direction, then helping obtain the stronger principal-block result. Humans simplified/revised and wrote the presented proof; sole-AI authorship is not claimed. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led.",
+          "evidenceSourceIds": [
+            "Catchup20261209_4395",
+            "Catchup20261209_4395_role"
+          ],
+          "confidence": "medium",
+          "sourceClaimed": false
+        },
+        "stageTable": [
+          {
+            "stage": "generation",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Catchup20261209_4395",
+              "Catchup20261209_4395_role"
+            ]
+          },
+          {
+            "stage": "checking",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Catchup20261209_4395",
+              "Catchup20261209_4395_role"
+            ]
+          },
+          {
+            "stage": "write_up",
+            "humanOperations": [
+              "Writing or editorial work described in the production evidence"
+            ],
+            "machineOperations": "not_reported",
+            "reconstructible": true,
+            "evidenceSourceIds": [
+              "Catchup20261209_4395",
+              "Catchup20261209_4395_role"
+            ]
+          }
+        ],
+        "p2ReasoningRepresentation": {
+          "status": "coded",
+          "conceptId": "P2-MIXED-OR-NOT-REPORTED",
+          "rationale": "Arranz, Gomez-Serrano, Navarro and Schaeffer Fry describe a ChatGPT-5.6-Sol/Claude Fable5 workflow producing an initial block-free proof under human direction, then helping obtain the stronger principal-block result. Humans simplified/revised and wrote the presented proof; sole-AI authorship is not claimed.",
+          "evidenceSourceIds": [
+            "Catchup20261209_4395",
+            "Catchup20261209_4395_role"
+          ],
+          "confidence": "medium"
+        },
+        "p3ArchitectureFamily": {
+          "status": "not_reported",
+          "rationale": "The source material does not support a stable architecture-family assignment.",
+          "evidenceSourceIds": [
+            "Catchup20261209_4395",
+            "Catchup20261209_4395_role"
+          ],
+          "confidence": "unknown"
+        },
+        "p4ArchitectureFeatures": {
+          "status": "not_reported",
+          "rationale": "No controlled P4 feature is established by the Minimal source pack.",
+          "evidenceSourceIds": [
+            "Catchup20261209_4395",
+            "Catchup20261209_4395_role"
+          ],
+          "confidence": "unknown"
+        }
+      }
+    },
+    "verification": {
+      "status": "unknown",
+      "events": [],
+      "replayedHere": false,
+      "rationale": "Further checking: Audit the character-degree inequality, principal-block restriction and CFSG/strong-McKay dependencies; retain the Dade conditional rather than announcing a full unconditional Eaton-Moreto solution. Map retained AI steps after human simplification and establish independent verification and novelty. The dated arXivv1 was submitted17August; historical public-listing evidence suggests18August but the exact primary announcement archive was not recovered. The ledger retains the dated version day with this explicit first-public uncertainty. No proof artifact was executed."
+    },
+    "challengeContext": {
+      "policyVersion": "1.1.0",
+      "anchorClaim": "The paper reports that, for a finite group G with nonabelian Sylow p-subgroup P and smallest nonlinear irreducible character degree m(P), some irreducible character in the principal p-block has p-part of its degree strictly greater than one and at most m(P). This proves one inequality; the full principal-block Eaton-Moreto conclusion is conditional on Dade's Projective conjecture.",
+      "significance": {
+        "status": "not_reported",
+        "rationale": "The source pack does not contain a separate exercise, minor, or publishable significance assessment.",
+        "evidenceSourceIds": [
+          "Catchup20261209_4395",
+          "Catchup20261209_4395_role"
+        ],
+        "confidence": "unknown"
+      },
+      "inputs": {
+        "priorTarget": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Catchup20261209_4395",
+            "Catchup20261209_4395_role"
+          ]
+        },
+        "advance": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Catchup20261209_4395",
+            "Catchup20261209_4395_role"
+          ]
+        },
+        "scope": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Catchup20261209_4395",
+            "Catchup20261209_4395_role"
+          ]
+        },
+        "resistance": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Catchup20261209_4395",
+            "Catchup20261209_4395_role"
+          ]
+        }
+      },
+      "framingDate": {
+        "status": "not_reported",
+        "rationale": "Dated primary arXivv1 submitted2026-08-17 10:52:57UTC; first public announcement day is uncertain (18August corroborated by an external listing), not treated as a new December result.",
+        "evidenceSourceIds": [
+          "Catchup20261209_4395",
+          "Catchup20261209_4395_role"
+        ]
+      },
+      "solutionDate": {
+        "status": "coded",
+        "value": "2026",
+        "precision": "year",
+        "rationale": "The source ledger records the first solution report.",
+        "evidenceSourceIds": [
+          "Catchup20261209_4395",
+          "Catchup20261209_4395_role"
+        ]
+      },
+      "provisional": true,
+      "superhumanEvidence": {
+        "exactTargetCorrespondence": {
+          "value": "unknown",
+          "rationale": "Target correspondence has not been independently confirmed in the unreviewed v0.2 coding pass.",
+          "evidenceSourceIds": [
+            "Catchup20261209_4395",
+            "Catchup20261209_4395_role"
+          ]
+        },
+        "substantivePriorAttempts": {
+          "value": "unknown",
+          "rationale": "The resistance judgment does not yet supply a second-coder-confirmed count of independent prior attempts.",
+          "evidenceSourceIds": [
+            "Catchup20261209_4395",
+            "Catchup20261209_4395_role"
+          ]
+        }
+      },
+      "derived": {
+        "score": "unknown",
+        "baseCategory": "incomplete",
+        "category": "incomplete",
+        "elapsedYears": "not_reported",
+        "superhumanEligible": false,
+        "qualifyingVerificationEventIds": [],
+        "completionEnvelope": {
+          "policyVersion": "1.1.0",
+          "ruleVersion": "1.0.0",
+          "missingInputs": [
+            "priorTarget",
+            "advance",
+            "scope",
+            "resistance"
+          ],
+          "scoreRange": {
+            "minimum": 0,
+            "maximum": 5
+          },
+          "possibleBaseCategories": [
+            "Expected",
+            "Difficult"
+          ],
+          "possibleFinalCategories": [
+            "Expected",
+            "Difficult"
+          ],
+          "resolution": "ambiguous",
+          "completionInvariantCategory": null
+        }
+      }
+    },
+    "coding": {
+      "coder": "Mathematics Progress v0.2 corpus coding",
+      "assignmentDate": "2026-12-09",
+      "confidence": "low",
+      "rationale": "Historical omission with direct primary AI-proof provenance; exact first-public day, allocation and verification remain flagged.",
+      "reviewStatus": "unreviewed",
+      "reviewer": "unknown",
+      "notes": "Further checking: Audit the character-degree inequality, principal-block restriction and CFSG/strong-McKay dependencies; retain the Dade conditional rather than announcing a full unconditional Eaton-Moreto solution. Map retained AI steps after human simplification and establish independent verification and novelty. The dated arXivv1 was submitted17August; historical public-listing evidence suggests18August but the exact primary announcement archive was not recovered. The ledger retains the dated version day with this explicit first-public uncertainty. No proof artifact was executed."
     }
   }
 }

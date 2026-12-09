@@ -234074,5 +234074,41 @@
         }
       }
     ]
+  },
+  {
+    "version": "1.2.0",
+    "assessedAt": "2026-12-09",
+    "snapshotHash": "26c12786cc35f72c96c33321c3f8e19bc23564a633d9b6c31cd9c09fa51a5a9b",
+    "changes": [
+      {
+        "id": "4395",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The principal-block inequality is substantial finite-group character-theory progress with CFSG and strong McKay dependencies. It proves one direction and a conditional corollary, not the full unconditional Eaton-Moreto conjecture. Human revision and AI contribution are separately recorded.",
+          "alternatives": [
+            "Expected",
+            "Superhuman"
+          ],
+          "comparator": "Specialist frontier for the exact principal-block inequality, not unconditional settlement of the full conjecture.",
+          "sourceHash": "40f5df6a288e1b23d103229bf82f43509555583040f0c77c63a2c773c93a3650",
+          "assessedAt": "2026-12-09",
+          "contribution": {
+            "label": "Shared (reported)",
+            "basis": "source-pinned reported attribution; not reconstructed",
+            "rationale": "Arranz, Gomez-Serrano, Navarro and Schaeffer Fry describe a ChatGPT-5.6-Sol/Claude Fable5 workflow producing an initial block-free proof under human direction, then helping obtain the stronger principal-block result. Humans simplified/revised and wrote the presented proof; sole-AI authorship is not claimed."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-09",
+            "reportedDate": "2026-08-17",
+            "dateBasis": "Dated primary arXivv1 submitted2026-08-17 10:52:57UTC; first public announcement day is uncertain (18August corroborated by an external listing), not treated as a new December result.",
+            "originalPublicationDate": "2026-08-17",
+            "collectionKind": "backfill"
+          }
+        }
+      }
+    ]
   }
 ]
