@@ -68200,5 +68200,116 @@
       "Full-text and relevant-CS/non-arXiv inventories remain unfinished; see durable coverage-catchup/status.json."
     ],
     "artifactsExecuted": false
+  },
+  {
+    "id": "2026-12-18-supported-research-refresh",
+    "recordedAt": "2026-12-18",
+    "refreshedThrough": "2026-12-18",
+    "runDateEuropeLondon": "2026-12-09",
+    "collectionEnded": "2026-08-20",
+    "entryCount": 4328,
+    "claimCount": 4330,
+    "evidenceCutoff": "2026-12-09",
+    "model": null,
+    "modelStatus": "Runtime model identifier not surfaced",
+    "summary": "Four source-attributed provisional result packages; deployment repaired, historical research coverage still incomplete.",
+    "changes": [
+      "Add4396Soltan covering,4397Remeslennikov rigidity,4398higher-dimensional Durfee,4399Big-Line-Big-Clique as provisional claims."
+    ],
+    "coverageNote": "Continuous collectionEnded remains20August2026. Durable historical inventories have unresolved date-selector mismatches and a large unadjudicated full-text/review backlog. Publishing four independently source-supported later reports does not close that gap or imply all work through18December was reviewed. Other pending/quarantined records remain for automatic recheck.",
+    "includeConfirmed": [],
+    "includeFlagged": [
+      "4396",
+      "4397",
+      "4398",
+      "4399"
+    ],
+    "provisionalIds": [
+      "4396",
+      "4397",
+      "4398",
+      "4399"
+    ],
+    "existingRecordChanges": [],
+    "recordDecisions": [
+      {
+        "id": "4396",
+        "disposition": "include_flagged",
+        "primary": "https://hexagonmath.org/2612.02711v1",
+        "reason": "Check the two-page argument, exact convex-body and covering assumptions, use of earlier covering lemmas, novelty and earliest public chronology. Human understanding is reported, not an independent specialist audit."
+      },
+      {
+        "id": "4397",
+        "disposition": "include_flagged",
+        "primary": "https://hexagonmath.org/2612.03296v1",
+        "reason": "Audit virtual splitting, acylindricity, boundary/cohomology detection and twisted Lang-Weil inputs, statement scope and earlier public chronology. Source-reported Lean checks cover group-theoretic steps and deduction from geometric results, not automatically the geometric inputs. No independent replay or specialist verification established."
+      },
+      {
+        "id": "4398",
+        "disposition": "include_flagged",
+        "primary": "https://hexagonmath.org/2612.01408v1",
+        "reason": "Audit characteristic reduction, Frobenius-to-characteristic-zero comparison, polar-intersection length accounting and hypotheses; compare earlier lower bounds and complete-intersection variants; establish novelty, earliest public chronology and independent verification. A proposed proof is not independently established."
+      },
+      {
+        "id": "4399",
+        "disposition": "include_flagged",
+        "primary": "https://hexagonmath.org/2612.01532v1",
+        "reason": "Retrieve and inspect the complete 24-page proof and provenance, exact parameter range and visibility conventions, geometric Ramsey reductions, target history, novelty and earlier public chronology. The direct full record was inaccessible; the dated primary index supported identity, bounded claim and some AI involvement. Do not infer material proof discovery from mixed-text disclosure alone."
+      }
+    ],
+    "quarantinedCandidates": [
+      {
+        "primary": "https://hexagonmath.org/2612.00295v1",
+        "reason": "Earlier Zenodo chronology/claim correspondence not recovered."
+      },
+      {
+        "primary": "https://hexagonmath.org/2612.00292v1",
+        "reason": "Conflicting indexed title associations; exact identity unresolved."
+      },
+      {
+        "primary": "https://hexagonmath.org/2612.00291v1",
+        "reason": "Nash versus quantum-message identity and earlier chronology unresolved."
+      },
+      {
+        "primary": "https://hexagonmath.org/2612.00277v1",
+        "reason": "Exact Davenport-Heilbronn identifier unresolved."
+      },
+      {
+        "primary": "https://hexagonmath.org/2612.00264v1",
+        "reason": "Earlier chronology and primary AI connection not recovered."
+      },
+      {
+        "primary": "https://hexagonmath.org/2612.00262v1",
+        "reason": "AI attribution found, bounded theorem/dependencies not safely retrieved."
+      },
+      {
+        "primary": "https://hexagonmath.org/2612.00267v1",
+        "reason": "AI attribution found, exact radical-testing input model and hypotheses not recovered."
+      },
+      {
+        "primary": "https://hexagonmath.org/2612.00740v2",
+        "reason": "Primary AI provenance found, but exact bounded theorem not retrieved."
+      },
+      {
+        "primary": "https://alpo.ge/",
+        "reason": "New abc/multiple-conjecture announcement is a secondary lead; a dated primary bounded statement and safe package ownership not yet recovered."
+      },
+      {
+        "primary": "https://alpo.ge/statements_only.tar.gz",
+        "reason": "Recovered linked primary lead, but dated bounded statements, ownership/package identity and AI attribution not inspected; archive not executed."
+      }
+    ],
+    "excludedCandidates": [
+      {
+        "primary": "https://hexagonmath.org/2612.03326v1",
+        "reason": "New exposition of already-known cluster-monomial independence without separately established new contribution."
+      }
+    ],
+    "sourceRechecks": "Pinned primary records/indexed primary disclosures for four additions re-read; independent mathematical proof checks not executed. No existing-row clearance established.",
+    "retrievalFailures": [
+      "Latest unversioned primary record pages inaccessible; pinned v1/direct or indexed primary evidence supports conservative provisional accounts.",
+      "Historical date-selector and announcement-continuity gaps remain unresolved."
+    ],
+    "artifactsExecuted": false
   }
 ]

@@ -234110,5 +234110,161 @@
         }
       }
     ]
+  },
+  {
+    "version": "1.2.0",
+    "assessedAt": "2026-12-18",
+    "snapshotHash": "c7b3d1212e743288dadbda83fffc076daa84cf3b6c96c8826ef3058f1a77c873",
+    "changes": [
+      {
+        "id": "4396",
+        "from": null,
+        "to": {
+          "category": "Superhuman",
+          "confidence": "high",
+          "placement": "best-estimate",
+          "frontierContribution": {
+            "status": "material",
+            "role": "Shared (reported)",
+            "rationale": "Polyanskii reports that Astra 6.3 first supplied a technical proof and then a short proof at his request; the primary record states all parts are human-understood. This concerns reported mathematical development, not merely prose. Correctness is not independently established.",
+            "sourceHash": "cb2b309b440f0aafe6ca353233f4b7bca80ba66bf34f3666eed0721daca28082",
+            "evidenceSourceIds": [
+              "Daily20261218_4396"
+            ],
+            "assessedAt": "2026-12-18",
+            "evidenceSummary": "Polyanskii reports that Astra 6.3 first supplied a technical proof and then a short proof at his request; the primary record states all parts are human-understood."
+          },
+          "rationale": "Reported complete settlement of the precise Soltan covering target, with the primary bibliography tracing it to Soltan-Vasarhelyi 1993; this is task-specific historical-frontier classification, not a correctness verdict.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human mathematical frontier before the primary report: A short proof of Soltan's conjecture",
+          "sourceHash": "cb2b309b440f0aafe6ca353233f4b7bca80ba66bf34f3666eed0721daca28082",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Check the two-page argument, exact convex-body and covering assumptions, use of earlier covering lemmas, novelty and earliest public chronology. Human understanding is reported, not an independent specialist audit. Classification confidence is separate from the provisional correctness and AI-role flags.",
+          "contribution": {
+            "label": "Shared (reported)",
+            "basis": "individual source reading; reported allocation, not reconstructed",
+            "rationale": "Polyanskii reports that Astra 6.3 first supplied a technical proof and then a short proof at his request; the primary record states all parts are human-understood. This concerns reported mathematical development, not merely prose. Correctness is not independently established."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-16",
+            "reportedDate": "2026-12-16",
+            "dateBasis": "Pinned dated primary v1 deposit; earlier author-hosted chronology unresolved.",
+            "originalPublicationDate": "2026-12-16",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4397",
+        "from": null,
+        "to": {
+          "category": "Superhuman",
+          "confidence": "high",
+          "placement": "best-estimate",
+          "frontierContribution": {
+            "status": "material",
+            "role": "AI-led (reported)",
+            "rationale": "Goel attributes the mathematics overwhelmingly to Claude, ChatGPT and Gemini in human-steered dialogue; the primary record says no human has checked the mathematics. This concerns reported mathematical development, not merely prose. Correctness is not independently established.",
+            "sourceHash": "5635c798f19f54ad11cbaeddc4e4f1e239ae3c918d4fb61113165b0834e7c2a1",
+            "evidenceSourceIds": [
+              "Daily20261218_4397"
+            ],
+            "assessedAt": "2026-12-18",
+            "evidenceSummary": "Goel attributes the mathematics overwhelmingly to Claude, ChatGPT and Gemini in human-steered dialogue; the primary record says no human has checked the mathematics."
+          },
+          "rationale": "The primary title identifies Remeslennikov 1976 and the abstract reports the full finitely-generated residually-finite comparison statement rather than a restricted finite-presentation case.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human mathematical frontier before the primary report: Remeslennikov's conjecture for free groups",
+          "sourceHash": "5635c798f19f54ad11cbaeddc4e4f1e239ae3c918d4fb61113165b0834e7c2a1",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Audit virtual splitting, acylindricity, boundary/cohomology detection and twisted Lang-Weil inputs, statement scope and earlier public chronology. Source-reported Lean checks cover group-theoretic steps and deduction from geometric results, not automatically the geometric inputs. No independent replay or specialist verification established. Classification confidence is separate from the provisional correctness and AI-role flags.",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "individual source reading; reported allocation, not reconstructed",
+            "rationale": "Goel attributes the mathematics overwhelmingly to Claude, ChatGPT and Gemini in human-steered dialogue; the primary record says no human has checked the mathematics. This concerns reported mathematical development, not merely prose. Correctness is not independently established."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-17",
+            "reportedDate": "2026-12-17",
+            "dateBasis": "Pinned dated primary v1 deposit; earlier author-hosted chronology unresolved.",
+            "originalPublicationDate": "2026-12-17",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4398",
+        "from": null,
+        "to": {
+          "category": "Superhuman",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "frontierContribution": {
+            "status": "material",
+            "role": "Shared (reported)",
+            "rationale": "Du directly credits mathematical AI discussions with counterexample exploration, approach development, Cartier operators and comparison of hyperplane-section lengths; human understanding is partial and exact model allocation unspecified. This concerns reported mathematical development, not merely prose. Correctness is not independently established.",
+            "sourceHash": "f17bd12113d088237d1fdc8fde97334edaa2888be7259ade25b91f0639430b67",
+            "evidenceSourceIds": [
+              "Daily20261218_4398"
+            ],
+            "assessedAt": "2026-12-18",
+            "evidenceSummary": "Du directly credits mathematical AI discussions with counterexample exploration, approach development, Cartier operators and comparison of hyperplane-section lengths; human understanding is partial and exact model allocation unspecified."
+          },
+          "rationale": "The source reports the full higher-dimensional hypersurface Durfee target, with classical Durfee history and narrower prior lower bounds. The precise historical scope and neighboring complete-intersection variants still need specialist comparison.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human mathematical frontier before the primary report: The Higher-Dimensional Durfee Conjecture",
+          "sourceHash": "f17bd12113d088237d1fdc8fde97334edaa2888be7259ade25b91f0639430b67",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Audit characteristic reduction, Frobenius-to-characteristic-zero comparison, polar-intersection length accounting and hypotheses; compare earlier lower bounds and complete-intersection variants; establish novelty, earliest public chronology and independent verification. A proposed proof is not independently established. Classification confidence is separate from the provisional correctness and AI-role flags.",
+          "contribution": {
+            "label": "Shared (reported)",
+            "basis": "individual source reading; reported allocation, not reconstructed",
+            "rationale": "Du directly credits mathematical AI discussions with counterexample exploration, approach development, Cartier operators and comparison of hyperplane-section lengths; human understanding is partial and exact model allocation unspecified. This concerns reported mathematical development, not merely prose. Correctness is not independently established."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-13",
+            "reportedDate": "2026-12-12",
+            "dateBasis": "Pinned dated primary v1 deposit; earlier author-hosted chronology unresolved.",
+            "originalPublicationDate": "2026-12-12",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4399",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "low",
+          "placement": "tentative",
+          "rationale": "The listing reports a full geometric-Ramsey conjecture settlement, but precise parameter conventions and target history have not yet been read sufficiently for a stronger historical comparison.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the primary report: A Proof of the Big Line or Big Clique Conjecture",
+          "sourceHash": "3a76f92a78aed4d5acdef95893b890a709d7874c05f25408f431b2e5419cc0eb",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Retrieve and inspect the complete 24-page proof and provenance, exact parameter range and visibility conventions, geometric Ramsey reductions, target history, novelty and earlier public chronology. The direct full record was inaccessible; the dated primary index supported identity, bounded claim and some AI involvement. Do not infer material proof discovery from mixed-text disclosure alone. Classification confidence is separate from the provisional correctness and AI-role flags.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The primary listing directly identifies mixed human-written and AI-generated text, with partial human understanding; the model and exact mathematical AI allocation were not recovered. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-13",
+            "reportedDate": "2026-12-13",
+            "dateBasis": "Pinned dated primary v1 deposit; earlier author-hosted chronology unresolved.",
+            "originalPublicationDate": "2026-12-13",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      }
+    ]
   }
 ]
