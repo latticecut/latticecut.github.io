@@ -7,6 +7,7 @@ require "digest"
 require "fileutils"
 require "json"
 require "tmpdir"
+require_relative "ai_math_runtime_retention"
 
 ROOT = File.expand_path("..", __dir__)
 PUBLIC_ROOT = File.join(ROOT, "projects", "ai-math")
@@ -139,5 +140,6 @@ Dir.mktmpdir("ai-math-raw-data-") do |stage|
   FileUtils.cp(File.join(stage, ZIP_NAME), File.join(DATA, ZIP_NAME))
 end
 FileUtils.cp(File.join(DATA, ZIP_NAME), File.join(PACKAGE_DATA, ZIP_NAME))
+AiMathRuntimeRetention.refresh(ROOT)
 puts "Validated #{rows.length} packages / #{claims.length} claims; refreshed #{latest.fetch('recordedAt')}, continuous coverage through #{latest.fetch('collectionEnded')}"
 puts "Packaged #{FILES.length} exact datasets and SHA256SUMS; classifications and chart preserved"

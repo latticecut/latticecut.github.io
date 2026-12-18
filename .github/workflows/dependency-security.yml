@@ -44,9 +44,14 @@ jobs:
 
       - name: Validate mathematical evidence and downloadable snapshot
         run: |
+          ruby scripts/test_ai_math_runtime_retention.rb
           ruby scripts/refresh_ai_math_data.rb
+          git diff --exit-code -- _config.yaml
           git diff --exit-code -- projects/ai-math/data _projects/ai-mathematical-proof-analysis-jekyll/data projects/ai-math/data-city.svg _projects/ai-mathematical-proof-analysis-jekyll/data-city.svg
           test -z "$(git status --porcelain -- projects/ai-math/data _projects/ai-mathematical-proof-analysis-jekyll/data projects/ai-math/data-city.svg _projects/ai-mathematical-proof-analysis-jekyll/data-city.svg)"
 
       - name: Build site with locked dependencies
         run: bundle exec jekyll build --destination "${RUNNER_TEMP}/site"
+
+      - name: Check Pages size and active dashboard runtime
+        run: ruby scripts/check_ai_math_site.rb "${RUNNER_TEMP}/site"
