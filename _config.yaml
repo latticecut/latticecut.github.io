@@ -67,6 +67,38 @@ defaults:
 # Standalone applications keep their own build systems and are linked from the
 # collection rather than being processed as Jekyll content.
 exclude:
+  # BEGIN managed AI-math runtime exclusions
+  # Retained: 26d49950b628c307b2a7a36f 6f78a3852cd9051bf16f4065
+  # Historical snapshots remain in Git; deploy only current + previous.
+  - projects/ai-math/data/runtime/0246bbe9d04b89fe685d115f
+  - projects/ai-math/data/runtime/0479e47bb4aff1b3684be6d0
+  - projects/ai-math/data/runtime/2ea3e556e0d581a874b14c84
+  - projects/ai-math/data/runtime/34b2eae075885dd63b5663bf
+  - projects/ai-math/data/runtime/4054202b2f8b7c60d2245420
+  - projects/ai-math/data/runtime/460f51ad62f02004b0fdedd6
+  - projects/ai-math/data/runtime/46bc0e875a51c89db7037cf2
+  - projects/ai-math/data/runtime/4d1baa7194416844bbeb1b42
+  - projects/ai-math/data/runtime/57ed19808da7b330e85e6a2e
+  - projects/ai-math/data/runtime/655f7cb784c50be1020e6536
+  - projects/ai-math/data/runtime/711c2fd33e28ecad38bbb4f7
+  - projects/ai-math/data/runtime/792603b6edee8cb9e151596c
+  - projects/ai-math/data/runtime/7ac814872bb5762f0f85cfd6
+  - projects/ai-math/data/runtime/842fd1de4792c4f423bf2454
+  - projects/ai-math/data/runtime/8575aef185f489636f09cd95
+  - projects/ai-math/data/runtime/8e002ced74a11800ca26eec7
+  - projects/ai-math/data/runtime/98933631225b832cd3407024
+  - projects/ai-math/data/runtime/9bddb70d8a10a2e20d57d2ee
+  - projects/ai-math/data/runtime/a1bb4471dc027734bf968fa4
+  - projects/ai-math/data/runtime/bc62a2f2176a57c09ead2086
+  - projects/ai-math/data/runtime/c1cf6d175a5f4caadc0531f1
+  - projects/ai-math/data/runtime/cd95591fd2761de8e83a5628
+  - projects/ai-math/data/runtime/d2cde152200bd8548eb36672
+  - projects/ai-math/data/runtime/e4dee2332fbb43f7cc6b0438
+  - projects/ai-math/data/runtime/e5808d4f7457e0cfdc11da0d
+  - projects/ai-math/data/runtime/ebac9e730a5bd3e44fdf831b
+  - projects/ai-math/data/runtime/f10ec5330b5671aef1bbb984
+  - projects/ai-math/data/runtime/f1a7e2a92b56ba8a9bcf14e3
+  # END managed AI-math runtime exclusions
   - _projects/ai-mathematical-proof-analysis-jekyll
   - .bundle
   - Gemfile
