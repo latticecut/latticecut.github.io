@@ -234266,5 +234266,2238 @@
         }
       }
     ]
+  },
+  {
+    "version": "1.2.0",
+    "assessedAt": "2026-12-18",
+    "snapshotHash": "c4f84b117dad5fd88f4529a36cdba0e7f1d3fa6fb558dcd842a684513f1044c6",
+    "changes": [
+      {
+        "id": "4400",
+        "from": null,
+        "to": {
+          "category": "Superhuman",
+          "confidence": "high",
+          "placement": "best-estimate",
+          "frontierContribution": {
+            "status": "material",
+            "role": "Shared (reported)",
+            "rationale": "The authors explicitly credit OpenAI Codex with mathematical argument development, estimate checking, manuscript writing and Lean implementation; Will Howe directed formalization. Only the abstract is reported human-checked, with no confirmed human proof or formalization review. Source attributes mathematical development, not just prose; correctness remains provisional.",
+            "sourceHash": "4b0754f046732ab522aca8f6daa197ff0395ab1a8c72b145a5f6ff0ed15a7495",
+            "evidenceSourceIds": [
+              "Daily20261218Night_4400"
+            ],
+            "assessedAt": "2026-12-18",
+            "evidenceSummary": "The authors explicitly credit OpenAI Codex with mathematical argument development, estimate checking, manuscript writing and Lean implementation; Will Howe directed formalization. Only the abstract is reported human-checked, with no confirmed human proof or formalization review."
+          },
+          "rationale": "The source reports full settlement of the precise Erdos455 asymptotic prime-growth target, with its 1980 problem reference. This is historical task-frontier classification, not a correctness verdict.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human frontier before the dated primary report: Superquadratic growth of sequences of primes with nondecreasing gaps",
+          "sourceHash": "4b0754f046732ab522aca8f6daa197ff0395ab1a8c72b145a5f6ff0ed15a7495",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Audit the finite-sequence threshold and quantifiers, residue-pair estimate, sampling/determinant/sieve dependencies, novelty and first-public chronology. Check exact Lean theorem correspondence, axioms and independent verification rather than inferring full verification from linked artifacts. No proof artifacts were executed.",
+          "contribution": {
+            "label": "Shared (reported)",
+            "basis": "individual source reading; reported allocation, not reconstructed",
+            "rationale": "The authors explicitly credit OpenAI Codex with mathematical argument development, estimate checking, manuscript writing and Lean implementation; Will Howe directed formalization. Only the abstract is reported human-checked, with no confirmed human proof or formalization review. Source attributes mathematical development, not just prose; correctness remains provisional."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-17",
+            "reportedDate": "2026-12-17",
+            "dateBasis": "Pinned dated primary v1; earlier chronology remains a check.",
+            "originalPublicationDate": "2026-12-17",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4401",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The source reports a non-routine elliptic counterexample family for a 2022 conjecture; historical strength and prior counterexamples are not established enough for a stronger frontier comparison.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human frontier before the dated primary report: Counterexamples to a conjecture of Terai and Fujita",
+          "sourceHash": "63cece67ebd33c7b1a191566dcb04621bc41f0d6c3bbd5a5fe7f8a012c5876a2",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Retrieve the exact exponential equation, two exceptional cases, primitivity and positivity constraints, elliptic parametrization and density proof. Compare earlier counterexamples and the 2022 target; establish earliest public chronology, novelty and whether AI contributed mathematics rather than only text. No independent proof audit or artifact execution.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The dated primary deposit labels the text primarily AI-generated and says no part has been human-checked and understood; exact models and allocation of mathematical work are not disclosed in the accessible record. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-17",
+            "reportedDate": "2026-12-17",
+            "dateBasis": "Pinned dated primary v1; earlier chronology remains a check.",
+            "originalPublicationDate": "2026-12-17",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4402",
+        "from": null,
+        "to": {
+          "category": "Superhuman",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "frontierContribution": {
+            "status": "material",
+            "role": "AI-led (reported)",
+            "rationale": "Goel directly attributes the work overwhelmingly to human-steered Claude, ChatGPT and Gemini. No part is reported human-understood; Lean checks are reported only for elementary proof steps. Source attributes mathematical development, not just prose; correctness remains provisional.",
+            "sourceHash": "78a4dd63e4514d8e4ab314705fa03868549824660a4a78f66f3f93cff37d3bb1",
+            "evidenceSourceIds": [
+              "Daily20261218Night_4402"
+            ],
+            "assessedAt": "2026-12-18",
+            "evidenceSummary": "Goel directly attributes the work overwhelmingly to human-steered Claude, ChatGPT and Gemini. No part is reported human-understood; Lean checks are reported only for elementary proof steps."
+          },
+          "rationale": "The source reports a full all-order ordinary-average settlement of a named2020 target; dependency and exact-scope questions warrant medium classification confidence, independently of unverified correctness.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human frontier before the dated primary report: Frantzikinakis's (2020) Beatty Conjecture and Its Chowla Cousin Solved for Any Number of Sequences",
+          "sourceHash": "78a4dd63e4514d8e4ab314705fa03868549824660a4a78f66f3f93cff37d3bb1",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Audit exact multiplicative-function hypotheses, existence of mean values, resonance and uniformity claims, slope conditions, chronology and novelty. The proof relies on reported extended Dedekind Riemann-hypothesis, ordinary Chowla and affine-inverse inputs whose correctness and correspondence have not been independently audited here. Elementary Lean checks do not verify those analytic inputs. No proof artifacts executed.",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "individual source reading; reported allocation, not reconstructed",
+            "rationale": "Goel directly attributes the work overwhelmingly to human-steered Claude, ChatGPT and Gemini. No part is reported human-understood; Lean checks are reported only for elementary proof steps. Source attributes mathematical development, not just prose; correctness remains provisional."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-17",
+            "reportedDate": "2026-12-17",
+            "dateBasis": "Pinned dated primary v1; earlier chronology remains a check.",
+            "originalPublicationDate": "2026-12-17",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "version": "1.2.0",
+    "assessedAt": "2026-12-18",
+    "snapshotHash": "7524a63b0fd0b3ab691fccff07239629b73417ff251d6cf45bbaaa64bc46a0b5",
+    "changes": [
+      {
+        "id": "4400",
+        "from": {
+          "category": "Superhuman",
+          "confidence": "high",
+          "placement": "best-estimate",
+          "frontierContribution": {
+            "status": "material",
+            "role": "Shared (reported)",
+            "rationale": "The authors explicitly credit OpenAI Codex with mathematical argument development, estimate checking, manuscript writing and Lean implementation; Will Howe directed formalization. Only the abstract is reported human-checked, with no confirmed human proof or formalization review. Source attributes mathematical development, not just prose; correctness remains provisional.",
+            "sourceHash": "4b0754f046732ab522aca8f6daa197ff0395ab1a8c72b145a5f6ff0ed15a7495",
+            "evidenceSourceIds": [
+              "Daily20261218Night_4400"
+            ],
+            "assessedAt": "2026-12-18",
+            "evidenceSummary": "The authors explicitly credit OpenAI Codex with mathematical argument development, estimate checking, manuscript writing and Lean implementation; Will Howe directed formalization. Only the abstract is reported human-checked, with no confirmed human proof or formalization review."
+          },
+          "rationale": "The source reports full settlement of the precise Erdos455 asymptotic prime-growth target, with its 1980 problem reference. This is historical task-frontier classification, not a correctness verdict.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human frontier before the dated primary report: Superquadratic growth of sequences of primes with nondecreasing gaps",
+          "sourceHash": "4b0754f046732ab522aca8f6daa197ff0395ab1a8c72b145a5f6ff0ed15a7495",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Audit the finite-sequence threshold and quantifiers, residue-pair estimate, sampling/determinant/sieve dependencies, novelty and first-public chronology. Check exact Lean theorem correspondence, axioms and independent verification rather than inferring full verification from linked artifacts. No proof artifacts were executed.",
+          "contribution": {
+            "label": "Shared (reported)",
+            "basis": "individual source reading; reported allocation, not reconstructed",
+            "rationale": "The authors explicitly credit OpenAI Codex with mathematical argument development, estimate checking, manuscript writing and Lean implementation; Will Howe directed formalization. Only the abstract is reported human-checked, with no confirmed human proof or formalization review. Source attributes mathematical development, not just prose; correctness remains provisional."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-17",
+            "reportedDate": "2026-12-17",
+            "dateBasis": "Pinned dated primary v1; earlier chronology remains a check.",
+            "originalPublicationDate": "2026-12-17",
+            "collectionKind": "date-uncertain"
+          }
+        },
+        "to": {
+          "category": "Superhuman",
+          "confidence": "high",
+          "placement": "best-estimate",
+          "frontierContribution": {
+            "status": "material",
+            "role": "Shared (reported)",
+            "rationale": "The authors explicitly credit OpenAI Codex with mathematical argument development, estimate checking, manuscript writing and Lean implementation; Will Howe directed formalization. Only the abstract is reported human-checked, with no confirmed human proof or formalization review. Source attributes mathematical development, not just prose; correctness remains provisional.",
+            "sourceHash": "09f9cd7eb606efb9ec6473b83bea2622c4015c0e9b0babebd8e2311ac0561946",
+            "evidenceSourceIds": [
+              "Daily20261218Night_4400"
+            ],
+            "assessedAt": "2026-12-18",
+            "evidenceSummary": "The authors explicitly credit OpenAI Codex with mathematical argument development, estimate checking, manuscript writing and Lean implementation; Will Howe directed formalization. Only the abstract is reported human-checked, with no confirmed human proof or formalization review."
+          },
+          "rationale": "The source reports full settlement of the precise Erdos455 asymptotic prime-growth target, with its 1980 problem reference. This is historical task-frontier classification, not a correctness verdict.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human frontier before the dated primary report: Superquadratic growth of sequences of primes with nondecreasing gaps",
+          "sourceHash": "09f9cd7eb606efb9ec6473b83bea2622c4015c0e9b0babebd8e2311ac0561946",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Audit the finite-sequence threshold and quantifiers, residue-pair estimate, sampling/determinant/sieve dependencies, novelty and first-public chronology. Check exact Lean theorem correspondence, axioms and independent verification rather than inferring full verification from linked artifacts. No proof artifacts were executed.",
+          "contribution": {
+            "label": "Shared (reported)",
+            "basis": "individual source reading; reported allocation, not reconstructed",
+            "rationale": "The authors explicitly credit OpenAI Codex with mathematical argument development, estimate checking, manuscript writing and Lean implementation; Will Howe directed formalization. Only the abstract is reported human-checked, with no confirmed human proof or formalization review. Source attributes mathematical development, not just prose; correctness remains provisional."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-17",
+            "reportedDate": "2026-12-17",
+            "dateBasis": "Pinned dated primary v1 or primary index; earlier chronology remains a check.",
+            "originalPublicationDate": "2026-12-17",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4401",
+        "from": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The source reports a non-routine elliptic counterexample family for a 2022 conjecture; historical strength and prior counterexamples are not established enough for a stronger frontier comparison.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human frontier before the dated primary report: Counterexamples to a conjecture of Terai and Fujita",
+          "sourceHash": "63cece67ebd33c7b1a191566dcb04621bc41f0d6c3bbd5a5fe7f8a012c5876a2",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Retrieve the exact exponential equation, two exceptional cases, primitivity and positivity constraints, elliptic parametrization and density proof. Compare earlier counterexamples and the 2022 target; establish earliest public chronology, novelty and whether AI contributed mathematics rather than only text. No independent proof audit or artifact execution.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The dated primary deposit labels the text primarily AI-generated and says no part has been human-checked and understood; exact models and allocation of mathematical work are not disclosed in the accessible record. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-17",
+            "reportedDate": "2026-12-17",
+            "dateBasis": "Pinned dated primary v1; earlier chronology remains a check.",
+            "originalPublicationDate": "2026-12-17",
+            "collectionKind": "date-uncertain"
+          }
+        },
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The source reports a non-routine elliptic counterexample family for a 2022 conjecture; historical strength and prior counterexamples are not established enough for a stronger frontier comparison.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human frontier before the dated primary report: Counterexamples to a conjecture of Terai and Fujita",
+          "sourceHash": "9f61f8d1ca9098199af46278321755cb2bdc5484d0151c811799f51b78e6eed8",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Retrieve the exact exponential equation, two exceptional cases, primitivity and positivity constraints, elliptic parametrization and density proof. Compare earlier counterexamples and the 2022 target; establish earliest public chronology, novelty and whether AI contributed mathematics rather than only text. No independent proof audit or artifact execution.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The dated primary deposit labels the text primarily AI-generated and says no part has been human-checked and understood; exact models and allocation of mathematical work are not disclosed in the accessible record. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-17",
+            "reportedDate": "2026-12-17",
+            "dateBasis": "Pinned dated primary v1 or primary index; earlier chronology remains a check.",
+            "originalPublicationDate": "2026-12-17",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4402",
+        "from": {
+          "category": "Superhuman",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "frontierContribution": {
+            "status": "material",
+            "role": "AI-led (reported)",
+            "rationale": "Goel directly attributes the work overwhelmingly to human-steered Claude, ChatGPT and Gemini. No part is reported human-understood; Lean checks are reported only for elementary proof steps. Source attributes mathematical development, not just prose; correctness remains provisional.",
+            "sourceHash": "78a4dd63e4514d8e4ab314705fa03868549824660a4a78f66f3f93cff37d3bb1",
+            "evidenceSourceIds": [
+              "Daily20261218Night_4402"
+            ],
+            "assessedAt": "2026-12-18",
+            "evidenceSummary": "Goel directly attributes the work overwhelmingly to human-steered Claude, ChatGPT and Gemini. No part is reported human-understood; Lean checks are reported only for elementary proof steps."
+          },
+          "rationale": "The source reports a full all-order ordinary-average settlement of a named2020 target; dependency and exact-scope questions warrant medium classification confidence, independently of unverified correctness.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human frontier before the dated primary report: Frantzikinakis's (2020) Beatty Conjecture and Its Chowla Cousin Solved for Any Number of Sequences",
+          "sourceHash": "78a4dd63e4514d8e4ab314705fa03868549824660a4a78f66f3f93cff37d3bb1",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Audit exact multiplicative-function hypotheses, existence of mean values, resonance and uniformity claims, slope conditions, chronology and novelty. The proof relies on reported extended Dedekind Riemann-hypothesis, ordinary Chowla and affine-inverse inputs whose correctness and correspondence have not been independently audited here. Elementary Lean checks do not verify those analytic inputs. No proof artifacts executed.",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "individual source reading; reported allocation, not reconstructed",
+            "rationale": "Goel directly attributes the work overwhelmingly to human-steered Claude, ChatGPT and Gemini. No part is reported human-understood; Lean checks are reported only for elementary proof steps. Source attributes mathematical development, not just prose; correctness remains provisional."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-17",
+            "reportedDate": "2026-12-17",
+            "dateBasis": "Pinned dated primary v1; earlier chronology remains a check.",
+            "originalPublicationDate": "2026-12-17",
+            "collectionKind": "date-uncertain"
+          }
+        },
+        "to": {
+          "category": "Superhuman",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "frontierContribution": {
+            "status": "material",
+            "role": "AI-led (reported)",
+            "rationale": "Goel directly attributes the work overwhelmingly to human-steered Claude, ChatGPT and Gemini. No part is reported human-understood; Lean checks are reported only for elementary proof steps. Source attributes mathematical development, not just prose; correctness remains provisional.",
+            "sourceHash": "cc69cb56079050bb4cafdde7eeb50ad9738731248e9c4e2d64364fd308000db0",
+            "evidenceSourceIds": [
+              "Daily20261218Night_4402"
+            ],
+            "assessedAt": "2026-12-18",
+            "evidenceSummary": "Goel directly attributes the work overwhelmingly to human-steered Claude, ChatGPT and Gemini. No part is reported human-understood; Lean checks are reported only for elementary proof steps."
+          },
+          "rationale": "The source reports a full all-order ordinary-average settlement of a named2020 target; dependency and exact-scope questions warrant medium classification confidence, independently of unverified correctness.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human frontier before the dated primary report: Frantzikinakis's (2020) Beatty Conjecture and Its Chowla Cousin Solved for Any Number of Sequences",
+          "sourceHash": "cc69cb56079050bb4cafdde7eeb50ad9738731248e9c4e2d64364fd308000db0",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Audit exact multiplicative-function hypotheses, existence of mean values, resonance and uniformity claims, slope conditions, chronology and novelty. The proof relies on reported extended Dedekind Riemann-hypothesis, ordinary Chowla and affine-inverse inputs whose correctness and correspondence have not been independently audited here. Elementary Lean checks do not verify those analytic inputs. No proof artifacts executed.",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "individual source reading; reported allocation, not reconstructed",
+            "rationale": "Goel directly attributes the work overwhelmingly to human-steered Claude, ChatGPT and Gemini. No part is reported human-understood; Lean checks are reported only for elementary proof steps. Source attributes mathematical development, not just prose; correctness remains provisional."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-17",
+            "reportedDate": "2026-12-17",
+            "dateBasis": "Pinned dated primary v1 or primary index; earlier chronology remains a check.",
+            "originalPublicationDate": "2026-12-17",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4403",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "low",
+          "placement": "tentative",
+          "rationale": "The primary index reports an exact equilibrium-robustness formula and extensions, but full hypotheses, prior novelty and mathematical AI role need reading; a cautious non-routine estimate only.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human frontier before the dated primary report: The Limits of Rational Expectations",
+          "sourceHash": "709f8627c238cbe7ed5d4cd2ed210f06028c696b6b0ed470ecf47dac29765cf4",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Retrieve the complete v1 record and 65-page manuscript, precise equilibrium metric, loss/peer-target assumptions, attainability examples and economic series relationship. Resolve Version2.0 versus first deposit chronology and original Zenodo history, novelty and AI mathematical materiality. Direct full record failed; the dated primary index supports only this conservative bounded account. No independent proof or artifact execution.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The contributor labels the work a mix of human-written and AI-generated text and reports all parts human-understood. The exact AI model and mathematical allocation were not recovered. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-18",
+            "reportedDate": "2026-12-18",
+            "dateBasis": "Pinned dated primary v1 or primary index; earlier chronology remains a check.",
+            "originalPublicationDate": "2026-12-18",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4404",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The primary index reports a nontrivial infinite family in inverse Galois theory via local lifting and arithmetic construction; prior target history and mathematical AI allocation remain open.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human frontier before the dated primary report: Unramified Extensions of Imaginary Quadratic Fields with Galois Group 2.A_7",
+          "sourceHash": "fae85dafa94092864574e567561db48621c92814231c18bba1e55766fdc2b9ef",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Retrieve the complete 18-page proof and provenance, central-extension lifting, local inertia and decomposition conditions, quadratic norm family and infinitude. Check earlier constructions, novelty, first-public chronology and whether AI contributed mathematical work rather than text. Direct full record failed; dated primary index supports a provisional report only. No independent proof or artifact execution.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The contributor labels the work a mix of human-written and AI-generated text with partial human understanding. Exact mathematical AI role and model allocation were not recovered. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-18",
+            "reportedDate": "2026-12-18",
+            "dateBasis": "Pinned dated primary v1 or primary index; earlier chronology remains a check.",
+            "originalPublicationDate": "2026-12-18",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "version": "1.2.0",
+    "assessedAt": "2026-12-18",
+    "snapshotHash": "c88a8bceb713c22313e1e05ec4854fef6d9d872f78a82e7e3b40a8c1f3ebbb56",
+    "changes": [
+      {
+        "id": "4403",
+        "from": {
+          "category": "Difficult",
+          "confidence": "low",
+          "placement": "tentative",
+          "rationale": "The primary index reports an exact equilibrium-robustness formula and extensions, but full hypotheses, prior novelty and mathematical AI role need reading; a cautious non-routine estimate only.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human frontier before the dated primary report: The Limits of Rational Expectations",
+          "sourceHash": "709f8627c238cbe7ed5d4cd2ed210f06028c696b6b0ed470ecf47dac29765cf4",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Retrieve the complete v1 record and 65-page manuscript, precise equilibrium metric, loss/peer-target assumptions, attainability examples and economic series relationship. Resolve Version2.0 versus first deposit chronology and original Zenodo history, novelty and AI mathematical materiality. Direct full record failed; the dated primary index supports only this conservative bounded account. No independent proof or artifact execution.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The contributor labels the work a mix of human-written and AI-generated text and reports all parts human-understood. The exact AI model and mathematical allocation were not recovered. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-18",
+            "reportedDate": "2026-12-18",
+            "dateBasis": "Pinned dated primary v1 or primary index; earlier chronology remains a check.",
+            "originalPublicationDate": "2026-12-18",
+            "collectionKind": "date-uncertain"
+          }
+        },
+        "to": {
+          "category": "Difficult",
+          "confidence": "low",
+          "placement": "tentative",
+          "rationale": "The primary record reports an exact equilibrium-robustness formula and extensions with material shared AI modeling, but full hypotheses and prior novelty still need specialist comparison; a cautious non-routine estimate only.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human frontier before the dated primary report: The Limits of Rational Expectations",
+          "sourceHash": "818afabf7014d9b639b8eaa0c04ea359467a3c989d522f0386aab434c3fba8ef",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Read the complete65-page proof, precise equilibrium metric, loss/peer-target assumptions, attainability and series relationship. Reconcile the all-parts listing badge with narrower human-review provenance; AI-on-AI verification is not independent human review. Resolve Version2.0 versus first deposit/Zenodo chronology and novelty. Direct web rendering failed but inert HTTP retrieval recovered the complete primary record and provenance. No proof artifact execution.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "Atashbar credits modeling with Astra6.3, ClaudeFable5.2 and his Economic Modeling Studio under step-by-step human guidance. The detailed provenance says he read statements and proof structure but not every argument; line-by-line verification was delegated to Claude, despite the broader all-parts human-understood listing badge. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-18",
+            "reportedDate": "2026-12-18",
+            "dateBasis": "Pinned dated primary v1 or primary index; earlier chronology remains a check.",
+            "originalPublicationDate": "2026-12-18",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4404",
+        "from": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The primary index reports a nontrivial infinite family in inverse Galois theory via local lifting and arithmetic construction; prior target history and mathematical AI allocation remain open.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human frontier before the dated primary report: Unramified Extensions of Imaginary Quadratic Fields with Galois Group 2.A_7",
+          "sourceHash": "fae85dafa94092864574e567561db48621c92814231c18bba1e55766fdc2b9ef",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Retrieve the complete 18-page proof and provenance, central-extension lifting, local inertia and decomposition conditions, quadratic norm family and infinitude. Check earlier constructions, novelty, first-public chronology and whether AI contributed mathematical work rather than text. Direct full record failed; dated primary index supports a provisional report only. No independent proof or artifact execution.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The contributor labels the work a mix of human-written and AI-generated text with partial human understanding. Exact mathematical AI role and model allocation were not recovered. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-18",
+            "reportedDate": "2026-12-18",
+            "dateBasis": "Pinned dated primary v1 or primary index; earlier chronology remains a check.",
+            "originalPublicationDate": "2026-12-18",
+            "collectionKind": "date-uncertain"
+          }
+        },
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The primary record reports a nontrivial infinite family in inverse Galois theory via local lifting and arithmetic construction, with explicit AI argument development; prior target history and comparison with neighboring2.A_n constructions remain open.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human frontier before the dated primary report: Unramified Extensions of Imaginary Quadratic Fields with Galois Group 2.A_7",
+          "sourceHash": "290f04553b84deafeee896038d4c3cafb1c13ab882600a86d344dbad3b74fe67",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Read the complete18-page proof, central-extension lifting, local inertia/decomposition conditions, norm family and infinitude. Compare Konig2026 on2.A_n and its prior2025erratum carefully before treating this family as novel; establish first-public chronology and independent correctness. Direct web rendering failed but inert HTTP retrieval recovered the full primary record and mathematical AI provenance. No proof artifact execution.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "Berg reports directing the research and structural approach, with AI assisting mathematical analysis, argument development and verification, gap examination and LaTeX. Human understanding is partial; exact models are unspecified. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-18",
+            "reportedDate": "2026-12-18",
+            "dateBasis": "Pinned dated primary v1 or primary index; earlier chronology remains a check.",
+            "originalPublicationDate": "2026-12-18",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "version": "1.2.0",
+    "assessedAt": "2026-12-18",
+    "snapshotHash": "ba926f829d17f32c1382a0b208c11ea496181d1d6cfe179291beb543f9c60a52",
+    "changes": [
+      {
+        "id": "4405",
+        "from": null,
+        "to": {
+          "category": "Superhuman",
+          "confidence": "high",
+          "placement": "tentative",
+          "frontierContribution": {
+            "status": "unclear",
+            "role": "Not established",
+            "rationale": "A focused source reading has not yet established the AI's mathematical contribution to this frontier result.",
+            "evidenceSourceIds": []
+          },
+          "rationale": "The source reports full refutation of the named Kechris universality target. Mathematical AI materiality remains unclear despite a named tool, so frontier placement remains tentative.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: On nonuniversality of Turing equivalence",
+          "sourceHash": "261d2ea76497a3b3ee97b601152fc0283514c8b3aec861cbbb861060131ce893",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Check exact preservation hypotheses, the cone lemma and deduction of nonuniversality, novelty and earlier arXiv chronology, claim-level AI mathematical allocation and independent specialist assessment. Source tool listing alone does not establish material mathematical allocation. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The primary record names ChatGPT6.2Astra and mixed human/AI text with reported human understanding; exact mathematical contribution is not specified. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-10",
+            "reportedDate": "2026-12-09",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4406",
+        "from": null,
+        "to": {
+          "category": "Superhuman",
+          "confidence": "high",
+          "placement": "best-estimate",
+          "frontierContribution": {
+            "status": "material",
+            "role": "Shared (reported)",
+            "rationale": "The primary provenance credits CodexGPT6.2and Claude with constructions, proofs and text, with source-reported partial Lean coverage and no human mathematics check. This source attributes mathematical development, not just prose. Correctness remains provisional.",
+            "sourceHash": "5513e4cf9ab7b52e5ef87430c59518c33019eaeeb367433aa42221bcd8a9da51",
+            "evidenceSourceIds": [
+              "Daily20261218Queued_4406"
+            ],
+            "assessedAt": "2026-12-18",
+            "evidenceSummary": "The primary provenance credits CodexGPT6.2and Claude with constructions, proofs and text, with source-reported partial Lean coverage and no human mathematics check."
+          },
+          "rationale": "The source explicitly reports settling the precise1956Erdos basis question and disproving a1989lower-bound proposal, not the unrestricted Erdos-Turan conjecture.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: A thin asymptotic basis with sublogarithmic representation function",
+          "sourceHash": "5513e4cf9ab7b52e5ef87430c59518c33019eaeeb367433aa42221bcd8a9da51",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Establish earlier first-public content via the cited 3 December Palomar entry, distinguish manuscript date from deposit, audit formal statement correspondence and eventual quantifiers, independently replay the reported Lean witness, inspect minimal-basis refinement and novelty. This is not a claimed disproof of the unbounded-representation Erdős–Turán conjecture. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Shared (reported)",
+            "basis": "individual source reading; reported allocation, not reconstructed",
+            "rationale": "The primary provenance credits CodexGPT6.2and Claude with constructions, proofs and text, with source-reported partial Lean coverage and no human mathematics check. This source attributes mathematical development, not just prose. Correctness remains provisional."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-10",
+            "reportedDate": "2026-12-09",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4407",
+        "from": null,
+        "to": {
+          "category": "Superhuman",
+          "confidence": "high",
+          "placement": "best-estimate",
+          "frontierContribution": {
+            "status": "material",
+            "role": "Shared (reported)",
+            "rationale": "Goel attributes the work overwhelmingly to human-steered Claude, ChatGPT and Gemini; multi-kernel formalization is source-reported, not independently replayed here. This source attributes mathematical development, not just prose. Correctness remains provisional.",
+            "sourceHash": "b422080b8813a95d2217189f86aaa7fdb6fa62a765c44eb3289d3cd804a0cc73",
+            "evidenceSourceIds": [
+              "Daily20261218Queued_4407"
+            ],
+            "assessedAt": "2026-12-18",
+            "evidenceSummary": "Goel attributes the work overwhelmingly to human-steered Claude, ChatGPT and Gemini; multi-kernel formalization is source-reported, not independently replayed here."
+          },
+          "rationale": "The source reports the complete named1991dense-subring spectral target plus exact trace exponent; the inherited integer theorem is distinguished.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: The Boyle–Handelman (1991) Spectral Conjecture Is True, and Its Trace Scaling Exponent Equals 1",
+          "sourceHash": "b422080b8813a95d2217189f86aaa7fdb6fa62a765c44eb3289d3cd804a0cc73",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Pin earliest v1/Zenodo public version, resolve v2 header 8 December versus formalization event 9 December, check dense-subring scope and inherited integer theorem, exact polynomial bounds, 29/29 claim map and seven flagship formal statements. Reported multi-kernel verification is not independent replay here. The later counterexample targets a separate spectral-gap conjecture, not automatically the main characterization. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Shared (reported)",
+            "basis": "individual source reading; reported allocation, not reconstructed",
+            "rationale": "Goel attributes the work overwhelmingly to human-steered Claude, ChatGPT and Gemini; multi-kernel formalization is source-reported, not independently replayed here. This source attributes mathematical development, not just prose. Correctness remains provisional."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-10",
+            "reportedDate": "2026-12-07",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4408",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "A reported improved dense-family range, not full Frankl settlement; novelty against nearby density thresholds remains open.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: Frankl's conjecture at cube density 17/48",
+          "sourceHash": "f629b9492b7bbe326747e3a92cc59f7892d6a4d4b184b112cd6212ae8ea8a6f1",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Read the full six-page manuscript and exact hypotheses, check the Fourier rounding and antipodal isoperimetry steps, validate computational support without treating it as full proof, determine improvement over prior dense-family bounds and the cited 5 December Mergen note, and pin earliest public author-repository content. ; the dated indexed primary record and source-linked immutable repository support a conservative provisional account. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "Long reports directing the research while Codex developed arguments, computational checks, writing and audit; human understanding is reported. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-11",
+            "reportedDate": "2026-12-11",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4409",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "A reported non-routine conditional number-field extension and exact computations, not an unconditional proof of Bombieri-Lang.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: Bombieri--Lang, Hypothesis $K^*$, and Waring's problem over number fields",
+          "sourceHash": "ae7b115305ef51f9f7648bc5c0fbc60c22746f01c2a5dc6fb2c0803517cbe336",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Retrieve the complete eighteen-page source, verify the exact base-field conjectural assumption and box normalization, dependence of constants on d and the field, companion-paper overlap, first-public chronology and claim-level mathematical AI contribution versus presentation.  Keep the conditional statement and vague AI role explicit. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "Davidson credits Astra6.2with mathematical exploration, references and exposition; Wooley used Claude for revision and finite computations. Formalization is in progress. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-11",
+            "reportedDate": "2026-12-11",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4410",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "A reported sharp stopping-time characterization and counterexamples for a recent target; independence from adjacent new work needs review.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: Stopping-time moments of Bernoulli factories",
+          "sourceHash": "53c3861e414a46625e8cc608740560fc0710c2bf61fa9182da6d69cd0d224116",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Read exact quantifiers and assumptions on targets, factories and auxiliary randomness; compare adaptive versus nonadaptive and pointwise versus uniform conditions, audit construction and residual-set argument, reconcile prior 8 December Ivanisvili-curated work and independent novelty, establish earlier public chronology. Independent proof review is expressly pending. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "Long credits ChatGPT/Codex mathematical development, writing and review; human understanding covers statements/results, not every proof step, and independent proof review is pending. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-13",
+            "reportedDate": "2026-12-12",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4411",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "low",
+          "placement": "tentative",
+          "rationale": "Finite torus construction and candidate asymptotic improvement are separate; priority, comparator and pullback scope remain unresolved.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: A 65-cell torus construction for two weighted progression equations",
+          "sourceHash": "f41163ad6f69258945e96980441c4afe3e38c011f130d1ae88efab9665e682e9",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Pin earlier Zenodo version chronology, inspect the potential certificates and full integer pullback, verify the asymptotic coefficient against the correct classical simultaneous comparator, establish novelty and model/human allocation. Priority and optimality are explicitly open. Do not present finite checks as verification of the full asymptotic theorem. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The primary provenance declares substantive AI assistance and separate AI review; exact model/allocation and full asymptotic verification remain unclear. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-13",
+            "reportedDate": "2026-12-12",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4412",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "low",
+          "placement": "tentative",
+          "rationale": "The reported broad subfactor classification is non-routine, but exact ambient hypotheses, prior novelty and mathematical AI allocation remain materially unclear.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: On subfactors of integer index",
+          "sourceHash": "d8fd221aec2b98f2dde9994ae9be168ec6d0fcec07a7047fe1a0f3c5dcf0c6c1",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Resolve header 12 December versus history 11 December, inspect exact ambient-factor/action hypotheses and uniqueness equivalence, compare existing subfactor/quantum-group results for novelty, check factoriality and minimal-action scope, and establish mathematical AI allocation beyond text generation. Do not infer full independent verification. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "Banica states that ChatGPT wrote the paper with his help; partial human understanding is reported, and mathematical versus textual allocation remains unclear. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-13",
+            "reportedDate": "2026-12-12",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4413",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "A reported strong collinearity-avoiding path construction; earlier asymptotic comparators and AI materiality remain open.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: Long North-East Paths with Few Collinear Vertices",
+          "sourceHash": "a7bdc5be48faaa2c56c40396a305efed897d215f15af6c1336b5d405634e1b2a",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Retrieve the ten-page full source and exact lattice/path conventions, confirm the exponent and sufficiently-large quantifiers, novelty against existing collinearity-avoidance constructions, earlier public chronology and whether AI contributed mathematics rather than only prose. ; bounded primary indexed claim is available. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The primary record names ChatGPT with mixed human/AI text and reported human understanding; exact mathematical AI allocation remains unclear. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-13",
+            "reportedDate": "2026-12-13",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4414",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "A reported uniform finite parameter range, not the unrestricted interlacing conjecture.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: A uniform interlacing range for complete split graphs",
+          "sourceHash": "ea0572d09a01bde23d605084c42dfe7d7bb43573d6835faabfe2f12be6d3232d",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Retrieve the complete manuscript and source-linked artifacts, verify convex-hull-to-Ehrhart correspondence, determinant/Newton interpolation reduction, all positivity cases and Lean coverage, compare previous finite ranges and pin first public release. The unrestricted interlacing conjecture remains open in this work. No artifacts executed; formalization is only source-reported. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "Kim reports selecting direction and partially understanding mathematics; Codex developed the proof, manuscript and Lean verification, whose finite certificate uses Lean.ofReduceBool. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-13",
+            "reportedDate": "2026-12-13",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4415",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "Two reported width regimes advance a classical target; the intermediate widths and roadmap retain a conditional gap.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: A finite roadmap to the $\\frac{1}{3}$--$\\frac{2}{3}$ Conjecture",
+          "sourceHash": "16d97bf0f3b8fce3497c622941ffaab387c2422f8fe93e3771884799058eaa06",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Retrieve full v1/v2 and establish first-public chronology; verify width bounds and non-chain hypotheses, exact stronger conjecture and algorithmic termination conditions, prior width results and claim-level AI role. Do not call this the full conjecture's settlement.  Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The abstract attributes the two width results to ChatGPT. Human understanding is reported for Theorem1.2, but not Theorems1.3and1.4; the paper also used AI for writing. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-14",
+            "reportedDate": "2026-12-14",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4416",
+        "from": null,
+        "to": {
+          "category": "Superhuman",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "frontierContribution": {
+            "status": "material",
+            "role": "Shared (reported)",
+            "rationale": "Li reports directing the project, while ChatGPT/research agents developed the core proof and Lean formalization. Two AI-assisted replays are reported; no independent human proof review is claimed. This source attributes mathematical development, not just prose. Correctness remains provisional.",
+            "sourceHash": "1940d419c7544eff24f830107882143c817e76f3d45955649edf23dc657cda89",
+            "evidenceSourceIds": [
+              "Daily20261218Queued_4416"
+            ],
+            "assessedAt": "2026-12-18",
+            "evidenceSummary": "Li reports directing the project, while ChatGPT/research agents developed the core proof and Lean formalization. Two AI-assisted replays are reported; no independent human proof review is claimed."
+          },
+          "rationale": "The source reports full settlement of the precise ordinary-connectivity2017target with sharp bound, not the stronger facet-connectivity target.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: Coordinate faces in a single component of a punctured hypercube",
+          "sourceHash": "1940d419c7544eff24f830107882143c817e76f3d45955649edf23dc657cda89",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Audit one-component and all-direction quantifiers, signed-flip/congruence argument, exact Lean statement and assumptions, sharpness, earlier repository chronology and mathematical model allocation. Only ordinary connectivity is claimed; stronger facet connectivity is not addressed.  Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Shared (reported)",
+            "basis": "individual source reading; reported allocation, not reconstructed",
+            "rationale": "Li reports directing the project, while ChatGPT/research agents developed the core proof and Lean formalization. Two AI-assisted replays are reported; no independent human proof review is claimed. This source attributes mathematical development, not just prose. Correctness remains provisional."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-14",
+            "reportedDate": "2026-12-14",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4417",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "A reported infinite rank-five twist family with finite independence certificate; prior families and full infinitude still need comparison.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: Infinitely many quadratic twists of rank at least five for a fixed elliptic curve",
+          "sourceHash": "efceb3919a80f1ad10fa31118ff226cca217610b7b5abca89db2fc9c8da11761",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Read full seven-page manuscript, verify infinitude/squarefreeness and specialization, finite-field certificate and actual rank lower bound, prior twist-family novelty, earliest public chronology and AI allocation. Python/Sage checks are source-reported, not replayed; generic rank, root number and Jacobian corollaries need their own scope audit. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "Long credits ChatGPT mathematical discussions and Codex manuscript, argument/reference checks and verification code. Human review covers statements/results, not proofs. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-14",
+            "reportedDate": "2026-12-14",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4418",
+        "from": null,
+        "to": {
+          "category": "Superhuman",
+          "confidence": "high",
+          "placement": "best-estimate",
+          "frontierContribution": {
+            "status": "material",
+            "role": "Shared (reported)",
+            "rationale": "Jaswal reports using ClaudeFable5.2and GPT6.3Astra throughout research, checking and writing; no human mathematical understanding is reported. This source attributes mathematical development, not just prose. Correctness remains provisional.",
+            "sourceHash": "cd3fa44f9fa4bcd579d874994919794f634137300ed9e0d2cc170aeb1f431dbb",
+            "evidenceSourceIds": [
+              "Daily20261218Queued_4418"
+            ],
+            "assessedAt": "2026-12-18",
+            "evidenceSummary": "Jaswal reports using ClaudeFable5.2and GPT6.3Astra throughout research, checking and writing; no human mathematical understanding is reported."
+          },
+          "rationale": "The source reports full optimal density for four-dimensional sphere packing and periodic equality rigidity, an exact long-standing frontier target.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: The sphere packing problem in dimension 4",
+          "sourceHash": "cd3fa44f9fa4bcd579d874994919794f634137300ed9e0d2cc170aeb1f431dbb",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Retrieve full manuscript and exact certificates, verify local-to-global reduction, weighted neighbor bound and periodic equality rigidity, audit exact arithmetic versus optimization assumptions, novelty and earlier-public chronology.  No certificate or code executed, no independent correctness established. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Shared (reported)",
+            "basis": "individual source reading; reported allocation, not reconstructed",
+            "rationale": "Jaswal reports using ClaudeFable5.2and GPT6.3Astra throughout research, checking and writing; no human mathematical understanding is reported. This source attributes mathematical development, not just prose. Correctness remains provisional."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-16",
+            "reportedDate": "2026-12-16",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4419",
+        "from": null,
+        "to": {
+          "category": "Superhuman",
+          "confidence": "high",
+          "placement": "tentative",
+          "frontierContribution": {
+            "status": "unclear",
+            "role": "Not established",
+            "rationale": "A focused source reading has not yet established the AI's mathematical contribution to this frontier result.",
+            "evidenceSourceIds": []
+          },
+          "rationale": "The source proposes full Artin holomorphy in addition to its earlier ERH package; exact imported-input correspondence and AI mathematical allocation remain uncertain, so no solid frontier contribution is assigned.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: Two alternative proofs of Artin holomorphy and the extended Riemann hypothesis, with applications",
+          "sourceHash": "126f2b0dbcb34bbe5084cbe8e61ec91f414a59ab3f43361a4a065258479683d3",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Read all260pages and original tensor/comparison inputs, verify interval positivity and Gaussian/character or Laplace/residue deductions, reconcile earlier Artin packages, first-public chronology and exact AI role. Do not label imported unverified input theorems independently established. Finite A5 zero assignments require a separate certificate/scope audit.  Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. This row conservatively treats the same author's14DecemberERH and16DecemberArtin developments as one related package, not two counted independent results; reconcile earlier versions and exact package identity automatically later. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "Liu credits CodexGPT6.3and ClaudeFable5.2with drafting, reference checking, reasoning and auditing. Exact mathematical allocation is unresolved and Lean formalization is in progress. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-14",
+            "reportedDate": "2026-12-14",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4420",
+        "from": null,
+        "to": {
+          "category": "Expected",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "A reported ordinary approximation bootstrapping advance after the original constant-factor result; not a long-standing frontier settlement.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: LLM-assisted finite-family structured-matrix approximation improvement",
+          "sourceHash": "a634df65da1b232cc73853214a9a7e3803920f634fe9d57682b14775de4b15b4",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Inspect the pinned proof statement, norm, query model, epsilon and query-cost dependencies, model/version and prompts, independent novelty and manuscript-to-PDF correspondence. Pin living-proof revisions and distinguish the original July2025paper and later21Augustsection4changes. Human verification is author-reported, not an independent replay. No proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The author-linked pinned repository README and dated arXivv2 explicitly attribute this subsequent approximation improvement to public OpenAI/Anthropic/Google LLMs; exact models, prompts and proof allocation are not specified. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-09",
+            "reportedDate": "2026-08-20",
+            "dateBasis": "Dated pinned author commit or arXivv3; first qualifying AI versus original mathematical release explicitly unresolved where noted.",
+            "originalPublicationDate": null,
+            "collectionKind": "backfill"
+          }
+        }
+      },
+      {
+        "id": "4421",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "A non-routine PDE existence/regularity result with exact scope and material AI role unresolved; no breakthrough or AI-proof attribution is inferred.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: Existence and smoothing for a nondivergence-form degenerate diffusion from plasma-wave theory",
+          "sourceHash": "df2710705f738d0367553d4f6d3b030eaa05121b85aa5b8b59ea1c5e6532756b",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Establish whether idea exploration contributed mathematics rather than generic writing; preserve the authors' explicit human development of all results/proofs. Check weight, boundary/data/reaction assumptions, sharpness and conditional particle-wave lift. Originalv1isMarch2025; first qualifying AI chronology throughv1/v2and currentv5corrections are unresolved. Currentv5retrieval failed; this is a source-attributed provisional account of pinnedv3only, not verification of the latest manuscript. No independent proof audit or artifact execution. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The primaryv3declaration credits Claude with prose, LaTeX and idea exploration, while explicitly saying all results and proofs were developed directly by the authors. Any material mathematical AI contribution is unresolved; do not say Claude proved this theorem. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-09",
+            "reportedDate": "2026-08-21",
+            "dateBasis": "Dated pinned author commit or arXivv3; first qualifying AI versus original mathematical release explicitly unresolved where noted.",
+            "originalPublicationDate": "2025-03-18",
+            "collectionKind": "backfill"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "version": "1.2.0",
+    "assessedAt": "2026-12-19",
+    "snapshotHash": "f8c705383596a084db882a1022826b337300d1d05243653a00531d0bf92055a2",
+    "changes": [
+      {
+        "id": "4397",
+        "from": {
+          "category": "Superhuman",
+          "confidence": "high",
+          "placement": "best-estimate",
+          "frontierContribution": {
+            "status": "material",
+            "role": "AI-led (reported)",
+            "rationale": "Goel attributes the mathematics overwhelmingly to Claude, ChatGPT and Gemini in human-steered dialogue; the primary record says no human has checked the mathematics. This concerns reported mathematical development, not merely prose. Correctness is not independently established.",
+            "sourceHash": "5635c798f19f54ad11cbaeddc4e4f1e239ae3c918d4fb61113165b0834e7c2a1",
+            "evidenceSourceIds": [
+              "Daily20261218_4397"
+            ],
+            "assessedAt": "2026-12-18",
+            "evidenceSummary": "Goel attributes the mathematics overwhelmingly to Claude, ChatGPT and Gemini in human-steered dialogue; the primary record says no human has checked the mathematics."
+          },
+          "rationale": "The primary title identifies Remeslennikov 1976 and the abstract reports the full finitely-generated residually-finite comparison statement rather than a restricted finite-presentation case.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human mathematical frontier before the primary report: Remeslennikov's conjecture for free groups",
+          "sourceHash": "5635c798f19f54ad11cbaeddc4e4f1e239ae3c918d4fb61113165b0834e7c2a1",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Audit virtual splitting, acylindricity, boundary/cohomology detection and twisted Lang-Weil inputs, statement scope and earlier public chronology. Source-reported Lean checks cover group-theoretic steps and deduction from geometric results, not automatically the geometric inputs. No independent replay or specialist verification established. Classification confidence is separate from the provisional correctness and AI-role flags.",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "individual source reading; reported allocation, not reconstructed",
+            "rationale": "Goel attributes the mathematics overwhelmingly to Claude, ChatGPT and Gemini in human-steered dialogue; the primary record says no human has checked the mathematics. This concerns reported mathematical development, not merely prose. Correctness is not independently established."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-17",
+            "reportedDate": "2026-12-17",
+            "dateBasis": "Pinned dated primary v1 deposit; earlier author-hosted chronology unresolved.",
+            "originalPublicationDate": "2026-12-17",
+            "collectionKind": "date-uncertain"
+          }
+        },
+        "to": {
+          "category": "Superhuman",
+          "confidence": "high",
+          "placement": "best-estimate",
+          "frontierContribution": {
+            "status": "material",
+            "role": "AI-led (reported)",
+            "rationale": "Goel attributes the mathematics overwhelmingly to Claude, ChatGPT and Gemini in human-steered dialogue; the primary record says no human has checked the mathematics. This concerns reported mathematical development, not merely prose. Correctness is not independently established. Primaryv2again attributes the mathematical work overwhelmingly to steered AI; its dependency-limited Lean boundary does not establish correctness.",
+            "sourceHash": "2325729ca109b044d8e4325d9cab800b3cc00763854c70fb1db085273b631628",
+            "evidenceSourceIds": [
+              "Daily20261218_4397",
+              "Daily20261218_4397_v2"
+            ],
+            "assessedAt": "2026-12-19",
+            "evidenceSummary": "Goel attributes the mathematics overwhelmingly to Claude, ChatGPT and Gemini in human-steered dialogue; the primary record says no human has checked the mathematics."
+          },
+          "rationale": "The primary title identifies Remeslennikov 1976 and the abstract reports the full finitely-generated residually-finite comparison statement rather than a restricted finite-presentation case.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human mathematical frontier before the primary report: Remeslennikov's conjecture for free groups",
+          "sourceHash": "2325729ca109b044d8e4325d9cab800b3cc00763854c70fb1db085273b631628",
+          "assessedAt": "2026-12-19",
+          "inclusionConcern": "Audit virtual splitting, acylindricity, boundary/cohomology detection and twisted Lang-Weil inputs, statement scope and earlier public chronology. Source-reported Lean checks cover group-theoretic steps and deduction from geometric results, not automatically the geometric inputs. No independent replay or specialist verification established. Classification confidence is separate from the provisional correctness and AI-role flags. The19Decemberv2recheck preserves the claim but proves only a Lean deduction from stated inputs; no independent verification or human review clearance.",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "individual source reading; reported allocation, not reconstructed",
+            "rationale": "Goel attributes the mathematics overwhelmingly to Claude, ChatGPT and Gemini in human-steered dialogue; the primary record says no human has checked the mathematics. This concerns reported mathematical development, not merely prose. Correctness is not independently established. Primaryv2again attributes the mathematical work overwhelmingly to steered AI; its dependency-limited Lean boundary does not establish correctness."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-17",
+            "reportedDate": "2026-12-17",
+            "dateBasis": "Pinned dated primary v1 deposit; earlier author-hosted chronology unresolved. Version2rechecked19December; original v1 first-report date remains17December.",
+            "originalPublicationDate": "2026-12-17",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4401",
+        "from": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The source reports a non-routine elliptic counterexample family for a 2022 conjecture; historical strength and prior counterexamples are not established enough for a stronger frontier comparison.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human frontier before the dated primary report: Counterexamples to a conjecture of Terai and Fujita",
+          "sourceHash": "9f61f8d1ca9098199af46278321755cb2bdc5484d0151c811799f51b78e6eed8",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Retrieve the exact exponential equation, two exceptional cases, primitivity and positivity constraints, elliptic parametrization and density proof. Compare earlier counterexamples and the 2022 target; establish earliest public chronology, novelty and whether AI contributed mathematics rather than only text. No independent proof audit or artifact execution.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The dated primary deposit labels the text primarily AI-generated and says no part has been human-checked and understood; exact models and allocation of mathematical work are not disclosed in the accessible record. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-17",
+            "reportedDate": "2026-12-17",
+            "dateBasis": "Pinned dated primary v1 or primary index; earlier chronology remains a check.",
+            "originalPublicationDate": "2026-12-17",
+            "collectionKind": "date-uncertain"
+          }
+        },
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The source reports a non-routine elliptic counterexample family for a 2022 conjecture; historical strength and prior counterexamples are not established enough for a stronger frontier comparison.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human frontier before the dated primary report: Counterexamples to a conjecture of Terai and Fujita",
+          "sourceHash": "4be1818d79c4161a5424eea062f55ff3e54480989f9cd6185fb9ba163ffcce66",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Retrieve the exact exponential equation, two exceptional cases, primitivity and positivity constraints, elliptic parametrization and density proof. Compare earlier counterexamples and the 2022 target; establish earliest public chronology, novelty and whether AI contributed mathematics rather than only text. No independent proof audit or artifact execution.",
+          "contribution": {
+            "label": "Not established",
+            "basis": "insufficient allocation evidence",
+            "rationale": "The dated primary deposit labels the text primarily AI-generated and says no part has been human-checked and understood; exact models and allocation of mathematical work are not disclosed in the accessible record."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-17",
+            "reportedDate": "2026-12-17",
+            "dateBasis": "Pinned dated primary v1 or primary index; earlier chronology remains a check.",
+            "originalPublicationDate": "2026-12-17",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4403",
+        "from": {
+          "category": "Difficult",
+          "confidence": "low",
+          "placement": "tentative",
+          "rationale": "The primary record reports an exact equilibrium-robustness formula and extensions with material shared AI modeling, but full hypotheses and prior novelty still need specialist comparison; a cautious non-routine estimate only.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human frontier before the dated primary report: The Limits of Rational Expectations",
+          "sourceHash": "818afabf7014d9b639b8eaa0c04ea359467a3c989d522f0386aab434c3fba8ef",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Read the complete65-page proof, precise equilibrium metric, loss/peer-target assumptions, attainability and series relationship. Reconcile the all-parts listing badge with narrower human-review provenance; AI-on-AI verification is not independent human review. Resolve Version2.0 versus first deposit/Zenodo chronology and novelty. Direct web rendering failed but inert HTTP retrieval recovered the complete primary record and provenance. No proof artifact execution.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "Atashbar credits modeling with Astra6.3, ClaudeFable5.2 and his Economic Modeling Studio under step-by-step human guidance. The detailed provenance says he read statements and proof structure but not every argument; line-by-line verification was delegated to Claude, despite the broader all-parts human-understood listing badge. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-18",
+            "reportedDate": "2026-12-18",
+            "dateBasis": "Pinned dated primary v1 or primary index; earlier chronology remains a check.",
+            "originalPublicationDate": "2026-12-18",
+            "collectionKind": "date-uncertain"
+          }
+        },
+        "to": {
+          "category": "Difficult",
+          "confidence": "low",
+          "placement": "tentative",
+          "rationale": "The primary record reports an exact equilibrium-robustness formula and extensions with material shared AI modeling, but full hypotheses and prior novelty still need specialist comparison; a cautious non-routine estimate only.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human frontier before the dated primary report: The Limits of Rational Expectations",
+          "sourceHash": "214b19cf3fdfe3f326953d68cfb978c74361a347a2a09013c5a19e7bfdaa1d34",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Read the complete65-page proof, precise equilibrium metric, loss/peer-target assumptions, attainability and series relationship. Reconcile the all-parts listing badge with narrower human-review provenance; AI-on-AI verification is not independent human review. Resolve Version2.0 versus first deposit/Zenodo chronology and novelty. Direct web rendering failed but inert HTTP retrieval recovered the complete primary record and provenance. No proof artifact execution.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "Atashbar credits modeling with Astra6.3, ClaudeFable5.2 and his Economic Modeling Studio under step-by-step human guidance. The detailed provenance says he read statements and proof structure but not every argument; line-by-line verification was delegated to Claude, despite the broader all-parts human-understood listing badge."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-18",
+            "reportedDate": "2026-12-18",
+            "dateBasis": "Pinned dated primary v1 or primary index; earlier chronology remains a check.",
+            "originalPublicationDate": "2026-12-18",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4404",
+        "from": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The primary record reports a nontrivial infinite family in inverse Galois theory via local lifting and arithmetic construction, with explicit AI argument development; prior target history and comparison with neighboring2.A_n constructions remain open.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human frontier before the dated primary report: Unramified Extensions of Imaginary Quadratic Fields with Galois Group 2.A_7",
+          "sourceHash": "290f04553b84deafeee896038d4c3cafb1c13ab882600a86d344dbad3b74fe67",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Read the complete18-page proof, central-extension lifting, local inertia/decomposition conditions, norm family and infinitude. Compare Konig2026 on2.A_n and its prior2025erratum carefully before treating this family as novel; establish first-public chronology and independent correctness. Direct web rendering failed but inert HTTP retrieval recovered the full primary record and mathematical AI provenance. No proof artifact execution.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "Berg reports directing the research and structural approach, with AI assisting mathematical analysis, argument development and verification, gap examination and LaTeX. Human understanding is partial; exact models are unspecified. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-18",
+            "reportedDate": "2026-12-18",
+            "dateBasis": "Pinned dated primary v1 or primary index; earlier chronology remains a check.",
+            "originalPublicationDate": "2026-12-18",
+            "collectionKind": "date-uncertain"
+          }
+        },
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The primary record reports a nontrivial infinite family in inverse Galois theory via local lifting and arithmetic construction, with explicit AI argument development; prior target history and comparison with neighboring2.A_n constructions remain open.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human frontier before the dated primary report: Unramified Extensions of Imaginary Quadratic Fields with Galois Group 2.A_7",
+          "sourceHash": "7647fac9a5a5dd81985358bd4f6d63a8718dd88a0cf187d95dbf5e8ee2197321",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Read the complete18-page proof, central-extension lifting, local inertia/decomposition conditions, norm family and infinitude. Compare Konig2026 on2.A_n and its prior2025erratum carefully before treating this family as novel; establish first-public chronology and independent correctness. Direct web rendering failed but inert HTTP retrieval recovered the full primary record and mathematical AI provenance. No proof artifact execution.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "Berg reports directing the research and structural approach, with AI assisting mathematical analysis, argument development and verification, gap examination and LaTeX. Human understanding is partial; exact models are unspecified."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-18",
+            "reportedDate": "2026-12-18",
+            "dateBasis": "Pinned dated primary v1 or primary index; earlier chronology remains a check.",
+            "originalPublicationDate": "2026-12-18",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4405",
+        "from": {
+          "category": "Superhuman",
+          "confidence": "high",
+          "placement": "tentative",
+          "frontierContribution": {
+            "status": "unclear",
+            "role": "Not established",
+            "rationale": "A focused source reading has not yet established the AI's mathematical contribution to this frontier result.",
+            "evidenceSourceIds": []
+          },
+          "rationale": "The source reports full refutation of the named Kechris universality target. Mathematical AI materiality remains unclear despite a named tool, so frontier placement remains tentative.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: On nonuniversality of Turing equivalence",
+          "sourceHash": "261d2ea76497a3b3ee97b601152fc0283514c8b3aec861cbbb861060131ce893",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Check exact preservation hypotheses, the cone lemma and deduction of nonuniversality, novelty and earlier arXiv chronology, claim-level AI mathematical allocation and independent specialist assessment. Source tool listing alone does not establish material mathematical allocation. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The primary record names ChatGPT6.2Astra and mixed human/AI text with reported human understanding; exact mathematical contribution is not specified. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-10",
+            "reportedDate": "2026-12-09",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        },
+        "to": {
+          "category": "Superhuman",
+          "confidence": "high",
+          "placement": "tentative",
+          "frontierContribution": {
+            "status": "unclear",
+            "role": "Not established",
+            "rationale": "A focused source reading has not yet established the AI's mathematical contribution to this frontier result.",
+            "evidenceSourceIds": []
+          },
+          "rationale": "The source reports full refutation of the named Kechris universality target. Mathematical AI materiality remains unclear despite a named tool, so frontier placement remains tentative.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: On nonuniversality of Turing equivalence",
+          "sourceHash": "9b6429f28777dffb0896ea7024e630baf5420bffe10eec5e0a6ae9823a7e8333",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Check exact preservation hypotheses, the cone lemma and deduction of nonuniversality, novelty and earlier arXiv chronology, claim-level AI mathematical allocation and independent specialist assessment. Source tool listing alone does not establish material mathematical allocation. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Not established",
+            "basis": "insufficient allocation evidence",
+            "rationale": "The primary record names ChatGPT6.2Astra and mixed human/AI text with reported human understanding; exact mathematical contribution is not specified."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-10",
+            "reportedDate": "2026-12-09",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4406",
+        "from": {
+          "category": "Superhuman",
+          "confidence": "high",
+          "placement": "best-estimate",
+          "frontierContribution": {
+            "status": "material",
+            "role": "Shared (reported)",
+            "rationale": "The primary provenance credits CodexGPT6.2and Claude with constructions, proofs and text, with source-reported partial Lean coverage and no human mathematics check. This source attributes mathematical development, not just prose. Correctness remains provisional.",
+            "sourceHash": "5513e4cf9ab7b52e5ef87430c59518c33019eaeeb367433aa42221bcd8a9da51",
+            "evidenceSourceIds": [
+              "Daily20261218Queued_4406"
+            ],
+            "assessedAt": "2026-12-18",
+            "evidenceSummary": "The primary provenance credits CodexGPT6.2and Claude with constructions, proofs and text, with source-reported partial Lean coverage and no human mathematics check."
+          },
+          "rationale": "The source explicitly reports settling the precise1956Erdos basis question and disproving a1989lower-bound proposal, not the unrestricted Erdos-Turan conjecture.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: A thin asymptotic basis with sublogarithmic representation function",
+          "sourceHash": "5513e4cf9ab7b52e5ef87430c59518c33019eaeeb367433aa42221bcd8a9da51",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Establish earlier first-public content via the cited 3 December Palomar entry, distinguish manuscript date from deposit, audit formal statement correspondence and eventual quantifiers, independently replay the reported Lean witness, inspect minimal-basis refinement and novelty. This is not a claimed disproof of the unbounded-representation Erdős–Turán conjecture. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Shared (reported)",
+            "basis": "individual source reading; reported allocation, not reconstructed",
+            "rationale": "The primary provenance credits CodexGPT6.2and Claude with constructions, proofs and text, with source-reported partial Lean coverage and no human mathematics check. This source attributes mathematical development, not just prose. Correctness remains provisional."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-10",
+            "reportedDate": "2026-12-09",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        },
+        "to": {
+          "category": "Superhuman",
+          "confidence": "high",
+          "placement": "best-estimate",
+          "frontierContribution": {
+            "status": "material",
+            "role": "AI-led (reported)",
+            "rationale": "The primary provenance credits CodexGPT6.2and Claude with constructions, proofs and text, with source-reported partial Lean coverage and no human mathematics check. This source attributes mathematical development, not just prose. Correctness remains provisional.",
+            "sourceHash": "cf70fdccc6230a7c4ad4e1147d09f12adb00e28fec244970d1f5dd9932b099cd",
+            "evidenceSourceIds": [
+              "Daily20261218Queued_4406"
+            ],
+            "assessedAt": "2026-12-18",
+            "evidenceSummary": "The primary provenance credits CodexGPT6.2and Claude with constructions, proofs and text, with source-reported partial Lean coverage and no human mathematics check."
+          },
+          "rationale": "The source explicitly reports settling the precise1956Erdos basis question and disproving a1989lower-bound proposal, not the unrestricted Erdos-Turan conjecture.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: A thin asymptotic basis with sublogarithmic representation function",
+          "sourceHash": "cf70fdccc6230a7c4ad4e1147d09f12adb00e28fec244970d1f5dd9932b099cd",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Establish earlier first-public content via the cited 3 December Palomar entry, distinguish manuscript date from deposit, audit formal statement correspondence and eventual quantifiers, independently replay the reported Lean witness, inspect minimal-basis refinement and novelty. This is not a claimed disproof of the unbounded-representation Erdős–Turán conjecture. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "individual source reading; reported allocation, not reconstructed",
+            "rationale": "The primary provenance credits CodexGPT6.2and Claude with constructions, proofs and text, with source-reported partial Lean coverage and no human mathematics check. This source attributes mathematical development, not just prose. Correctness remains provisional."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-10",
+            "reportedDate": "2026-12-09",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4407",
+        "from": {
+          "category": "Superhuman",
+          "confidence": "high",
+          "placement": "best-estimate",
+          "frontierContribution": {
+            "status": "material",
+            "role": "Shared (reported)",
+            "rationale": "Goel attributes the work overwhelmingly to human-steered Claude, ChatGPT and Gemini; multi-kernel formalization is source-reported, not independently replayed here. This source attributes mathematical development, not just prose. Correctness remains provisional.",
+            "sourceHash": "b422080b8813a95d2217189f86aaa7fdb6fa62a765c44eb3289d3cd804a0cc73",
+            "evidenceSourceIds": [
+              "Daily20261218Queued_4407"
+            ],
+            "assessedAt": "2026-12-18",
+            "evidenceSummary": "Goel attributes the work overwhelmingly to human-steered Claude, ChatGPT and Gemini; multi-kernel formalization is source-reported, not independently replayed here."
+          },
+          "rationale": "The source reports the complete named1991dense-subring spectral target plus exact trace exponent; the inherited integer theorem is distinguished.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: The Boyle–Handelman (1991) Spectral Conjecture Is True, and Its Trace Scaling Exponent Equals 1",
+          "sourceHash": "b422080b8813a95d2217189f86aaa7fdb6fa62a765c44eb3289d3cd804a0cc73",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Pin earliest v1/Zenodo public version, resolve v2 header 8 December versus formalization event 9 December, check dense-subring scope and inherited integer theorem, exact polynomial bounds, 29/29 claim map and seven flagship formal statements. Reported multi-kernel verification is not independent replay here. The later counterexample targets a separate spectral-gap conjecture, not automatically the main characterization. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Shared (reported)",
+            "basis": "individual source reading; reported allocation, not reconstructed",
+            "rationale": "Goel attributes the work overwhelmingly to human-steered Claude, ChatGPT and Gemini; multi-kernel formalization is source-reported, not independently replayed here. This source attributes mathematical development, not just prose. Correctness remains provisional."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-10",
+            "reportedDate": "2026-12-07",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        },
+        "to": {
+          "category": "Superhuman",
+          "confidence": "high",
+          "placement": "best-estimate",
+          "frontierContribution": {
+            "status": "material",
+            "role": "AI-led (reported)",
+            "rationale": "Goel attributes the work overwhelmingly to human-steered Claude, ChatGPT and Gemini; multi-kernel formalization is source-reported, not independently replayed here. This source attributes mathematical development, not just prose. Correctness remains provisional.",
+            "sourceHash": "95b572748564cca6be6c19015e3821f8a56e1609003b3cc5dbf97197873a46ac",
+            "evidenceSourceIds": [
+              "Daily20261218Queued_4407"
+            ],
+            "assessedAt": "2026-12-18",
+            "evidenceSummary": "Goel attributes the work overwhelmingly to human-steered Claude, ChatGPT and Gemini; multi-kernel formalization is source-reported, not independently replayed here."
+          },
+          "rationale": "The source reports the complete named1991dense-subring spectral target plus exact trace exponent; the inherited integer theorem is distinguished.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: The Boyle–Handelman (1991) Spectral Conjecture Is True, and Its Trace Scaling Exponent Equals 1",
+          "sourceHash": "95b572748564cca6be6c19015e3821f8a56e1609003b3cc5dbf97197873a46ac",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Pin earliest v1/Zenodo public version, resolve v2 header 8 December versus formalization event 9 December, check dense-subring scope and inherited integer theorem, exact polynomial bounds, 29/29 claim map and seven flagship formal statements. Reported multi-kernel verification is not independent replay here. The later counterexample targets a separate spectral-gap conjecture, not automatically the main characterization. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "individual source reading; reported allocation, not reconstructed",
+            "rationale": "Goel attributes the work overwhelmingly to human-steered Claude, ChatGPT and Gemini; multi-kernel formalization is source-reported, not independently replayed here. This source attributes mathematical development, not just prose. Correctness remains provisional."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-10",
+            "reportedDate": "2026-12-07",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4408",
+        "from": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "A reported improved dense-family range, not full Frankl settlement; novelty against nearby density thresholds remains open.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: Frankl's conjecture at cube density 17/48",
+          "sourceHash": "f629b9492b7bbe326747e3a92cc59f7892d6a4d4b184b112cd6212ae8ea8a6f1",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Read the full six-page manuscript and exact hypotheses, check the Fourier rounding and antipodal isoperimetry steps, validate computational support without treating it as full proof, determine improvement over prior dense-family bounds and the cited 5 December Mergen note, and pin earliest public author-repository content. ; the dated indexed primary record and source-linked immutable repository support a conservative provisional account. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "Long reports directing the research while Codex developed arguments, computational checks, writing and audit; human understanding is reported. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-11",
+            "reportedDate": "2026-12-11",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        },
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "A reported improved dense-family range, not full Frankl settlement; novelty against nearby density thresholds remains open.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: Frankl's conjecture at cube density 17/48",
+          "sourceHash": "8a270aae09e893f3e56dca95b02306b98d0d47067f170ad7a4f37b7af4799db3",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Read the full six-page manuscript and exact hypotheses, check the Fourier rounding and antipodal isoperimetry steps, validate computational support without treating it as full proof, determine improvement over prior dense-family bounds and the cited 5 December Mergen note, and pin earliest public author-repository content. ; the dated indexed primary record and source-linked immutable repository support a conservative provisional account. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "Long reports directing the research while Codex developed arguments, computational checks, writing and audit; human understanding is reported. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-11",
+            "reportedDate": "2026-12-11",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4409",
+        "from": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "A reported non-routine conditional number-field extension and exact computations, not an unconditional proof of Bombieri-Lang.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: Bombieri--Lang, Hypothesis $K^*$, and Waring's problem over number fields",
+          "sourceHash": "ae7b115305ef51f9f7648bc5c0fbc60c22746f01c2a5dc6fb2c0803517cbe336",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Retrieve the complete eighteen-page source, verify the exact base-field conjectural assumption and box normalization, dependence of constants on d and the field, companion-paper overlap, first-public chronology and claim-level mathematical AI contribution versus presentation.  Keep the conditional statement and vague AI role explicit. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "Davidson credits Astra6.2with mathematical exploration, references and exposition; Wooley used Claude for revision and finite computations. Formalization is in progress. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-11",
+            "reportedDate": "2026-12-11",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        },
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "A reported non-routine conditional number-field extension and exact computations, not an unconditional proof of Bombieri-Lang.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: Bombieri--Lang, Hypothesis $K^*$, and Waring's problem over number fields",
+          "sourceHash": "125da4220c66ba956c25b75c7d2f20dccb45b60f94840b0b646d76cd622fcbb6",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Retrieve the complete eighteen-page source, verify the exact base-field conjectural assumption and box normalization, dependence of constants on d and the field, companion-paper overlap, first-public chronology and claim-level mathematical AI contribution versus presentation.  Keep the conditional statement and vague AI role explicit. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "Davidson credits Astra6.2with mathematical exploration, references and exposition; Wooley used Claude for revision and finite computations. Formalization is in progress. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-11",
+            "reportedDate": "2026-12-11",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4410",
+        "from": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "A reported sharp stopping-time characterization and counterexamples for a recent target; independence from adjacent new work needs review.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: Stopping-time moments of Bernoulli factories",
+          "sourceHash": "53c3861e414a46625e8cc608740560fc0710c2bf61fa9182da6d69cd0d224116",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Read exact quantifiers and assumptions on targets, factories and auxiliary randomness; compare adaptive versus nonadaptive and pointwise versus uniform conditions, audit construction and residual-set argument, reconcile prior 8 December Ivanisvili-curated work and independent novelty, establish earlier public chronology. Independent proof review is expressly pending. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "Long credits ChatGPT/Codex mathematical development, writing and review; human understanding covers statements/results, not every proof step, and independent proof review is pending. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-13",
+            "reportedDate": "2026-12-12",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        },
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "A reported sharp stopping-time characterization and counterexamples for a recent target; independence from adjacent new work needs review.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: Stopping-time moments of Bernoulli factories",
+          "sourceHash": "cc84e70aa93a901e42c9c1f1b367edc045296c018e00e59a974e232bd327c877",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Read exact quantifiers and assumptions on targets, factories and auxiliary randomness; compare adaptive versus nonadaptive and pointwise versus uniform conditions, audit construction and residual-set argument, reconcile prior 8 December Ivanisvili-curated work and independent novelty, establish earlier public chronology. Independent proof review is expressly pending. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "Long credits ChatGPT/Codex mathematical development, writing and review; human understanding covers statements/results, not every proof step, and independent proof review is pending. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-13",
+            "reportedDate": "2026-12-12",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4411",
+        "from": {
+          "category": "Difficult",
+          "confidence": "low",
+          "placement": "tentative",
+          "rationale": "Finite torus construction and candidate asymptotic improvement are separate; priority, comparator and pullback scope remain unresolved.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: A 65-cell torus construction for two weighted progression equations",
+          "sourceHash": "f41163ad6f69258945e96980441c4afe3e38c011f130d1ae88efab9665e682e9",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Pin earlier Zenodo version chronology, inspect the potential certificates and full integer pullback, verify the asymptotic coefficient against the correct classical simultaneous comparator, establish novelty and model/human allocation. Priority and optimality are explicitly open. Do not present finite checks as verification of the full asymptotic theorem. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The primary provenance declares substantive AI assistance and separate AI review; exact model/allocation and full asymptotic verification remain unclear. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-13",
+            "reportedDate": "2026-12-12",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        },
+        "to": {
+          "category": "Difficult",
+          "confidence": "low",
+          "placement": "tentative",
+          "rationale": "Finite torus construction and candidate asymptotic improvement are separate; priority, comparator and pullback scope remain unresolved.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: A 65-cell torus construction for two weighted progression equations",
+          "sourceHash": "6417c9a403c0c2f1c7cb8fc7ebe9ef85ddd6def986f3e297e6f23eead591a1d8",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Pin earlier Zenodo version chronology, inspect the potential certificates and full integer pullback, verify the asymptotic coefficient against the correct classical simultaneous comparator, establish novelty and model/human allocation. Priority and optimality are explicitly open. Do not present finite checks as verification of the full asymptotic theorem. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The primary provenance declares substantive AI assistance and separate AI review; exact model/allocation and full asymptotic verification remain unclear. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-13",
+            "reportedDate": "2026-12-12",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4412",
+        "from": {
+          "category": "Difficult",
+          "confidence": "low",
+          "placement": "tentative",
+          "rationale": "The reported broad subfactor classification is non-routine, but exact ambient hypotheses, prior novelty and mathematical AI allocation remain materially unclear.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: On subfactors of integer index",
+          "sourceHash": "d8fd221aec2b98f2dde9994ae9be168ec6d0fcec07a7047fe1a0f3c5dcf0c6c1",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Resolve header 12 December versus history 11 December, inspect exact ambient-factor/action hypotheses and uniqueness equivalence, compare existing subfactor/quantum-group results for novelty, check factoriality and minimal-action scope, and establish mathematical AI allocation beyond text generation. Do not infer full independent verification. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "Banica states that ChatGPT wrote the paper with his help; partial human understanding is reported, and mathematical versus textual allocation remains unclear. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-13",
+            "reportedDate": "2026-12-12",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        },
+        "to": {
+          "category": "Difficult",
+          "confidence": "low",
+          "placement": "tentative",
+          "rationale": "The reported broad subfactor classification is non-routine, but exact ambient hypotheses, prior novelty and mathematical AI allocation remain materially unclear.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: On subfactors of integer index",
+          "sourceHash": "3f77cf9bf40899e7b03aa9a7f4b7033f5306839966d83dd09ae79f82f8ae6117",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Resolve header 12 December versus history 11 December, inspect exact ambient-factor/action hypotheses and uniqueness equivalence, compare existing subfactor/quantum-group results for novelty, check factoriality and minimal-action scope, and establish mathematical AI allocation beyond text generation. Do not infer full independent verification. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Not established",
+            "basis": "insufficient allocation evidence",
+            "rationale": "Banica states that ChatGPT wrote the paper with his help; partial human understanding is reported, and mathematical versus textual allocation remains unclear."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-13",
+            "reportedDate": "2026-12-12",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4413",
+        "from": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "A reported strong collinearity-avoiding path construction; earlier asymptotic comparators and AI materiality remain open.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: Long North-East Paths with Few Collinear Vertices",
+          "sourceHash": "a7bdc5be48faaa2c56c40396a305efed897d215f15af6c1336b5d405634e1b2a",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Retrieve the ten-page full source and exact lattice/path conventions, confirm the exponent and sufficiently-large quantifiers, novelty against existing collinearity-avoidance constructions, earlier public chronology and whether AI contributed mathematics rather than only prose. ; bounded primary indexed claim is available. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The primary record names ChatGPT with mixed human/AI text and reported human understanding; exact mathematical AI allocation remains unclear. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-13",
+            "reportedDate": "2026-12-13",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        },
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "A reported strong collinearity-avoiding path construction; earlier asymptotic comparators and AI materiality remain open.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: Long North-East Paths with Few Collinear Vertices",
+          "sourceHash": "a3687e38a96842f8534a9d81df2b18f15ded373224bd5c8f936a402e056a8301",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Retrieve the ten-page full source and exact lattice/path conventions, confirm the exponent and sufficiently-large quantifiers, novelty against existing collinearity-avoidance constructions, earlier public chronology and whether AI contributed mathematics rather than only prose. ; bounded primary indexed claim is available. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Not established",
+            "basis": "insufficient allocation evidence",
+            "rationale": "The primary record names ChatGPT with mixed human/AI text and reported human understanding; exact mathematical AI allocation remains unclear."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-13",
+            "reportedDate": "2026-12-13",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4414",
+        "from": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "A reported uniform finite parameter range, not the unrestricted interlacing conjecture.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: A uniform interlacing range for complete split graphs",
+          "sourceHash": "ea0572d09a01bde23d605084c42dfe7d7bb43573d6835faabfe2f12be6d3232d",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Retrieve the complete manuscript and source-linked artifacts, verify convex-hull-to-Ehrhart correspondence, determinant/Newton interpolation reduction, all positivity cases and Lean coverage, compare previous finite ranges and pin first public release. The unrestricted interlacing conjecture remains open in this work. No artifacts executed; formalization is only source-reported. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "Kim reports selecting direction and partially understanding mathematics; Codex developed the proof, manuscript and Lean verification, whose finite certificate uses Lean.ofReduceBool. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-13",
+            "reportedDate": "2026-12-13",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        },
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "A reported uniform finite parameter range, not the unrestricted interlacing conjecture.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: A uniform interlacing range for complete split graphs",
+          "sourceHash": "19fc16e51ecdd395247626f49eb2108a1d2b523a2f9172f1ade60081cb462a01",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Retrieve the complete manuscript and source-linked artifacts, verify convex-hull-to-Ehrhart correspondence, determinant/Newton interpolation reduction, all positivity cases and Lean coverage, compare previous finite ranges and pin first public release. The unrestricted interlacing conjecture remains open in this work. No artifacts executed; formalization is only source-reported. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "Kim reports selecting direction and partially understanding mathematics; Codex developed the proof, manuscript and Lean verification, whose finite certificate uses Lean.ofReduceBool. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-13",
+            "reportedDate": "2026-12-13",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4415",
+        "from": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "Two reported width regimes advance a classical target; the intermediate widths and roadmap retain a conditional gap.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: A finite roadmap to the $\\frac{1}{3}$--$\\frac{2}{3}$ Conjecture",
+          "sourceHash": "16d97bf0f3b8fce3497c622941ffaab387c2422f8fe93e3771884799058eaa06",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Retrieve full v1/v2 and establish first-public chronology; verify width bounds and non-chain hypotheses, exact stronger conjecture and algorithmic termination conditions, prior width results and claim-level AI role. Do not call this the full conjecture's settlement.  Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The abstract attributes the two width results to ChatGPT. Human understanding is reported for Theorem1.2, but not Theorems1.3and1.4; the paper also used AI for writing. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-14",
+            "reportedDate": "2026-12-14",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        },
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "Two reported width regimes advance a classical target; the intermediate widths and roadmap retain a conditional gap.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: A finite roadmap to the $\\frac{1}{3}$--$\\frac{2}{3}$ Conjecture",
+          "sourceHash": "a8f6264b90b9aeacf2b085c2fc18a64ad534233e0bb1a27959a99866da8ba4e9",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Retrieve full v1/v2 and establish first-public chronology; verify width bounds and non-chain hypotheses, exact stronger conjecture and algorithmic termination conditions, prior width results and claim-level AI role. Do not call this the full conjecture's settlement.  Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "source attribution; not reconstructed",
+            "rationale": "The retained source attribution reports AI-led or autonomous mathematical work. This allocation has not been independently reconstructed; the strict coding and its rationale remain available separately."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-14",
+            "reportedDate": "2026-12-14",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4417",
+        "from": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "A reported infinite rank-five twist family with finite independence certificate; prior families and full infinitude still need comparison.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: Infinitely many quadratic twists of rank at least five for a fixed elliptic curve",
+          "sourceHash": "efceb3919a80f1ad10fa31118ff226cca217610b7b5abca89db2fc9c8da11761",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Read full seven-page manuscript, verify infinitude/squarefreeness and specialization, finite-field certificate and actual rank lower bound, prior twist-family novelty, earliest public chronology and AI allocation. Python/Sage checks are source-reported, not replayed; generic rank, root number and Jacobian corollaries need their own scope audit. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "Long credits ChatGPT mathematical discussions and Codex manuscript, argument/reference checks and verification code. Human review covers statements/results, not proofs. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-14",
+            "reportedDate": "2026-12-14",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        },
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "A reported infinite rank-five twist family with finite independence certificate; prior families and full infinitude still need comparison.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: Infinitely many quadratic twists of rank at least five for a fixed elliptic curve",
+          "sourceHash": "d2daa73ce9281982a89dddcad8f85ed6656701d156baf29b28fb9fbce73f17b3",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Read full seven-page manuscript, verify infinitude/squarefreeness and specialization, finite-field certificate and actual rank lower bound, prior twist-family novelty, earliest public chronology and AI allocation. Python/Sage checks are source-reported, not replayed; generic rank, root number and Jacobian corollaries need their own scope audit. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "Long credits ChatGPT mathematical discussions and Codex manuscript, argument/reference checks and verification code. Human review covers statements/results, not proofs. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-14",
+            "reportedDate": "2026-12-14",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4418",
+        "from": {
+          "category": "Superhuman",
+          "confidence": "high",
+          "placement": "best-estimate",
+          "frontierContribution": {
+            "status": "material",
+            "role": "Shared (reported)",
+            "rationale": "Jaswal reports using ClaudeFable5.2and GPT6.3Astra throughout research, checking and writing; no human mathematical understanding is reported. This source attributes mathematical development, not just prose. Correctness remains provisional.",
+            "sourceHash": "cd3fa44f9fa4bcd579d874994919794f634137300ed9e0d2cc170aeb1f431dbb",
+            "evidenceSourceIds": [
+              "Daily20261218Queued_4418"
+            ],
+            "assessedAt": "2026-12-18",
+            "evidenceSummary": "Jaswal reports using ClaudeFable5.2and GPT6.3Astra throughout research, checking and writing; no human mathematical understanding is reported."
+          },
+          "rationale": "The source reports full optimal density for four-dimensional sphere packing and periodic equality rigidity, an exact long-standing frontier target.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: The sphere packing problem in dimension 4",
+          "sourceHash": "cd3fa44f9fa4bcd579d874994919794f634137300ed9e0d2cc170aeb1f431dbb",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Retrieve full manuscript and exact certificates, verify local-to-global reduction, weighted neighbor bound and periodic equality rigidity, audit exact arithmetic versus optimization assumptions, novelty and earlier-public chronology.  No certificate or code executed, no independent correctness established. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Shared (reported)",
+            "basis": "individual source reading; reported allocation, not reconstructed",
+            "rationale": "Jaswal reports using ClaudeFable5.2and GPT6.3Astra throughout research, checking and writing; no human mathematical understanding is reported. This source attributes mathematical development, not just prose. Correctness remains provisional."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-16",
+            "reportedDate": "2026-12-16",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        },
+        "to": {
+          "category": "Superhuman",
+          "confidence": "high",
+          "placement": "best-estimate",
+          "frontierContribution": {
+            "status": "material",
+            "role": "Shared (reported)",
+            "rationale": "Jaswal reports using ClaudeFable5.2and GPT6.3Astra throughout research, checking and writing; no human mathematical understanding is reported. This source attributes mathematical development, not just prose. Correctness remains provisional.",
+            "sourceHash": "a4e3e561735e8b89e184dc5a477c588b15f7b9907be3f47904f2e477dd0a03a0",
+            "evidenceSourceIds": [
+              "Daily20261218Queued_4418"
+            ],
+            "assessedAt": "2026-12-18",
+            "evidenceSummary": "Jaswal reports using ClaudeFable5.2and GPT6.3Astra throughout research, checking and writing; no human mathematical understanding is reported."
+          },
+          "rationale": "The source reports full optimal density for four-dimensional sphere packing and periodic equality rigidity, an exact long-standing frontier target.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: The sphere packing problem in dimension 4",
+          "sourceHash": "a4e3e561735e8b89e184dc5a477c588b15f7b9907be3f47904f2e477dd0a03a0",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Retrieve full manuscript and exact certificates, verify local-to-global reduction, weighted neighbor bound and periodic equality rigidity, audit exact arithmetic versus optimization assumptions, novelty and earlier-public chronology.  No certificate or code executed, no independent correctness established. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Shared (reported)",
+            "basis": "individual source reading; reported allocation, not reconstructed",
+            "rationale": "Jaswal reports using ClaudeFable5.2and GPT6.3Astra throughout research, checking and writing; no human mathematical understanding is reported. This source attributes mathematical development, not just prose. Correctness remains provisional."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-16",
+            "reportedDate": "2026-12-16",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4419",
+        "from": {
+          "category": "Superhuman",
+          "confidence": "high",
+          "placement": "tentative",
+          "frontierContribution": {
+            "status": "unclear",
+            "role": "Not established",
+            "rationale": "A focused source reading has not yet established the AI's mathematical contribution to this frontier result.",
+            "evidenceSourceIds": []
+          },
+          "rationale": "The source proposes full Artin holomorphy in addition to its earlier ERH package; exact imported-input correspondence and AI mathematical allocation remain uncertain, so no solid frontier contribution is assigned.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: Two alternative proofs of Artin holomorphy and the extended Riemann hypothesis, with applications",
+          "sourceHash": "126f2b0dbcb34bbe5084cbe8e61ec91f414a59ab3f43361a4a065258479683d3",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Read all260pages and original tensor/comparison inputs, verify interval positivity and Gaussian/character or Laplace/residue deductions, reconcile earlier Artin packages, first-public chronology and exact AI role. Do not label imported unverified input theorems independently established. Finite A5 zero assignments require a separate certificate/scope audit.  Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. This row conservatively treats the same author's14DecemberERH and16DecemberArtin developments as one related package, not two counted independent results; reconcile earlier versions and exact package identity automatically later. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "Liu credits CodexGPT6.3and ClaudeFable5.2with drafting, reference checking, reasoning and auditing. Exact mathematical allocation is unresolved and Lean formalization is in progress. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-14",
+            "reportedDate": "2026-12-14",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        },
+        "to": {
+          "category": "Superhuman",
+          "confidence": "high",
+          "placement": "tentative",
+          "frontierContribution": {
+            "status": "unclear",
+            "role": "Not established",
+            "rationale": "A focused source reading has not yet established the AI's mathematical contribution to this frontier result.",
+            "evidenceSourceIds": []
+          },
+          "rationale": "The source proposes full Artin holomorphy in addition to its earlier ERH package; exact imported-input correspondence and AI mathematical allocation remain uncertain, so no solid frontier contribution is assigned.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: Two alternative proofs of Artin holomorphy and the extended Riemann hypothesis, with applications",
+          "sourceHash": "701bf995406af7b6babea58221619086a4f34729887e9a986454cd18a0b13abd",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Read all260pages and original tensor/comparison inputs, verify interval positivity and Gaussian/character or Laplace/residue deductions, reconcile earlier Artin packages, first-public chronology and exact AI role. Do not label imported unverified input theorems independently established. Finite A5 zero assignments require a separate certificate/scope audit.  Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. This row conservatively treats the same author's14DecemberERH and16DecemberArtin developments as one related package, not two counted independent results; reconcile earlier versions and exact package identity automatically later. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Not established",
+            "basis": "insufficient allocation evidence",
+            "rationale": "Liu credits CodexGPT6.3and ClaudeFable5.2with drafting, reference checking, reasoning and auditing. Exact mathematical allocation is unresolved and Lean formalization is in progress."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-14",
+            "reportedDate": "2026-12-14",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4420",
+        "from": {
+          "category": "Expected",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "A reported ordinary approximation bootstrapping advance after the original constant-factor result; not a long-standing frontier settlement.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: LLM-assisted finite-family structured-matrix approximation improvement",
+          "sourceHash": "a634df65da1b232cc73853214a9a7e3803920f634fe9d57682b14775de4b15b4",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Inspect the pinned proof statement, norm, query model, epsilon and query-cost dependencies, model/version and prompts, independent novelty and manuscript-to-PDF correspondence. Pin living-proof revisions and distinguish the original July2025paper and later21Augustsection4changes. Human verification is author-reported, not an independent replay. No proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The author-linked pinned repository README and dated arXivv2 explicitly attribute this subsequent approximation improvement to public OpenAI/Anthropic/Google LLMs; exact models, prompts and proof allocation are not specified. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-09",
+            "reportedDate": "2026-08-20",
+            "dateBasis": "Dated pinned author commit or arXivv3; first qualifying AI versus original mathematical release explicitly unresolved where noted.",
+            "originalPublicationDate": null,
+            "collectionKind": "backfill"
+          }
+        },
+        "to": {
+          "category": "Expected",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "A reported ordinary approximation bootstrapping advance after the original constant-factor result; not a long-standing frontier settlement.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: LLM-assisted finite-family structured-matrix approximation improvement",
+          "sourceHash": "61831af468d7d644b7838ddbc870e5cbca116b071fd98566fa925b627277d9e9",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Inspect the pinned proof statement, norm, query model, epsilon and query-cost dependencies, model/version and prompts, independent novelty and manuscript-to-PDF correspondence. Pin living-proof revisions and distinguish the original July2025paper and later21Augustsection4changes. Human verification is author-reported, not an independent replay. No proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The author-linked pinned repository README and dated arXivv2 explicitly attribute this subsequent approximation improvement to public OpenAI/Anthropic/Google LLMs; exact models, prompts and proof allocation are not specified. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-09",
+            "reportedDate": "2026-08-20",
+            "dateBasis": "Dated pinned author commit or arXivv3; first qualifying AI versus original mathematical release explicitly unresolved where noted.",
+            "originalPublicationDate": null,
+            "collectionKind": "backfill"
+          }
+        }
+      },
+      {
+        "id": "4421",
+        "from": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "A non-routine PDE existence/regularity result with exact scope and material AI role unresolved; no breakthrough or AI-proof attribution is inferred.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: Existence and smoothing for a nondivergence-form degenerate diffusion from plasma-wave theory",
+          "sourceHash": "df2710705f738d0367553d4f6d3b030eaa05121b85aa5b8b59ea1c5e6532756b",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Establish whether idea exploration contributed mathematics rather than generic writing; preserve the authors' explicit human development of all results/proofs. Check weight, boundary/data/reaction assumptions, sharpness and conditional particle-wave lift. Originalv1isMarch2025; first qualifying AI chronology throughv1/v2and currentv5corrections are unresolved. Currentv5retrieval failed; this is a source-attributed provisional account of pinnedv3only, not verification of the latest manuscript. No independent proof audit or artifact execution. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The primaryv3declaration credits Claude with prose, LaTeX and idea exploration, while explicitly saying all results and proofs were developed directly by the authors. Any material mathematical AI contribution is unresolved; do not say Claude proved this theorem. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-09",
+            "reportedDate": "2026-08-21",
+            "dateBasis": "Dated pinned author commit or arXivv3; first qualifying AI versus original mathematical release explicitly unresolved where noted.",
+            "originalPublicationDate": "2025-03-18",
+            "collectionKind": "backfill"
+          }
+        },
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "A non-routine PDE existence/regularity result with exact scope and material AI role unresolved; no breakthrough or AI-proof attribution is inferred.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: Existence and smoothing for a nondivergence-form degenerate diffusion from plasma-wave theory",
+          "sourceHash": "a8f04535bafc48444827b0f211105e610c4995f013be7dea316ec97d45362f53",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Establish whether idea exploration contributed mathematics rather than generic writing; preserve the authors' explicit human development of all results/proofs. Check weight, boundary/data/reaction assumptions, sharpness and conditional particle-wave lift. Originalv1isMarch2025; first qualifying AI chronology throughv1/v2and currentv5corrections are unresolved. Currentv5retrieval failed; this is a source-attributed provisional account of pinnedv3only, not verification of the latest manuscript. No independent proof audit or artifact execution. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The primaryv3declaration credits Claude with prose, LaTeX and idea exploration, while explicitly saying all results and proofs were developed directly by the authors. Any material mathematical AI contribution is unresolved; do not say Claude proved this theorem."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-09",
+            "reportedDate": "2026-08-21",
+            "dateBasis": "Dated pinned author commit or arXivv3; first qualifying AI versus original mathematical release explicitly unresolved where noted.",
+            "originalPublicationDate": "2025-03-18",
+            "collectionKind": "backfill"
+          }
+        }
+      }
+    ]
   }
 ]
