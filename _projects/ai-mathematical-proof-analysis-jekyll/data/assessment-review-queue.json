@@ -1,6 +1,6 @@
 {
   "version": "1.2.0",
-  "assessedAt": "2026-12-18",
+  "assessedAt": "2026-12-19",
   "samplingWeek": 2972,
   "status": "pending selective review; not completed verification",
   "items": [
@@ -34241,7 +34241,7 @@
       "priority": 1,
       "reasons": [
         "Apparent breakthrough: check human comparator, novelty, proof scope and AI contribution",
-        "Audit virtual splitting, acylindricity, boundary/cohomology detection and twisted Lang-Weil inputs, statement scope and earlier public chronology. Source-reported Lean checks cover group-theoretic steps and deduction from geometric results, not automatically the geometric inputs. No independent replay or specialist verification established. Classification confidence is separate from the provisional correctness and AI-role flags."
+        "Audit virtual splitting, acylindricity, boundary/cohomology detection and twisted Lang-Weil inputs, statement scope and earlier public chronology. Source-reported Lean checks cover group-theoretic steps and deduction from geometric results, not automatically the geometric inputs. No independent replay or specialist verification established. Classification confidence is separate from the provisional correctness and AI-role flags. The19Decemberv2recheck preserves the claim but proves only a Lean deduction from stated inputs; no independent verification or human review clearance."
       ]
     },
     {
@@ -34264,6 +34264,255 @@
       "reasons": [
         "Possible breakthrough / disputed difficulty",
         "Retrieve and inspect the complete 24-page proof and provenance, exact parameter range and visibility conventions, geometric Ramsey reductions, target history, novelty and earlier public chronology. The direct full record was inaccessible; the dated primary index supported identity, bounded claim and some AI involvement. Do not infer material proof discovery from mixed-text disclosure alone. Classification confidence is separate from the provisional correctness and AI-role flags."
+      ]
+    },
+    {
+      "id": "4400",
+      "category": "Superhuman",
+      "confidence": "high",
+      "placement": "best-estimate",
+      "priority": 1,
+      "reasons": [
+        "Apparent breakthrough: check human comparator, novelty, proof scope and AI contribution",
+        "Audit the finite-sequence threshold and quantifiers, residue-pair estimate, sampling/determinant/sieve dependencies, novelty and first-public chronology. Check exact Lean theorem correspondence, axioms and independent verification rather than inferring full verification from linked artifacts. No proof artifacts were executed."
+      ]
+    },
+    {
+      "id": "4401",
+      "category": "Difficult",
+      "confidence": "medium",
+      "placement": "best-estimate",
+      "priority": 1,
+      "reasons": [
+        "Possible breakthrough / disputed difficulty",
+        "Retrieve the exact exponential equation, two exceptional cases, primitivity and positivity constraints, elliptic parametrization and density proof. Compare earlier counterexamples and the 2022 target; establish earliest public chronology, novelty and whether AI contributed mathematics rather than only text. No independent proof audit or artifact execution.",
+        "AI contribution not established"
+      ]
+    },
+    {
+      "id": "4402",
+      "category": "Superhuman",
+      "confidence": "medium",
+      "placement": "best-estimate",
+      "priority": 1,
+      "reasons": [
+        "Apparent breakthrough: check human comparator, novelty, proof scope and AI contribution",
+        "Audit exact multiplicative-function hypotheses, existence of mean values, resonance and uniformity claims, slope conditions, chronology and novelty. The proof relies on reported extended Dedekind Riemann-hypothesis, ordinary Chowla and affine-inverse inputs whose correctness and correspondence have not been independently audited here. Elementary Lean checks do not verify those analytic inputs. No proof artifacts executed."
+      ]
+    },
+    {
+      "id": "4403",
+      "category": "Difficult",
+      "confidence": "low",
+      "placement": "tentative",
+      "priority": 1,
+      "reasons": [
+        "Possible breakthrough / disputed difficulty",
+        "Read the complete65-page proof, precise equilibrium metric, loss/peer-target assumptions, attainability and series relationship. Reconcile the all-parts listing badge with narrower human-review provenance; AI-on-AI verification is not independent human review. Resolve Version2.0 versus first deposit/Zenodo chronology and novelty. Direct web rendering failed but inert HTTP retrieval recovered the complete primary record and provenance. No proof artifact execution."
+      ]
+    },
+    {
+      "id": "4404",
+      "category": "Difficult",
+      "confidence": "medium",
+      "placement": "best-estimate",
+      "priority": 1,
+      "reasons": [
+        "Possible breakthrough / disputed difficulty",
+        "Read the complete18-page proof, central-extension lifting, local inertia/decomposition conditions, norm family and infinitude. Compare Konig2026 on2.A_n and its prior2025erratum carefully before treating this family as novel; establish first-public chronology and independent correctness. Direct web rendering failed but inert HTTP retrieval recovered the full primary record and mathematical AI provenance. No proof artifact execution."
+      ]
+    },
+    {
+      "id": "4405",
+      "category": "Superhuman",
+      "confidence": "high",
+      "placement": "tentative",
+      "priority": 1,
+      "reasons": [
+        "Apparent breakthrough: check human comparator, novelty, proof scope and AI contribution",
+        "Check exact preservation hypotheses, the cone lemma and deduction of nonuniversality, novelty and earlier arXiv chronology, claim-level AI mathematical allocation and independent specialist assessment. Source tool listing alone does not establish material mathematical allocation. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+        "AI contribution not established",
+        "Tentative AI-frontier placement: material mathematical contribution is not established"
+      ]
+    },
+    {
+      "id": "4406",
+      "category": "Superhuman",
+      "confidence": "high",
+      "placement": "best-estimate",
+      "priority": 1,
+      "reasons": [
+        "Apparent breakthrough: check human comparator, novelty, proof scope and AI contribution",
+        "Establish earlier first-public content via the cited 3 December Palomar entry, distinguish manuscript date from deposit, audit formal statement correspondence and eventual quantifiers, independently replay the reported Lean witness, inspect minimal-basis refinement and novelty. This is not a claimed disproof of the unbounded-representation Erdős–Turán conjecture. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict."
+      ]
+    },
+    {
+      "id": "4407",
+      "category": "Superhuman",
+      "confidence": "high",
+      "placement": "best-estimate",
+      "priority": 1,
+      "reasons": [
+        "Apparent breakthrough: check human comparator, novelty, proof scope and AI contribution",
+        "Pin earliest v1/Zenodo public version, resolve v2 header 8 December versus formalization event 9 December, check dense-subring scope and inherited integer theorem, exact polynomial bounds, 29/29 claim map and seven flagship formal statements. Reported multi-kernel verification is not independent replay here. The later counterexample targets a separate spectral-gap conjecture, not automatically the main characterization. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict."
+      ]
+    },
+    {
+      "id": "4408",
+      "category": "Difficult",
+      "confidence": "medium",
+      "placement": "best-estimate",
+      "priority": 1,
+      "reasons": [
+        "Possible breakthrough / disputed difficulty",
+        "Read the full six-page manuscript and exact hypotheses, check the Fourier rounding and antipodal isoperimetry steps, validate computational support without treating it as full proof, determine improvement over prior dense-family bounds and the cited 5 December Mergen note, and pin earliest public author-repository content. ; the dated indexed primary record and source-linked immutable repository support a conservative provisional account. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict."
+      ]
+    },
+    {
+      "id": "4409",
+      "category": "Difficult",
+      "confidence": "medium",
+      "placement": "best-estimate",
+      "priority": 1,
+      "reasons": [
+        "Possible breakthrough / disputed difficulty",
+        "Retrieve the complete eighteen-page source, verify the exact base-field conjectural assumption and box normalization, dependence of constants on d and the field, companion-paper overlap, first-public chronology and claim-level mathematical AI contribution versus presentation.  Keep the conditional statement and vague AI role explicit. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict."
+      ]
+    },
+    {
+      "id": "4410",
+      "category": "Difficult",
+      "confidence": "medium",
+      "placement": "best-estimate",
+      "priority": 1,
+      "reasons": [
+        "Possible breakthrough / disputed difficulty",
+        "Read exact quantifiers and assumptions on targets, factories and auxiliary randomness; compare adaptive versus nonadaptive and pointwise versus uniform conditions, audit construction and residual-set argument, reconcile prior 8 December Ivanisvili-curated work and independent novelty, establish earlier public chronology. Independent proof review is expressly pending. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict."
+      ]
+    },
+    {
+      "id": "4411",
+      "category": "Difficult",
+      "confidence": "low",
+      "placement": "tentative",
+      "priority": 1,
+      "reasons": [
+        "Possible breakthrough / disputed difficulty",
+        "Pin earlier Zenodo version chronology, inspect the potential certificates and full integer pullback, verify the asymptotic coefficient against the correct classical simultaneous comparator, establish novelty and model/human allocation. Priority and optimality are explicitly open. Do not present finite checks as verification of the full asymptotic theorem. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict."
+      ]
+    },
+    {
+      "id": "4412",
+      "category": "Difficult",
+      "confidence": "low",
+      "placement": "tentative",
+      "priority": 1,
+      "reasons": [
+        "Possible breakthrough / disputed difficulty",
+        "Resolve header 12 December versus history 11 December, inspect exact ambient-factor/action hypotheses and uniqueness equivalence, compare existing subfactor/quantum-group results for novelty, check factoriality and minimal-action scope, and establish mathematical AI allocation beyond text generation. Do not infer full independent verification. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+        "AI contribution not established"
+      ]
+    },
+    {
+      "id": "4413",
+      "category": "Difficult",
+      "confidence": "medium",
+      "placement": "best-estimate",
+      "priority": 1,
+      "reasons": [
+        "Possible breakthrough / disputed difficulty",
+        "Retrieve the ten-page full source and exact lattice/path conventions, confirm the exponent and sufficiently-large quantifiers, novelty against existing collinearity-avoidance constructions, earlier public chronology and whether AI contributed mathematics rather than only prose. ; bounded primary indexed claim is available. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+        "AI contribution not established"
+      ]
+    },
+    {
+      "id": "4414",
+      "category": "Difficult",
+      "confidence": "medium",
+      "placement": "best-estimate",
+      "priority": 1,
+      "reasons": [
+        "Possible breakthrough / disputed difficulty",
+        "Retrieve the complete manuscript and source-linked artifacts, verify convex-hull-to-Ehrhart correspondence, determinant/Newton interpolation reduction, all positivity cases and Lean coverage, compare previous finite ranges and pin first public release. The unrestricted interlacing conjecture remains open in this work. No artifacts executed; formalization is only source-reported. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict."
+      ]
+    },
+    {
+      "id": "4415",
+      "category": "Difficult",
+      "confidence": "medium",
+      "placement": "best-estimate",
+      "priority": 1,
+      "reasons": [
+        "Possible breakthrough / disputed difficulty",
+        "Retrieve full v1/v2 and establish first-public chronology; verify width bounds and non-chain hypotheses, exact stronger conjecture and algorithmic termination conditions, prior width results and claim-level AI role. Do not call this the full conjecture's settlement.  Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict."
+      ]
+    },
+    {
+      "id": "4416",
+      "category": "Superhuman",
+      "confidence": "medium",
+      "placement": "best-estimate",
+      "priority": 1,
+      "reasons": [
+        "Apparent breakthrough: check human comparator, novelty, proof scope and AI contribution",
+        "Audit one-component and all-direction quantifiers, signed-flip/congruence argument, exact Lean statement and assumptions, sharpness, earlier repository chronology and mathematical model allocation. Only ordinary connectivity is claimed; stronger facet connectivity is not addressed.  Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict."
+      ]
+    },
+    {
+      "id": "4417",
+      "category": "Difficult",
+      "confidence": "medium",
+      "placement": "best-estimate",
+      "priority": 1,
+      "reasons": [
+        "Possible breakthrough / disputed difficulty",
+        "Read full seven-page manuscript, verify infinitude/squarefreeness and specialization, finite-field certificate and actual rank lower bound, prior twist-family novelty, earliest public chronology and AI allocation. Python/Sage checks are source-reported, not replayed; generic rank, root number and Jacobian corollaries need their own scope audit. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict.",
+        "Rotating ordinary-result sample"
+      ]
+    },
+    {
+      "id": "4418",
+      "category": "Superhuman",
+      "confidence": "high",
+      "placement": "best-estimate",
+      "priority": 1,
+      "reasons": [
+        "Apparent breakthrough: check human comparator, novelty, proof scope and AI contribution",
+        "Retrieve full manuscript and exact certificates, verify local-to-global reduction, weighted neighbor bound and periodic equality rigidity, audit exact arithmetic versus optimization assumptions, novelty and earlier-public chronology.  No certificate or code executed, no independent correctness established. Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. Difficulty confidence is not a proof-correctness verdict."
+      ]
+    },
+    {
+      "id": "4419",
+      "category": "Superhuman",
+      "confidence": "high",
+      "placement": "tentative",
+      "priority": 1,
+      "reasons": [
+        "Apparent breakthrough: check human comparator, novelty, proof scope and AI contribution",
+        "Read all260pages and original tensor/comparison inputs, verify interval positivity and Gaussian/character or Laplace/residue deductions, reconcile earlier Artin packages, first-public chronology and exact AI role. Do not label imported unverified input theorems independently established. Finite A5 zero assignments require a separate certificate/scope audit.  Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. This row conservatively treats the same author's14DecemberERH and16DecemberArtin developments as one related package, not two counted independent results; reconcile earlier versions and exact package identity automatically later. Difficulty confidence is not a proof-correctness verdict.",
+        "AI contribution not established",
+        "Tentative AI-frontier placement: material mathematical contribution is not established"
+      ]
+    },
+    {
+      "id": "4420",
+      "category": "Expected",
+      "confidence": "medium",
+      "placement": "best-estimate",
+      "priority": 1,
+      "reasons": [
+        "Inspect the pinned proof statement, norm, query model, epsilon and query-cost dependencies, model/version and prompts, independent novelty and manuscript-to-PDF correspondence. Pin living-proof revisions and distinguish the original July2025paper and later21Augustsection4changes. Human verification is author-reported, not an independent replay. No proof artifacts executed. Difficulty confidence is not a proof-correctness verdict."
+      ]
+    },
+    {
+      "id": "4421",
+      "category": "Difficult",
+      "confidence": "medium",
+      "placement": "best-estimate",
+      "priority": 1,
+      "reasons": [
+        "Possible breakthrough / disputed difficulty",
+        "Establish whether idea exploration contributed mathematics rather than generic writing; preserve the authors' explicit human development of all results/proofs. Check weight, boundary/data/reaction assumptions, sharpness and conditional particle-wave lift. Originalv1isMarch2025; first qualifying AI chronology throughv1/v2and currentv5corrections are unresolved. Currentv5retrieval failed; this is a source-attributed provisional account of pinnedv3only, not verification of the latest manuscript. No independent proof audit or artifact execution. Difficulty confidence is not a proof-correctness verdict."
       ]
     },
     {
