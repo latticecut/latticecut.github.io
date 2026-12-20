@@ -236499,5 +236499,338 @@
         }
       }
     ]
+  },
+  {
+    "version": "1.2.0",
+    "assessedAt": "2026-12-19",
+    "snapshotHash": "bda5b16988fe6fb9cec79d951c139551f244f5eac179f52c5b649207e1e941b2",
+    "changes": [
+      {
+        "id": "4419",
+        "from": {
+          "category": "Superhuman",
+          "confidence": "high",
+          "placement": "tentative",
+          "frontierContribution": {
+            "status": "unclear",
+            "role": "Not established",
+            "rationale": "A focused source reading has not yet established the AI's mathematical contribution to this frontier result.",
+            "evidenceSourceIds": []
+          },
+          "rationale": "The source proposes full Artin holomorphy in addition to its earlier ERH package; exact imported-input correspondence and AI mathematical allocation remain uncertain, so no solid frontier contribution is assigned.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: Two alternative proofs of Artin holomorphy and the extended Riemann hypothesis, with applications",
+          "sourceHash": "701bf995406af7b6babea58221619086a4f34729887e9a986454cd18a0b13abd",
+          "assessedAt": "2026-12-18",
+          "inclusionConcern": "Read all260pages and original tensor/comparison inputs, verify interval positivity and Gaussian/character or Laplace/residue deductions, reconcile earlier Artin packages, first-public chronology and exact AI role. Do not label imported unverified input theorems independently established. Finite A5 zero assignments require a separate certificate/scope audit.  Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. This row conservatively treats the same author's14DecemberERH and16DecemberArtin developments as one related package, not two counted independent results; reconcile earlier versions and exact package identity automatically later. Difficulty confidence is not a proof-correctness verdict.",
+          "contribution": {
+            "label": "Not established",
+            "basis": "insufficient allocation evidence",
+            "rationale": "Liu credits CodexGPT6.3and ClaudeFable5.2with drafting, reference checking, reasoning and auditing. Exact mathematical allocation is unresolved and Lean formalization is in progress."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-14",
+            "reportedDate": "2026-12-14",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        },
+        "to": {
+          "category": "Superhuman",
+          "confidence": "high",
+          "placement": "tentative",
+          "frontierContribution": {
+            "status": "unclear",
+            "role": "Not established",
+            "rationale": "A focused source reading has not yet established the AI's mathematical contribution to this frontier result.",
+            "evidenceSourceIds": []
+          },
+          "rationale": "The source proposes full Artin holomorphy in addition to its earlier ERH package; exact imported-input correspondence and AI mathematical allocation remain uncertain, so no solid frontier contribution is assigned.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human mathematical frontier before the first reported package: Two alternative proofs of Artin holomorphy and the extended Riemann hypothesis, with applications",
+          "sourceHash": "a942790b2166e9b02dd2d054d96e348b0238b877b9cd209ecc8d5a4ecf4c0b9f",
+          "assessedAt": "2026-12-20",
+          "inclusionConcern": "Read all260pages and original tensor/comparison inputs, verify interval positivity and Gaussian/character or Laplace/residue deductions, reconcile earlier Artin packages, first-public chronology and exact AI role. Do not label imported unverified input theorems independently established. Finite A5 zero assignments require a separate certificate/scope audit.  Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. This row conservatively treats the same author's14DecemberERH and16DecemberArtin developments as one related package, not two counted independent results; reconcile earlier versions and exact package identity automatically later. Difficulty confidence is not a proof-correctness verdict. The19Decemberv2landing-page recheck preserves the claims but still describes formalization in progress; no correctness or AI-allocation clearance.",
+          "contribution": {
+            "label": "Not established",
+            "basis": "insufficient allocation evidence",
+            "rationale": "Liu credits CodexGPT6.3and ClaudeFable5.2with drafting, reference checking, reasoning and auditing. Exact mathematical allocation is unresolved and Lean formalization is in progress."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-14",
+            "reportedDate": "2026-12-14",
+            "dateBasis": "Pinned dated primary deposit/history; earlier release and version-event chronology remain provisional. First collection observation is pinned to retained dated decision ledgers, not inferred from publication; original publication date remains unknown pending earlier-source reconciliation.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4422",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "low",
+          "placement": "tentative",
+          "rationale": "The very broad functional-analytic scope and its relationship to classical examples require clarification before a firmer historical comparison; no correctness or frontier-settlement inference is made.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the19Decemberprimary report: Frechet differentiability of bidual norms and strong exposure in dual spaces",
+          "sourceHash": "d322c9edddffa08c417be1dac050479f47e2193ef516bc52b23e89b5626118ba",
+          "assessedAt": "2026-12-20",
+          "inclusionConcern": "Audit the broad Banach-space hypothesis against classical James-tree/non-Asplund examples, distinguish Frechet from Gateaux differentiability and a fixed norm from renorming, and inspect the exposure-to-dentability implication. Recover the full eight-page proof, novelty, earlier public chronology and claim-level AI role. This is an unverified source claim, not an established general theorem.",
+          "contribution": {
+            "label": "Not established",
+            "basis": "insufficient allocation evidence",
+            "rationale": "The dated primary record labels the text primarily AI-generated and names ChatGPT GPT-6.3 Astra; no part is reported human-checked or understood, and exact mathematical AI allocation is not specified."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-19",
+            "reportedDate": "2026-12-19",
+            "dateBasis": "Dated primary deposit/header; earlier chronology and current worldsheetv2versusv1remain explicit checks.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4423",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The primary record reports a non-routine bounded result: The paper reports that the principal component is the only generically reduced component of the complex commuting-triple scheme in every size, with nonradical commutator ideal for all sizes at least29 and an associated Hilbert-scheme smoothable-component statement. The precise historical comparator and novelty need source-specific comparison; this assessment does not treat unverified correctness as a confidence score.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the19Decemberprimary report: Generic nonreducedness for commuting triples",
+          "sourceHash": "12588236514dc43ef3a3a619ab9b161fb31b7f04f32130a5681fc92cdee90cd8",
+          "assessedAt": "2026-12-20",
+          "inclusionConcern": "Audit all-size component and Hilbert-scheme correspondence, the polynomial-ring linear system and dimension bounds, and novelty/earliest chronology. The linked Lean project reportedly proves only nonradicality and existence of a generically nonreduced component in size32, not the full component theorem or every size>=29. No proof artifact was executed.",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "source attribution; not reconstructed",
+            "rationale": "The retained source attribution reports AI-led or autonomous mathematical work. This allocation has not been independently reconstructed; the strict coding and its rationale remain available separately."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-19",
+            "reportedDate": "2026-12-19",
+            "dateBasis": "Dated primary deposit/header; earlier chronology and current worldsheetv2versusv1remain explicit checks.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4424",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The primary record reports a non-routine bounded result: The v2paper reports a three-function rational description of SU(3) Wilson plaquette integrals with polynomial insertions, generically four after opposite orientation phases, together with a rational electric step having second-order transfer agreement under its stated fundamental-loss and interaction hypotheses. The precise historical comparator and novelty need source-specific comparison; this assessment does not treat unverified correctness as a confidence score.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the19Decemberprimary report: Arithmetic worldsheet weights and electric propagation in SU(3) lattice gauge theory",
+          "sourceHash": "2d2ff0110ca6955ca119cb68cff44e04fdcda124d2c12b46ab8fd652b82d26cd",
+          "assessedAt": "2026-12-20",
+          "inclusionConcern": "Read the precise integral/phase family, lower-bound rank argument, K3 period identification and electric-transfer norm/uniformity hypotheses. Reconcile v1/v2 and Zenodo first-public chronology, novelty and exact checked-statement correspondence. Do not promote selected symbolic, numerical or Lean checks into full proof verification.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "Buttigan reports partial human understanding and critical review, while Codex GPT-6 generated most text and assisted proofs, literature, code and figures. Symbolic/numerical checks and Lean/Nanoda verification cover selected statements, not an independently checked complete paper."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-19",
+            "reportedDate": "2026-12-19",
+            "dateBasis": "Dated primary deposit/header; earlier chronology and current worldsheetv2versusv1remain explicit checks.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4425",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The primary record reports a non-routine bounded result: For fixed q=1000003, rational0<epsilon<1/2 and any N, the paper reports an explicitly constructed X>N and nu>0 for which all but an epsilon fraction of the specified geometric intervals contain a rational dilation s satisfying sum_{X<sp<=qX}(p-1)log(p)/p^2<log(q)+X^(-1/2+epsilon), with stated shifted-cell extensions and a proposed RH deduction. The precise historical comparator and novelty need source-specific comparison; this assessment does not treat unverified correctness as a confidence score.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the19Decemberprimary report: An elementary bound for weighted prime sums in the tensor proof of the Riemann hypothesis",
+          "sourceHash": "49a453fc7f6755da836ea43216a94f0dd786b139b51f47eb0011fb917c11aa6f",
+          "assessedAt": "2026-12-20",
+          "inclusionConcern": "Audit exact quantifiers, exceptional intervals, shifted-cell unions, effective nu, termination and the elementary scope of Appendix A; verify tensor/height inputs and Appendix B correspondence. Compare the imported OpenAI argument and earlier RH packages to establish a separately qualifying new lemma or proof contribution, not merely known-mathematics formalization. No independent end-to-end verification or proof execution.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "Zhuang reports directing the project and using Codex extensively for mathematical argument development/testing, Lean proofs and writing. Human understanding covers structure and selected steps, not all tensor-height arguments or full manuscript/formal correspondence. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-19",
+            "reportedDate": "2026-12-19",
+            "dateBasis": "Dated primary deposit/header; earlier chronology and current worldsheetv2versusv1remain explicit checks.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4426",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The primary record reports a non-routine bounded result: The paper reports computable multiplicative-relation and height bounds for unicritical postcritically finite parameters and an effective Zilber-Pink classification/listing for products with unrelated dynamical lines, including recursive degree bounds and stated DeMarco-Mavraki consequences. The precise historical comparator and novelty need source-specific comparison; this assessment does not treat unverified correctness as a confidence score.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the19Decemberprimary report: Sparse relations, heights and an effective Zilber-Pink theorem for unicritical parameters",
+          "sourceHash": "8ed520ba789c8480ad0d1bea577155a0537d2e6110828aba9805ffd21913757e",
+          "assessedAt": "2026-12-20",
+          "inclusionConcern": "Read exact small-height, unrelatedness, sparse-relation and parameter-field hypotheses, computability and optimal-subvariety enumeration. Distinguish the source-described easy qualitative special case from new effective bounds and from unrestricted Zilber-Pink. Check prior results, earliest public chronology and mathematical AI allocation; no independent proof review established.",
+          "contribution": {
+            "label": "Not established",
+            "basis": "insufficient allocation evidence",
+            "rationale": "The primary record labels the text primarily AI-generated, lists Claude variants and Codex6.2Sol/6.3Astra, and says no human has checked or understood the contribution. Exact mathematical model allocation is not specified."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-19",
+            "reportedDate": "2026-12-19",
+            "dateBasis": "Dated primary deposit/header; earlier chronology and current worldsheetv2versusv1remain explicit checks.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4427",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The source reports an exact order-two complex constant, not the unrestricted Grothendieck problem. Exact finite-order target history and earlier bounds remain a material comparator question; a non-routine estimate, not an automatic full-general-constant settlement.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the19Decemberprimary report: The exact value of the complex Grothendieck constant of order two",
+          "sourceHash": "9fb24d8f76048a53d37416d72f12272cf8a975396b246902daa76a7cc1738364",
+          "assessedAt": "2026-12-20",
+          "inclusionConcern": "Audit the phase-based upper bound, spherical-multiplier lower bound, equality/nonattainment and rigorous interval/integer inequalities. Establish exact order-two target history, novelty, earliest chronology and verification-code scope. This is not the unrestricted complex Grothendieck constant or the previously catalogued general bound in2617. No computation or proof artifact executed.",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "source attribution; not reconstructed",
+            "rationale": "The retained source attribution reports AI-led or autonomous mathematical work. This allocation has not been independently reconstructed; the strict coding and its rationale remain available separately."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-19",
+            "reportedDate": "2026-12-19",
+            "dateBasis": "Dated primary deposit/header; earlier chronology and current worldsheetv2versusv1remain explicit checks.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4428",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The primary record reports a non-routine bounded result: For the specified algebraic monic polynomial pair and escaping Zariski-dense orbit pair, the paper reports an effective lower bound log|w^m v^n-beta|>=-C(2+|m|+|n|+h(beta))^9 Delta^36 for positive compatible Bottcher values, with adjusted exponents for arbitrary values and further stated extensions. The precise historical comparator and novelty need source-specific comparison; this assessment does not treat unverified correctness as a confidence score.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the19Decemberprimary report: A Lindemann-type measure for Bottcher values",
+          "sourceHash": "9c53338c946d894c3ef9b26d74e1c0a41ad821550c54bcd4b856847c267e58a6",
+          "assessedAt": "2026-12-20",
+          "inclusionConcern": "Check exclusions of power/Chebyshev cases, compatible coordinate choices, positivity, orbit density and all degree/height constants; inspect the effective escape estimate, Mahler-method hypotheses and claimed inverse-coordinate optimality. Compare earlier transcendence measures and companion-paper overlap, first-public chronology and mathematical AI contribution. No independent proof verification.",
+          "contribution": {
+            "label": "Not established",
+            "basis": "insufficient allocation evidence",
+            "rationale": "The dated primary listing labels the work primarily AI-generated, names Claude and Codex variants, and reports no human understanding. Exact proof-step/model allocation is not disclosed in the accessible record."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-19",
+            "reportedDate": "2026-12-19",
+            "dateBasis": "Dated primary deposit/header; earlier chronology and current worldsheetv2versusv1remain explicit checks.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4429",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The primary record reports a non-routine bounded result: The paper reports that the maximum arithmetic-progression length in B.B for an n-element complex set B is2p_n-Theta(p_n^(2/3)/log(p_n)), with a near-maximal progression eventually containing zero and the stated multiplicative-rank bounds. The precise historical comparator and novelty need source-specific comparison; this assessment does not treat unverified correctness as a confidence score.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the19Decemberprimary report: The Longest Arithmetic Progression in a Complex Product Set",
+          "sourceHash": "d37908ac81e4c7f030864ab1677b4248fe4472df7d2c167b36c2c7aa0f026e22",
+          "assessedAt": "2026-12-20",
+          "inclusionConcern": "Audit the unconditional valuation/logarithm rank argument, correction-term construction and asymptotic quantifiers, prior bounds, novelty and earliest release. Six finite Lean bounds do not verify the full asymptotic theorem; inspect their valuation assumptions and correspondence without claiming independent replay. No proof/code artifacts executed.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "Jo credits Codex GPT-6.3Astra with substantial mathematical arguments, proof checking, manuscript and Lean/Python checks, with partial human understanding. The primary statement expressly leaves asymptotics and Theorem1.1as a whole outside Lean coverage. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-19",
+            "reportedDate": "2026-12-19",
+            "dateBasis": "Dated primary deposit/header; earlier chronology and current worldsheetv2versusv1remain explicit checks.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4430",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The primary record reports a non-routine bounded result: The paper reports reconstruction up to one simultaneous relabeling of n-state partial reversible-move systems from simultaneous return counts, using words shorter than2n^2and asymptotically O(log(n)/log(log(n)))words per test; under its five-word hypotheses it reports the guarantee through8597states. The precise historical comparator and novelty need source-specific comparison; this assessment does not treat unverified correctness as a confidence score.",
+          "alternatives": [
+            "Superhuman"
+          ],
+          "comparator": "The human mathematical frontier before the19Decemberprimary report: Universal reconstruction of finite systems of reversible moves",
+          "sourceHash": "40a43fb5bf1379b8fd299a57eafb39c7a427bf72685d7cc9a24c940fee65edb6",
+          "assessedAt": "2026-12-20",
+          "inclusionConcern": "Read exact partial-bijection, shared-start, arity/word and isomorphism hypotheses, small-n conventions and the8597-state parity argument; distinguish the separate successful-start-preserving bound. Verify statement correspondence and genuine novelty versus fixed-point reconstruction literature despite the landing-page reference list being empty, plus earlier Palomar/repository chronology. No artifact execution or independent proof audit.",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "source attribution; not reconstructed",
+            "rationale": "The retained source attribution reports AI-led or autonomous mathematical work. This allocation has not been independently reconstructed; the strict coding and its rationale remain available separately."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-19",
+            "reportedDate": "2026-12-19",
+            "dateBasis": "Dated primary deposit/header; earlier chronology and current worldsheetv2versusv1remain explicit checks.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      }
+    ]
   }
 ]

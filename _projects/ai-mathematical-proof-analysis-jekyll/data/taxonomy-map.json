@@ -6,9 +6,9 @@
     "completionEnvelopeRuleVersion": "1.0.0",
     "legacyChallengePolicyVersion": "0.1.0 (legacy source-history fields only)",
     "classificationUnit": "mathematical result",
-    "corpusStatus": "4350 source-included, AI-coded, unreviewed",
+    "corpusStatus": "4359 source-included, AI-coded, unreviewed",
     "scope": "Source-included, AI-coded, unreviewed v0.2 result corpus with ten retained Full profiles and evidence-backed Minimal profiles for every other result.",
-    "sourceIncludedCount": 4350,
+    "sourceIncludedCount": 4359,
     "sourceIdAliases": {
       "25--1": "deletion-codes-2025:binary-two-deletion",
       "25--2": "alphaevolve-2025:matrix-4x4",
@@ -31,14 +31,14 @@
       "25--19": "human-ai-itp-2025:grover-retraction",
       "25--20": "extremal-descendant-2025:integrals"
     },
-    "recordCount": 4352,
+    "recordCount": 4361,
     "fullRecordCount": 10,
-    "minimalRecordCount": 4342,
-    "pendingTaxonomyCount": 3949,
+    "minimalRecordCount": 4351,
+    "pendingTaxonomyCount": 3958,
     "substantivelyCodedRecordCount": 403,
     "replayedHereCount": 0,
     "completionInvariantIncompleteCount": 180,
-    "ambiguousIncompleteCount": 4072,
+    "ambiguousIncompleteCount": 4081,
     "structurallyIncompleteCount": 0,
     "superhumanAssignedCount": 47,
     "superhumanReachableIncompleteCount": 24,
@@ -49,13 +49,13 @@
     "unusedFutureOverlayCount": 0,
     "sourceCorpusCollectionEnded": "2026-08-20",
     "sourceCorpusRefreshedThrough": "2026-12-19",
-    "sourceCoverageNote": "Rolling window12–18December2026; historical catch-up since20August remains partial. Oldest-first inbox and mandatory-source retrieval continue; unresolved inventory date selectors and announcement continuity prohibit advancing collectionEnded. Previously queued eligible records were reconciled against master after deployment repair. No claim of exhaustive current or historical coverage. This18Decemberrun continued after midnight for revision checks and publication; refreshedThrough19Decembermeans latest checked evidence, not completed19Decemberor historical discovery coverage.",
+    "sourceCoverageNote": "Continuous collectionEnded stays20August2026. Official monthly math inventory retrieval failed404; a bounded official API first-submission inventory recovered1092unique entries for21–25August with exact date selectors/count, but historical public-announcement and replacement continuity and other lanes are not reconciled. Five identities missing from the modified-record inbox include four December IDs, demonstrating held/late-release ambiguity. No completed public-coverage interval or cutoff advance is asserted. Scheduled19Decemberrun continued after midnight; recordedAt20Decemberreflects processing time, while refreshedThrough19Decemberand the window reflect the actual source-check day. No complete20Decembercoverage is asserted.",
     "reviewedCorrectionSetId": "reviewed-source-corrections-2026-10-30",
     "reviewedCorrectionCount": 176,
     "sourceSnapshot": {
-      "scoredLedgerSha256": "8550c7767a16c31256d90aab26d14fad8be514a20cf763b94e9ae16bfeace52e",
-      "referenceMapSha256": "c97dd17efb8074e7cd82c79752dc12054dbc0dd755cfcadd2eae97941ab479e4",
-      "analysisLogSha256": "f8f899e515c99a5cedc1255c04dfd3f4a8e38fa2a49e67cc9b3908a5f71820ee"
+      "scoredLedgerSha256": "c0e20f089d08eac109520e910611a0cb723d73fdf2defe06621e294de5c5ad6d",
+      "referenceMapSha256": "941fc905891bc53f92a8ac665c2a5938d77507baf3704cd6b78d1d8fd4a407cf",
+      "analysisLogSha256": "8038302c068ae5adcebab1495c3ec6e1348ad46d9c12a8c7c8cfb3389cf07654"
     },
     "growthValidationBaseline": {
       "baselineId": "source-corpus-2026-08-15",
@@ -66,16 +66,16 @@
       "transitionId": "source-corpus-transition-2026-08-20-519"
     },
     "defaultLeadingIds": [
-      "4421",
-      "4420",
-      "4419",
-      "4418",
-      "4417",
-      "4416",
-      "4415",
-      "4414",
-      "4413",
-      "4412"
+      "4430",
+      "4429",
+      "4428",
+      "4427",
+      "4426",
+      "4425",
+      "4424",
+      "4423",
+      "4422",
+      "4421"
     ],
     "migrationBoundary": "Legacy 0.1.0 and policy 1.0.0 categories remain labelled source history; browse output uses policy 1.1.0 mathematical-history categories with assurance displayed separately.",
     "reviewBoundary": "All AI-assisted corpus codings remain unreviewed until the published two-human-coder release gate is completed."
@@ -1337751,6 +1337751,15 @@
         "url": "https://hexagonmath.org/2612.01899v2",
         "accessed": "2026-12-18",
         "evidenceRelation": "secondary_source"
+      },
+      {
+        "sourceId": "Daily20261219_4419_v2",
+        "sourceType": "paper",
+        "role": "Supporting or independent evidence",
+        "title": "Liu v2 — unchanged claim and formalization-in-progress boundary",
+        "url": "https://hexagonmath.org/2612.02665v2",
+        "accessed": "2026-12-19",
+        "evidenceRelation": "secondary_source"
       }
     ],
     "facets": {
@@ -1337759,7 +1337768,8 @@
         "rationale": "The supplied MSC path (11) does not reach a supported M3 code; the former shallow assignment is unpublished until claim-level classification is completed.",
         "evidenceSourceIds": [
           "Daily20261218Queued_4419",
-          "Daily20261218Queued_4419_earlier"
+          "Daily20261218Queued_4419_earlier",
+          "Daily20261219_4419_v2"
         ],
         "confidence": "unknown"
       },
@@ -1337770,7 +1337780,8 @@
           "rationale": "This record contributes a mathematical result whose canonical claim is: The author first proposed an alternative Dedekind-zeta/finite-order-Hecke ERH proof on14December, then reported a16December extension to Artin holomorphy and a coefficient mean-square criterion using an interval inequality derived from OpenAI tensor inputs.",
           "evidenceSourceIds": [
             "Daily20261218Queued_4419",
-            "Daily20261218Queued_4419_earlier"
+            "Daily20261218Queued_4419_earlier",
+            "Daily20261219_4419_v2"
           ],
           "confidence": "low"
         },
@@ -1337781,7 +1337792,8 @@
           "rationale": "The evidence supports an affirmative settlement of the bounded anchor claim. The author first proposed an alternative Dedekind-zeta/finite-order-Hecke ERH proof on14December, then reported a16December extension to Artin holomorphy and a coefficient mean-square criterion using an interval inequality derived from OpenAI tensor inputs.",
           "evidenceSourceIds": [
             "Daily20261218Queued_4419",
-            "Daily20261218Queued_4419_earlier"
+            "Daily20261218Queued_4419_earlier",
+            "Daily20261219_4419_v2"
           ],
           "confidence": "low"
         },
@@ -1337792,7 +1337804,8 @@
           "rationale": "The material argument forms are supported as follows: The author first proposed an alternative Dedekind-zeta/finite-order-Hecke ERH proof on14December, then reported a16December extension to Artin holomorphy and a coefficient mean-square criterion using an interval inequality derived from OpenAI tensor inputs.",
           "evidenceSourceIds": [
             "Daily20261218Queued_4419",
-            "Daily20261218Queued_4419_earlier"
+            "Daily20261218Queued_4419_earlier",
+            "Daily20261219_4419_v2"
           ],
           "confidence": "low"
         },
@@ -1337801,7 +1337814,8 @@
           "rationale": "The Minimal coding pass did not promote a specialist technique into the controlled R4 registry.",
           "evidenceSourceIds": [
             "Daily20261218Queued_4419",
-            "Daily20261218Queued_4419_earlier"
+            "Daily20261218Queued_4419_earlier",
+            "Daily20261219_4419_v2"
           ],
           "confidence": "unknown"
         }
@@ -1337812,7 +1337826,8 @@
           "rationale": "Liu credits CodexGPT6.3and ClaudeFable5.2with drafting, reference checking, reasoning and auditing. Exact mathematical allocation is unresolved and Lean formalization is in progress.",
           "evidenceSourceIds": [
             "Daily20261218Queued_4419",
-            "Daily20261218Queued_4419_earlier"
+            "Daily20261218Queued_4419_earlier",
+            "Daily20261219_4419_v2"
           ],
           "confidence": "unknown"
         },
@@ -1337824,7 +1337839,8 @@
             "reconstructible": false,
             "evidenceSourceIds": [
               "Daily20261218Queued_4419",
-              "Daily20261218Queued_4419_earlier"
+              "Daily20261218Queued_4419_earlier",
+              "Daily20261219_4419_v2"
             ]
           },
           {
@@ -1337834,7 +1337850,8 @@
             "reconstructible": false,
             "evidenceSourceIds": [
               "Daily20261218Queued_4419",
-              "Daily20261218Queued_4419_earlier"
+              "Daily20261218Queued_4419_earlier",
+              "Daily20261219_4419_v2"
             ]
           },
           {
@@ -1337846,7 +1337863,8 @@
             "reconstructible": true,
             "evidenceSourceIds": [
               "Daily20261218Queued_4419",
-              "Daily20261218Queued_4419_earlier"
+              "Daily20261218Queued_4419_earlier",
+              "Daily20261219_4419_v2"
             ]
           }
         ],
@@ -1337856,7 +1337874,8 @@
           "rationale": "Liu credits CodexGPT6.3and ClaudeFable5.2with drafting, reference checking, reasoning and auditing. Exact mathematical allocation is unresolved and Lean formalization is in progress.",
           "evidenceSourceIds": [
             "Daily20261218Queued_4419",
-            "Daily20261218Queued_4419_earlier"
+            "Daily20261218Queued_4419_earlier",
+            "Daily20261219_4419_v2"
           ],
           "confidence": "low"
         },
@@ -1337865,7 +1337884,8 @@
           "rationale": "The source material does not support a stable architecture-family assignment.",
           "evidenceSourceIds": [
             "Daily20261218Queued_4419",
-            "Daily20261218Queued_4419_earlier"
+            "Daily20261218Queued_4419_earlier",
+            "Daily20261219_4419_v2"
           ],
           "confidence": "unknown"
         },
@@ -1337874,7 +1337894,8 @@
           "rationale": "No controlled P4 feature is established by the Minimal source pack.",
           "evidenceSourceIds": [
             "Daily20261218Queued_4419",
-            "Daily20261218Queued_4419_earlier"
+            "Daily20261218Queued_4419_earlier",
+            "Daily20261219_4419_v2"
           ],
           "confidence": "unknown"
         }
@@ -1337884,7 +1337905,7 @@
       "status": "unknown",
       "events": [],
       "replayedHere": false,
-      "rationale": "Further checking: Read all260pages and original tensor/comparison inputs, verify interval positivity and Gaussian/character or Laplace/residue deductions, reconcile earlier Artin packages, first-public chronology and exact AI role. Do not label imported unverified input theorems independently established. Finite A5 zero assignments require a separate certificate/scope audit.  Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. This row conservatively treats the same author's14DecemberERH and16DecemberArtin developments as one related package, not two counted independent results; reconcile earlier versions and exact package identity automatically later."
+      "rationale": "Further checking: Read all260pages and original tensor/comparison inputs, verify interval positivity and Gaussian/character or Laplace/residue deductions, reconcile earlier Artin packages, first-public chronology and exact AI role. Do not label imported unverified input theorems independently established. Finite A5 zero assignments require a separate certificate/scope audit.  Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. This row conservatively treats the same author's14DecemberERH and16DecemberArtin developments as one related package, not two counted independent results; reconcile earlier versions and exact package identity automatically later. 19December primary v2 recheck: the same Artin-holomorphy/ERH and mean-square claims remain source-reported, with OpenAI tensor inputs still imported and Lean formalization still in progress. The v2 landing page does not establish a completed formal proof, independent verification or clearer claim-level AI allocation. Keep provisional status and the recorded input/novelty/chronology questions."
     },
     "challengeContext": {
       "policyVersion": "1.1.0",
@@ -1337894,7 +1337915,8 @@
         "rationale": "The source pack does not contain a separate exercise, minor, or publishable significance assessment.",
         "evidenceSourceIds": [
           "Daily20261218Queued_4419",
-          "Daily20261218Queued_4419_earlier"
+          "Daily20261218Queued_4419_earlier",
+          "Daily20261219_4419_v2"
         ],
         "confidence": "unknown"
       },
@@ -1337905,7 +1337927,8 @@
           "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
           "evidenceSourceIds": [
             "Daily20261218Queued_4419",
-            "Daily20261218Queued_4419_earlier"
+            "Daily20261218Queued_4419_earlier",
+            "Daily20261219_4419_v2"
           ]
         },
         "advance": {
@@ -1337914,7 +1337937,8 @@
           "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
           "evidenceSourceIds": [
             "Daily20261218Queued_4419",
-            "Daily20261218Queued_4419_earlier"
+            "Daily20261218Queued_4419_earlier",
+            "Daily20261219_4419_v2"
           ]
         },
         "scope": {
@@ -1337923,7 +1337947,8 @@
           "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
           "evidenceSourceIds": [
             "Daily20261218Queued_4419",
-            "Daily20261218Queued_4419_earlier"
+            "Daily20261218Queued_4419_earlier",
+            "Daily20261219_4419_v2"
           ]
         },
         "resistance": {
@@ -1337932,7 +1337957,8 @@
           "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
           "evidenceSourceIds": [
             "Daily20261218Queued_4419",
-            "Daily20261218Queued_4419_earlier"
+            "Daily20261218Queued_4419_earlier",
+            "Daily20261219_4419_v2"
           ]
         }
       },
@@ -1337941,7 +1337967,8 @@
         "rationale": "Earliest dated public report supported by inspected primary record/history; earlier author-hosted chronology remains a record-local concern.",
         "evidenceSourceIds": [
           "Daily20261218Queued_4419",
-          "Daily20261218Queued_4419_earlier"
+          "Daily20261218Queued_4419_earlier",
+          "Daily20261219_4419_v2"
         ]
       },
       "solutionDate": {
@@ -1337951,7 +1337978,8 @@
         "rationale": "The source ledger records the first solution report.",
         "evidenceSourceIds": [
           "Daily20261218Queued_4419",
-          "Daily20261218Queued_4419_earlier"
+          "Daily20261218Queued_4419_earlier",
+          "Daily20261219_4419_v2"
         ]
       },
       "provisional": true,
@@ -1337961,7 +1337989,8 @@
           "rationale": "Target correspondence has not been independently confirmed in the unreviewed v0.2 coding pass.",
           "evidenceSourceIds": [
             "Daily20261218Queued_4419",
-            "Daily20261218Queued_4419_earlier"
+            "Daily20261218Queued_4419_earlier",
+            "Daily20261219_4419_v2"
           ]
         },
         "substantivePriorAttempts": {
@@ -1337969,7 +1337998,8 @@
           "rationale": "The resistance judgment does not yet supply a second-coder-confirmed count of independent prior attempts.",
           "evidenceSourceIds": [
             "Daily20261218Queued_4419",
-            "Daily20261218Queued_4419_earlier"
+            "Daily20261218Queued_4419_earlier",
+            "Daily20261219_4419_v2"
           ]
         }
       },
@@ -1338008,12 +1338038,12 @@
     },
     "coding": {
       "coder": "Mathematics Progress v0.2 corpus coding",
-      "assignmentDate": "2026-12-18",
+      "assignmentDate": "2026-12-20",
       "confidence": "low",
       "rationale": "Source-attributed provisional inclusion; no independent correctness clearance.",
       "reviewStatus": "unreviewed",
       "reviewer": "unknown",
-      "notes": "Further checking: Read all260pages and original tensor/comparison inputs, verify interval positivity and Gaussian/character or Laplace/residue deductions, reconcile earlier Artin packages, first-public chronology and exact AI role. Do not label imported unverified input theorems independently established. Finite A5 zero assignments require a separate certificate/scope audit.  Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. This row conservatively treats the same author's14DecemberERH and16DecemberArtin developments as one related package, not two counted independent results; reconcile earlier versions and exact package identity automatically later."
+      "notes": "Further checking: Read all260pages and original tensor/comparison inputs, verify interval positivity and Gaussian/character or Laplace/residue deductions, reconcile earlier Artin packages, first-public chronology and exact AI role. Do not label imported unverified input theorems independently established. Finite A5 zero assignments require a separate certificate/scope audit.  Primary record and provenance were re-read via inert HTTP on18December; earlier landing-page retrieval gaps are resolved, but full proof, novelty and artifact correspondence have not been independently audited. No downloaded proof artifacts executed. This row conservatively treats the same author's14DecemberERH and16DecemberArtin developments as one related package, not two counted independent results; reconcile earlier versions and exact package identity automatically later. 19December primary v2 recheck: the same Artin-holomorphy/ERH and mean-square claims remain source-reported, with OpenAI tensor inputs still imported and Lean formalization still in progress. The v2 landing page does not establish a completed formal proof, independent verification or clearer claim-level AI allocation. Keep provisional status and the recorded input/novelty/chronology questions."
     }
   },
   "4420": {
@@ -1338568,6 +1338598,2360 @@
       "reviewStatus": "unreviewed",
       "reviewer": "unknown",
       "notes": "Further checking: Establish whether idea exploration contributed mathematics rather than generic writing; preserve the authors' explicit human development of all results/proofs. Check weight, boundary/data/reaction assumptions, sharpness and conditional particle-wave lift. Originalv1isMarch2025; first qualifying AI chronology throughv1/v2and currentv5corrections are unresolved. Currentv5retrieval failed; this is a source-attributed provisional account of pinnedv3only, not verification of the latest manuscript. No independent proof audit or artifact execution."
+    }
+  },
+  "4422": {
+    "schemaVersion": "0.2.0",
+    "profile": "minimal",
+    "taxonomyVersion": "0.2.0",
+    "recordRevision": 2,
+    "recordType": "result",
+    "resultId": "result-4422",
+    "sourceIncludedId": "4422",
+    "claim": "The author claims dense-G-delta Frechet differentiability of the bidual norm for every separable Banach space containing no isomorphic ell_1, and strong exposure/dentability statements for weak-star compact subsets of its dual.",
+    "sources": [
+      {
+        "sourceId": "Daily20261219_4422",
+        "sourceType": "paper",
+        "role": "Primary result and challenge-context evidence",
+        "title": "Frechet differentiability of bidual norms and strong exposure in dual spaces — pinned dated primary claim and AI disclosure",
+        "url": "https://hexagonmath.org/2612.04505v1",
+        "accessed": "2026-12-19",
+        "evidenceRelation": "primary_source"
+      }
+    ],
+    "facets": {
+      "mathematics": {
+        "status": "unclassified",
+        "rationale": "The supplied MSC path (46) does not reach a supported M3 code; the former shallow assignment is unpublished until claim-level classification is completed.",
+        "evidenceSourceIds": [
+          "Daily20261219_4422"
+        ],
+        "confidence": "unknown"
+      },
+      "resultApproach": {
+        "r1ContributionFamily": {
+          "status": "coded",
+          "conceptId": "R1-MATHEMATICAL-RESULT",
+          "rationale": "This record contributes a mathematical result whose canonical claim is: The author claims dense-G-delta Frechet differentiability of the bidual norm for every separable Banach space containing no isomorphic ell_1, and strong exposure/dentability statements for weak-star compact subsets of its dual.",
+          "evidenceSourceIds": [
+            "Daily20261219_4422"
+          ],
+          "confidence": "low"
+        },
+        "r2Outcome": {
+          "status": "coded",
+          "polarity": "settled_yes",
+          "completeness": "partial",
+          "rationale": "The bounded theorem or construction is established affirmatively as material partial progress. The author claims dense-G-delta Frechet differentiability of the bidual norm for every separable Banach space containing no isomorphic ell_1, and strong exposure/dentability statements for weak-star compact subsets of its dual.",
+          "evidenceSourceIds": [
+            "Daily20261219_4422"
+          ],
+          "confidence": "low"
+        },
+        "r3ArgumentForms": {
+          "status": "coded",
+          "primaryConceptId": "R3-DIRECT-PROOF",
+          "additionalConceptIds": [],
+          "rationale": "The material argument forms are supported as follows: The author claims dense-G-delta Frechet differentiability of the bidual norm for every separable Banach space containing no isomorphic ell_1, and strong exposure/dentability statements for weak-star compact subsets of its dual.",
+          "evidenceSourceIds": [
+            "Daily20261219_4422"
+          ],
+          "confidence": "low"
+        },
+        "r4SpecialistTechniques": {
+          "status": "not_reported",
+          "rationale": "The Minimal coding pass did not promote a specialist technique into the controlled R4 registry.",
+          "evidenceSourceIds": [
+            "Daily20261219_4422"
+          ],
+          "confidence": "unknown"
+        }
+      },
+      "production": {
+        "p1HumanMachineMode": {
+          "status": "not_reported",
+          "rationale": "The dated primary record labels the text primarily AI-generated and names ChatGPT GPT-6.3 Astra; no part is reported human-checked or understood, and exact mathematical AI allocation is not specified.",
+          "evidenceSourceIds": [
+            "Daily20261219_4422"
+          ],
+          "confidence": "unknown"
+        },
+        "stageTable": [
+          {
+            "stage": "generation",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261219_4422"
+            ]
+          },
+          {
+            "stage": "checking",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261219_4422"
+            ]
+          },
+          {
+            "stage": "write_up",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261219_4422"
+            ]
+          }
+        ],
+        "p2ReasoningRepresentation": {
+          "status": "coded",
+          "conceptId": "P2-MIXED-OR-NOT-REPORTED",
+          "rationale": "The dated primary record labels the text primarily AI-generated and names ChatGPT GPT-6.3 Astra; no part is reported human-checked or understood, and exact mathematical AI allocation is not specified.",
+          "evidenceSourceIds": [
+            "Daily20261219_4422"
+          ],
+          "confidence": "low"
+        },
+        "p3ArchitectureFamily": {
+          "status": "not_reported",
+          "rationale": "The source material does not support a stable architecture-family assignment.",
+          "evidenceSourceIds": [
+            "Daily20261219_4422"
+          ],
+          "confidence": "unknown"
+        },
+        "p4ArchitectureFeatures": {
+          "status": "not_reported",
+          "rationale": "No controlled P4 feature is established by the Minimal source pack.",
+          "evidenceSourceIds": [
+            "Daily20261219_4422"
+          ],
+          "confidence": "unknown"
+        }
+      }
+    },
+    "verification": {
+      "status": "unknown",
+      "events": [],
+      "replayedHere": false,
+      "rationale": "Further checking: Audit the broad Banach-space hypothesis against classical James-tree/non-Asplund examples, distinguish Frechet from Gateaux differentiability and a fixed norm from renorming, and inspect the exposure-to-dentability implication. Recover the full eight-page proof, novelty, earlier public chronology and claim-level AI role. This is an unverified source claim, not an established general theorem."
+    },
+    "challengeContext": {
+      "policyVersion": "1.1.0",
+      "anchorClaim": "The author claims dense-G-delta Frechet differentiability of the bidual norm for every separable Banach space containing no isomorphic ell_1, and strong exposure/dentability statements for weak-star compact subsets of its dual.",
+      "significance": {
+        "status": "not_reported",
+        "rationale": "The source pack does not contain a separate exercise, minor, or publishable significance assessment.",
+        "evidenceSourceIds": [
+          "Daily20261219_4422"
+        ],
+        "confidence": "unknown"
+      },
+      "inputs": {
+        "priorTarget": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261219_4422"
+          ]
+        },
+        "advance": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261219_4422"
+          ]
+        },
+        "scope": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261219_4422"
+          ]
+        },
+        "resistance": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261219_4422"
+          ]
+        }
+      },
+      "framingDate": {
+        "status": "not_reported",
+        "rationale": "Dated primary deposit19December2026; earlier author/repository and v1/v2 chronology remains provisional where noted.",
+        "evidenceSourceIds": [
+          "Daily20261219_4422"
+        ]
+      },
+      "solutionDate": {
+        "status": "coded",
+        "value": "2026",
+        "precision": "year",
+        "rationale": "The source ledger records the first solution report.",
+        "evidenceSourceIds": [
+          "Daily20261219_4422"
+        ]
+      },
+      "provisional": true,
+      "superhumanEvidence": {
+        "exactTargetCorrespondence": {
+          "value": "unknown",
+          "rationale": "Target correspondence has not been independently confirmed in the unreviewed v0.2 coding pass.",
+          "evidenceSourceIds": [
+            "Daily20261219_4422"
+          ]
+        },
+        "substantivePriorAttempts": {
+          "value": "unknown",
+          "rationale": "The resistance judgment does not yet supply a second-coder-confirmed count of independent prior attempts.",
+          "evidenceSourceIds": [
+            "Daily20261219_4422"
+          ]
+        }
+      },
+      "derived": {
+        "score": "unknown",
+        "baseCategory": "incomplete",
+        "category": "incomplete",
+        "elapsedYears": "not_reported",
+        "superhumanEligible": false,
+        "qualifyingVerificationEventIds": [],
+        "completionEnvelope": {
+          "policyVersion": "1.1.0",
+          "ruleVersion": "1.0.0",
+          "missingInputs": [
+            "priorTarget",
+            "advance",
+            "scope",
+            "resistance"
+          ],
+          "scoreRange": {
+            "minimum": 0,
+            "maximum": 5
+          },
+          "possibleBaseCategories": [
+            "Expected",
+            "Difficult"
+          ],
+          "possibleFinalCategories": [
+            "Expected",
+            "Difficult"
+          ],
+          "resolution": "ambiguous",
+          "completionInvariantCategory": null
+        }
+      }
+    },
+    "coding": {
+      "coder": "Mathematics Progress v0.2 corpus coding",
+      "assignmentDate": "2026-12-19",
+      "confidence": "low",
+      "rationale": "Source-attributed provisional inclusion; no independent correctness clearance.",
+      "reviewStatus": "unreviewed",
+      "reviewer": "unknown",
+      "notes": "Further checking: Audit the broad Banach-space hypothesis against classical James-tree/non-Asplund examples, distinguish Frechet from Gateaux differentiability and a fixed norm from renorming, and inspect the exposure-to-dentability implication. Recover the full eight-page proof, novelty, earlier public chronology and claim-level AI role. This is an unverified source claim, not an established general theorem."
+    }
+  },
+  "4423": {
+    "schemaVersion": "0.2.0",
+    "profile": "minimal",
+    "taxonomyVersion": "0.2.0",
+    "recordRevision": 2,
+    "recordType": "result",
+    "resultId": "result-4423",
+    "sourceIncludedId": "4423",
+    "claim": "The paper reports that the principal component is the only generically reduced component of the complex commuting-triple scheme in every size, with nonradical commutator ideal for all sizes at least29 and an associated Hilbert-scheme smoothable-component statement.",
+    "sources": [
+      {
+        "sourceId": "Daily20261219_4423",
+        "sourceType": "paper",
+        "role": "Primary result and challenge-context evidence",
+        "title": "Generic nonreducedness for commuting triples — pinned dated primary claim and AI disclosure",
+        "url": "https://hexagonmath.org/2612.04504v1",
+        "accessed": "2026-12-19",
+        "evidenceRelation": "primary_source"
+      }
+    ],
+    "facets": {
+      "mathematics": {
+        "status": "unclassified",
+        "rationale": "The supplied MSC path (14) does not reach a supported M3 code; the former shallow assignment is unpublished until claim-level classification is completed.",
+        "evidenceSourceIds": [
+          "Daily20261219_4423"
+        ],
+        "confidence": "unknown"
+      },
+      "resultApproach": {
+        "r1ContributionFamily": {
+          "status": "coded",
+          "conceptId": "R1-MATHEMATICAL-RESULT",
+          "rationale": "This record contributes a mathematical result whose canonical claim is: The paper reports that the principal component is the only generically reduced component of the complex commuting-triple scheme in every size, with nonradical commutator ideal for all sizes at least29 and an associated Hilbert-scheme smoothable-component statement.",
+          "evidenceSourceIds": [
+            "Daily20261219_4423"
+          ],
+          "confidence": "low"
+        },
+        "r2Outcome": {
+          "status": "coded",
+          "polarity": "settled_yes",
+          "completeness": "settled",
+          "rationale": "The evidence supports an affirmative settlement of the bounded anchor claim. The paper reports that the principal component is the only generically reduced component of the complex commuting-triple scheme in every size, with nonradical commutator ideal for all sizes at least29 and an associated Hilbert-scheme smoothable-component statement.",
+          "evidenceSourceIds": [
+            "Daily20261219_4423"
+          ],
+          "confidence": "low"
+        },
+        "r3ArgumentForms": {
+          "status": "coded",
+          "primaryConceptId": "R3-DIRECT-PROOF",
+          "additionalConceptIds": [],
+          "rationale": "The material argument forms are supported as follows: The paper reports that the principal component is the only generically reduced component of the complex commuting-triple scheme in every size, with nonradical commutator ideal for all sizes at least29 and an associated Hilbert-scheme smoothable-component statement.",
+          "evidenceSourceIds": [
+            "Daily20261219_4423"
+          ],
+          "confidence": "low"
+        },
+        "r4SpecialistTechniques": {
+          "status": "not_reported",
+          "rationale": "The Minimal coding pass did not promote a specialist technique into the controlled R4 registry.",
+          "evidenceSourceIds": [
+            "Daily20261219_4423"
+          ],
+          "confidence": "unknown"
+        }
+      },
+      "production": {
+        "p1HumanMachineMode": {
+          "status": "coded",
+          "conceptId": "P1-HUMAN-LED-AI-ASSISTED",
+          "rationale": "Siyuan Li reports setting research goals and acceptance criteria while Codex agents developed mathematical arguments, manuscript and verification code; no human verification or independent peer review is claimed. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led.",
+          "evidenceSourceIds": [
+            "Daily20261219_4423"
+          ],
+          "confidence": "low",
+          "sourceClaimed": false
+        },
+        "stageTable": [
+          {
+            "stage": "generation",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261219_4423"
+            ]
+          },
+          {
+            "stage": "checking",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261219_4423"
+            ]
+          },
+          {
+            "stage": "write_up",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261219_4423"
+            ]
+          }
+        ],
+        "p2ReasoningRepresentation": {
+          "status": "coded",
+          "conceptId": "P2-MIXED-OR-NOT-REPORTED",
+          "rationale": "Siyuan Li reports setting research goals and acceptance criteria while Codex agents developed mathematical arguments, manuscript and verification code; no human verification or independent peer review is claimed.",
+          "evidenceSourceIds": [
+            "Daily20261219_4423"
+          ],
+          "confidence": "low"
+        },
+        "p3ArchitectureFamily": {
+          "status": "not_reported",
+          "rationale": "The source material does not support a stable architecture-family assignment.",
+          "evidenceSourceIds": [
+            "Daily20261219_4423"
+          ],
+          "confidence": "unknown"
+        },
+        "p4ArchitectureFeatures": {
+          "status": "not_reported",
+          "rationale": "No controlled P4 feature is established by the Minimal source pack.",
+          "evidenceSourceIds": [
+            "Daily20261219_4423"
+          ],
+          "confidence": "unknown"
+        }
+      }
+    },
+    "verification": {
+      "status": "unknown",
+      "events": [],
+      "replayedHere": false,
+      "rationale": "Further checking: Audit all-size component and Hilbert-scheme correspondence, the polynomial-ring linear system and dimension bounds, and novelty/earliest chronology. The linked Lean project reportedly proves only nonradicality and existence of a generically nonreduced component in size32, not the full component theorem or every size>=29. No proof artifact was executed."
+    },
+    "challengeContext": {
+      "policyVersion": "1.1.0",
+      "anchorClaim": "The paper reports that the principal component is the only generically reduced component of the complex commuting-triple scheme in every size, with nonradical commutator ideal for all sizes at least29 and an associated Hilbert-scheme smoothable-component statement.",
+      "significance": {
+        "status": "not_reported",
+        "rationale": "The source pack does not contain a separate exercise, minor, or publishable significance assessment.",
+        "evidenceSourceIds": [
+          "Daily20261219_4423"
+        ],
+        "confidence": "unknown"
+      },
+      "inputs": {
+        "priorTarget": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261219_4423"
+          ]
+        },
+        "advance": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261219_4423"
+          ]
+        },
+        "scope": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261219_4423"
+          ]
+        },
+        "resistance": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261219_4423"
+          ]
+        }
+      },
+      "framingDate": {
+        "status": "not_reported",
+        "rationale": "Dated primary deposit19December2026; earlier author/repository and v1/v2 chronology remains provisional where noted.",
+        "evidenceSourceIds": [
+          "Daily20261219_4423"
+        ]
+      },
+      "solutionDate": {
+        "status": "coded",
+        "value": "2026",
+        "precision": "year",
+        "rationale": "The source ledger records the first solution report.",
+        "evidenceSourceIds": [
+          "Daily20261219_4423"
+        ]
+      },
+      "provisional": true,
+      "superhumanEvidence": {
+        "exactTargetCorrespondence": {
+          "value": "unknown",
+          "rationale": "Target correspondence has not been independently confirmed in the unreviewed v0.2 coding pass.",
+          "evidenceSourceIds": [
+            "Daily20261219_4423"
+          ]
+        },
+        "substantivePriorAttempts": {
+          "value": "unknown",
+          "rationale": "The resistance judgment does not yet supply a second-coder-confirmed count of independent prior attempts.",
+          "evidenceSourceIds": [
+            "Daily20261219_4423"
+          ]
+        }
+      },
+      "derived": {
+        "score": "unknown",
+        "baseCategory": "incomplete",
+        "category": "incomplete",
+        "elapsedYears": "not_reported",
+        "superhumanEligible": false,
+        "qualifyingVerificationEventIds": [],
+        "completionEnvelope": {
+          "policyVersion": "1.1.0",
+          "ruleVersion": "1.0.0",
+          "missingInputs": [
+            "priorTarget",
+            "advance",
+            "scope",
+            "resistance"
+          ],
+          "scoreRange": {
+            "minimum": 0,
+            "maximum": 5
+          },
+          "possibleBaseCategories": [
+            "Expected",
+            "Difficult"
+          ],
+          "possibleFinalCategories": [
+            "Expected",
+            "Difficult"
+          ],
+          "resolution": "ambiguous",
+          "completionInvariantCategory": null
+        }
+      }
+    },
+    "coding": {
+      "coder": "Mathematics Progress v0.2 corpus coding",
+      "assignmentDate": "2026-12-19",
+      "confidence": "low",
+      "rationale": "Source-attributed provisional inclusion; no independent correctness clearance.",
+      "reviewStatus": "unreviewed",
+      "reviewer": "unknown",
+      "notes": "Further checking: Audit all-size component and Hilbert-scheme correspondence, the polynomial-ring linear system and dimension bounds, and novelty/earliest chronology. The linked Lean project reportedly proves only nonradicality and existence of a generically nonreduced component in size32, not the full component theorem or every size>=29. No proof artifact was executed. Migration provenance: the source-layer P1 attribution was P1-AI-LED; the published P1 assignment was conservatively downgraded because the decisive generation stage is not reconstructible."
+    }
+  },
+  "4424": {
+    "schemaVersion": "0.2.0",
+    "profile": "minimal",
+    "taxonomyVersion": "0.2.0",
+    "recordRevision": 2,
+    "recordType": "result",
+    "resultId": "result-4424",
+    "sourceIncludedId": "4424",
+    "claim": "The v2paper reports a three-function rational description of SU(3) Wilson plaquette integrals with polynomial insertions, generically four after opposite orientation phases, together with a rational electric step having second-order transfer agreement under its stated fundamental-loss and interaction hypotheses.",
+    "sources": [
+      {
+        "sourceId": "Daily20261219_4424",
+        "sourceType": "paper",
+        "role": "Primary result and challenge-context evidence",
+        "title": "Arithmetic worldsheet weights and electric propagation in SU(3) lattice gauge theory — pinned dated primary claim and AI disclosure",
+        "url": "https://hexagonmath.org/2612.04500v2",
+        "accessed": "2026-12-19",
+        "evidenceRelation": "primary_source"
+      }
+    ],
+    "facets": {
+      "mathematics": {
+        "status": "unclassified",
+        "rationale": "The supplied MSC path (81) does not reach a supported M3 code; the former shallow assignment is unpublished until claim-level classification is completed.",
+        "evidenceSourceIds": [
+          "Daily20261219_4424"
+        ],
+        "confidence": "unknown"
+      },
+      "resultApproach": {
+        "r1ContributionFamily": {
+          "status": "coded",
+          "conceptId": "R1-MATHEMATICAL-RESULT",
+          "rationale": "This record contributes a mathematical result whose canonical claim is: The v2paper reports a three-function rational description of SU(3) Wilson plaquette integrals with polynomial insertions, generically four after opposite orientation phases, together with a rational electric step having second-order transfer agreement under its stated fundamental-loss and interaction hypotheses.",
+          "evidenceSourceIds": [
+            "Daily20261219_4424"
+          ],
+          "confidence": "low"
+        },
+        "r2Outcome": {
+          "status": "coded",
+          "polarity": "settled_yes",
+          "completeness": "settled",
+          "rationale": "The evidence supports an affirmative settlement of the bounded anchor claim. The v2paper reports a three-function rational description of SU(3) Wilson plaquette integrals with polynomial insertions, generically four after opposite orientation phases, together with a rational electric step having second-order transfer agreement under its stated fundamental-loss and interaction hypotheses.",
+          "evidenceSourceIds": [
+            "Daily20261219_4424"
+          ],
+          "confidence": "low"
+        },
+        "r3ArgumentForms": {
+          "status": "coded",
+          "primaryConceptId": "R3-DIRECT-PROOF",
+          "additionalConceptIds": [],
+          "rationale": "The material argument forms are supported as follows: The v2paper reports a three-function rational description of SU(3) Wilson plaquette integrals with polynomial insertions, generically four after opposite orientation phases, together with a rational electric step having second-order transfer agreement under its stated fundamental-loss and interaction hypotheses.",
+          "evidenceSourceIds": [
+            "Daily20261219_4424"
+          ],
+          "confidence": "low"
+        },
+        "r4SpecialistTechniques": {
+          "status": "not_reported",
+          "rationale": "The Minimal coding pass did not promote a specialist technique into the controlled R4 registry.",
+          "evidenceSourceIds": [
+            "Daily20261219_4424"
+          ],
+          "confidence": "unknown"
+        }
+      },
+      "production": {
+        "p1HumanMachineMode": {
+          "status": "coded",
+          "conceptId": "P1-HUMAN-LED-AI-ASSISTED",
+          "rationale": "Buttigan reports partial human understanding and critical review, while Codex GPT-6 generated most text and assisted proofs, literature, code and figures. Symbolic/numerical checks and Lean/Nanoda verification cover selected statements, not an independently checked complete paper.",
+          "evidenceSourceIds": [
+            "Daily20261219_4424"
+          ],
+          "confidence": "low",
+          "sourceClaimed": true
+        },
+        "stageTable": [
+          {
+            "stage": "generation",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261219_4424"
+            ]
+          },
+          {
+            "stage": "checking",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261219_4424"
+            ]
+          },
+          {
+            "stage": "write_up",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261219_4424"
+            ]
+          }
+        ],
+        "p2ReasoningRepresentation": {
+          "status": "coded",
+          "conceptId": "P2-MIXED-OR-NOT-REPORTED",
+          "rationale": "Buttigan reports partial human understanding and critical review, while Codex GPT-6 generated most text and assisted proofs, literature, code and figures. Symbolic/numerical checks and Lean/Nanoda verification cover selected statements, not an independently checked complete paper.",
+          "evidenceSourceIds": [
+            "Daily20261219_4424"
+          ],
+          "confidence": "low"
+        },
+        "p3ArchitectureFamily": {
+          "status": "not_reported",
+          "rationale": "The source material does not support a stable architecture-family assignment.",
+          "evidenceSourceIds": [
+            "Daily20261219_4424"
+          ],
+          "confidence": "unknown"
+        },
+        "p4ArchitectureFeatures": {
+          "status": "not_reported",
+          "rationale": "No controlled P4 feature is established by the Minimal source pack.",
+          "evidenceSourceIds": [
+            "Daily20261219_4424"
+          ],
+          "confidence": "unknown"
+        }
+      }
+    },
+    "verification": {
+      "status": "unknown",
+      "events": [],
+      "replayedHere": false,
+      "rationale": "Further checking: Read the precise integral/phase family, lower-bound rank argument, K3 period identification and electric-transfer norm/uniformity hypotheses. Reconcile v1/v2 and Zenodo first-public chronology, novelty and exact checked-statement correspondence. Do not promote selected symbolic, numerical or Lean checks into full proof verification."
+    },
+    "challengeContext": {
+      "policyVersion": "1.1.0",
+      "anchorClaim": "The v2paper reports a three-function rational description of SU(3) Wilson plaquette integrals with polynomial insertions, generically four after opposite orientation phases, together with a rational electric step having second-order transfer agreement under its stated fundamental-loss and interaction hypotheses.",
+      "significance": {
+        "status": "not_reported",
+        "rationale": "The source pack does not contain a separate exercise, minor, or publishable significance assessment.",
+        "evidenceSourceIds": [
+          "Daily20261219_4424"
+        ],
+        "confidence": "unknown"
+      },
+      "inputs": {
+        "priorTarget": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261219_4424"
+          ]
+        },
+        "advance": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261219_4424"
+          ]
+        },
+        "scope": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261219_4424"
+          ]
+        },
+        "resistance": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261219_4424"
+          ]
+        }
+      },
+      "framingDate": {
+        "status": "not_reported",
+        "rationale": "Dated primary deposit19December2026; earlier author/repository and v1/v2 chronology remains provisional where noted.",
+        "evidenceSourceIds": [
+          "Daily20261219_4424"
+        ]
+      },
+      "solutionDate": {
+        "status": "coded",
+        "value": "2026",
+        "precision": "year",
+        "rationale": "The source ledger records the first solution report.",
+        "evidenceSourceIds": [
+          "Daily20261219_4424"
+        ]
+      },
+      "provisional": true,
+      "superhumanEvidence": {
+        "exactTargetCorrespondence": {
+          "value": "unknown",
+          "rationale": "Target correspondence has not been independently confirmed in the unreviewed v0.2 coding pass.",
+          "evidenceSourceIds": [
+            "Daily20261219_4424"
+          ]
+        },
+        "substantivePriorAttempts": {
+          "value": "unknown",
+          "rationale": "The resistance judgment does not yet supply a second-coder-confirmed count of independent prior attempts.",
+          "evidenceSourceIds": [
+            "Daily20261219_4424"
+          ]
+        }
+      },
+      "derived": {
+        "score": "unknown",
+        "baseCategory": "incomplete",
+        "category": "incomplete",
+        "elapsedYears": "not_reported",
+        "superhumanEligible": false,
+        "qualifyingVerificationEventIds": [],
+        "completionEnvelope": {
+          "policyVersion": "1.1.0",
+          "ruleVersion": "1.0.0",
+          "missingInputs": [
+            "priorTarget",
+            "advance",
+            "scope",
+            "resistance"
+          ],
+          "scoreRange": {
+            "minimum": 0,
+            "maximum": 5
+          },
+          "possibleBaseCategories": [
+            "Expected",
+            "Difficult"
+          ],
+          "possibleFinalCategories": [
+            "Expected",
+            "Difficult"
+          ],
+          "resolution": "ambiguous",
+          "completionInvariantCategory": null
+        }
+      }
+    },
+    "coding": {
+      "coder": "Mathematics Progress v0.2 corpus coding",
+      "assignmentDate": "2026-12-19",
+      "confidence": "low",
+      "rationale": "Source-attributed provisional inclusion; no independent correctness clearance.",
+      "reviewStatus": "unreviewed",
+      "reviewer": "unknown",
+      "notes": "Further checking: Read the precise integral/phase family, lower-bound rank argument, K3 period identification and electric-transfer norm/uniformity hypotheses. Reconcile v1/v2 and Zenodo first-public chronology, novelty and exact checked-statement correspondence. Do not promote selected symbolic, numerical or Lean checks into full proof verification."
+    }
+  },
+  "4425": {
+    "schemaVersion": "0.2.0",
+    "profile": "minimal",
+    "taxonomyVersion": "0.2.0",
+    "recordRevision": 2,
+    "recordType": "result",
+    "resultId": "result-4425",
+    "sourceIncludedId": "4425",
+    "claim": "For fixed q=1000003, rational0<epsilon<1/2 and any N, the paper reports an explicitly constructed X>N and nu>0 for which all but an epsilon fraction of the specified geometric intervals contain a rational dilation s satisfying sum_{X<sp<=qX}(p-1)log(p)/p^2<log(q)+X^(-1/2+epsilon), with stated shifted-cell extensions and a proposed RH deduction.",
+    "sources": [
+      {
+        "sourceId": "Daily20261219_4425",
+        "sourceType": "paper",
+        "role": "Primary result and challenge-context evidence",
+        "title": "An elementary bound for weighted prime sums in the tensor proof of the Riemann hypothesis — pinned dated primary claim and AI disclosure",
+        "url": "https://hexagonmath.org/2612.04488v1",
+        "accessed": "2026-12-19",
+        "evidenceRelation": "primary_source"
+      }
+    ],
+    "facets": {
+      "mathematics": {
+        "status": "unclassified",
+        "rationale": "The supplied MSC path (11) does not reach a supported M3 code; the former shallow assignment is unpublished until claim-level classification is completed.",
+        "evidenceSourceIds": [
+          "Daily20261219_4425"
+        ],
+        "confidence": "unknown"
+      },
+      "resultApproach": {
+        "r1ContributionFamily": {
+          "status": "coded",
+          "conceptId": "R1-MATHEMATICAL-RESULT",
+          "rationale": "This record contributes a mathematical result whose canonical claim is: For fixed q=1000003, rational0<epsilon<1/2 and any N, the paper reports an explicitly constructed X>N and nu>0 for which all but an epsilon fraction of the specified geometric intervals contain a rational dilation s satisfying sum_{X<sp<=qX}(p-1)log(p)/p^2<log(q)+X^(-1/2+epsilon), with stated shifted-cell extensions and a proposed RH deduction.",
+          "evidenceSourceIds": [
+            "Daily20261219_4425"
+          ],
+          "confidence": "low"
+        },
+        "r2Outcome": {
+          "status": "coded",
+          "polarity": "settled_yes",
+          "completeness": "partial",
+          "rationale": "The bounded theorem or construction is established affirmatively as material partial progress. For fixed q=1000003, rational0<epsilon<1/2 and any N, the paper reports an explicitly constructed X>N and nu>0 for which all but an epsilon fraction of the specified geometric intervals contain a rational dilation s satisfying sum_{X<sp<=qX}(p-1)log(p)/p^2<log(q)+X^(-1/2+epsilon), with stated shifted-cell extensions and a proposed RH deduction.",
+          "evidenceSourceIds": [
+            "Daily20261219_4425"
+          ],
+          "confidence": "low"
+        },
+        "r3ArgumentForms": {
+          "status": "coded",
+          "primaryConceptId": "R3-DIRECT-PROOF",
+          "additionalConceptIds": [],
+          "rationale": "The material argument forms are supported as follows: For fixed q=1000003, rational0<epsilon<1/2 and any N, the paper reports an explicitly constructed X>N and nu>0 for which all but an epsilon fraction of the specified geometric intervals contain a rational dilation s satisfying sum_{X<sp<=qX}(p-1)log(p)/p^2<log(q)+X^(-1/2+epsilon), with stated shifted-cell extensions and a proposed RH deduction.",
+          "evidenceSourceIds": [
+            "Daily20261219_4425"
+          ],
+          "confidence": "low"
+        },
+        "r4SpecialistTechniques": {
+          "status": "not_reported",
+          "rationale": "The Minimal coding pass did not promote a specialist technique into the controlled R4 registry.",
+          "evidenceSourceIds": [
+            "Daily20261219_4425"
+          ],
+          "confidence": "unknown"
+        }
+      },
+      "production": {
+        "p1HumanMachineMode": {
+          "status": "coded",
+          "conceptId": "P1-HUMAN-LED-AI-ASSISTED",
+          "rationale": "Zhuang reports directing the project and using Codex extensively for mathematical argument development/testing, Lean proofs and writing. Human understanding covers structure and selected steps, not all tensor-height arguments or full manuscript/formal correspondence. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led.",
+          "evidenceSourceIds": [
+            "Daily20261219_4425"
+          ],
+          "confidence": "low",
+          "sourceClaimed": false
+        },
+        "stageTable": [
+          {
+            "stage": "generation",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261219_4425"
+            ]
+          },
+          {
+            "stage": "checking",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261219_4425"
+            ]
+          },
+          {
+            "stage": "write_up",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261219_4425"
+            ]
+          }
+        ],
+        "p2ReasoningRepresentation": {
+          "status": "coded",
+          "conceptId": "P2-MIXED-OR-NOT-REPORTED",
+          "rationale": "Zhuang reports directing the project and using Codex extensively for mathematical argument development/testing, Lean proofs and writing. Human understanding covers structure and selected steps, not all tensor-height arguments or full manuscript/formal correspondence.",
+          "evidenceSourceIds": [
+            "Daily20261219_4425"
+          ],
+          "confidence": "low"
+        },
+        "p3ArchitectureFamily": {
+          "status": "not_reported",
+          "rationale": "The source material does not support a stable architecture-family assignment.",
+          "evidenceSourceIds": [
+            "Daily20261219_4425"
+          ],
+          "confidence": "unknown"
+        },
+        "p4ArchitectureFeatures": {
+          "status": "not_reported",
+          "rationale": "No controlled P4 feature is established by the Minimal source pack.",
+          "evidenceSourceIds": [
+            "Daily20261219_4425"
+          ],
+          "confidence": "unknown"
+        }
+      }
+    },
+    "verification": {
+      "status": "unknown",
+      "events": [],
+      "replayedHere": false,
+      "rationale": "Further checking: Audit exact quantifiers, exceptional intervals, shifted-cell unions, effective nu, termination and the elementary scope of Appendix A; verify tensor/height inputs and Appendix B correspondence. Compare the imported OpenAI argument and earlier RH packages to establish a separately qualifying new lemma or proof contribution, not merely known-mathematics formalization. No independent end-to-end verification or proof execution."
+    },
+    "challengeContext": {
+      "policyVersion": "1.1.0",
+      "anchorClaim": "For fixed q=1000003, rational0<epsilon<1/2 and any N, the paper reports an explicitly constructed X>N and nu>0 for which all but an epsilon fraction of the specified geometric intervals contain a rational dilation s satisfying sum_{X<sp<=qX}(p-1)log(p)/p^2<log(q)+X^(-1/2+epsilon), with stated shifted-cell extensions and a proposed RH deduction.",
+      "significance": {
+        "status": "not_reported",
+        "rationale": "The source pack does not contain a separate exercise, minor, or publishable significance assessment.",
+        "evidenceSourceIds": [
+          "Daily20261219_4425"
+        ],
+        "confidence": "unknown"
+      },
+      "inputs": {
+        "priorTarget": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261219_4425"
+          ]
+        },
+        "advance": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261219_4425"
+          ]
+        },
+        "scope": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261219_4425"
+          ]
+        },
+        "resistance": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261219_4425"
+          ]
+        }
+      },
+      "framingDate": {
+        "status": "not_reported",
+        "rationale": "Dated primary deposit19December2026; earlier author/repository and v1/v2 chronology remains provisional where noted.",
+        "evidenceSourceIds": [
+          "Daily20261219_4425"
+        ]
+      },
+      "solutionDate": {
+        "status": "coded",
+        "value": "2026",
+        "precision": "year",
+        "rationale": "The source ledger records the first solution report.",
+        "evidenceSourceIds": [
+          "Daily20261219_4425"
+        ]
+      },
+      "provisional": true,
+      "superhumanEvidence": {
+        "exactTargetCorrespondence": {
+          "value": "unknown",
+          "rationale": "Target correspondence has not been independently confirmed in the unreviewed v0.2 coding pass.",
+          "evidenceSourceIds": [
+            "Daily20261219_4425"
+          ]
+        },
+        "substantivePriorAttempts": {
+          "value": "unknown",
+          "rationale": "The resistance judgment does not yet supply a second-coder-confirmed count of independent prior attempts.",
+          "evidenceSourceIds": [
+            "Daily20261219_4425"
+          ]
+        }
+      },
+      "derived": {
+        "score": "unknown",
+        "baseCategory": "incomplete",
+        "category": "incomplete",
+        "elapsedYears": "not_reported",
+        "superhumanEligible": false,
+        "qualifyingVerificationEventIds": [],
+        "completionEnvelope": {
+          "policyVersion": "1.1.0",
+          "ruleVersion": "1.0.0",
+          "missingInputs": [
+            "priorTarget",
+            "advance",
+            "scope",
+            "resistance"
+          ],
+          "scoreRange": {
+            "minimum": 0,
+            "maximum": 5
+          },
+          "possibleBaseCategories": [
+            "Expected",
+            "Difficult"
+          ],
+          "possibleFinalCategories": [
+            "Expected",
+            "Difficult"
+          ],
+          "resolution": "ambiguous",
+          "completionInvariantCategory": null
+        }
+      }
+    },
+    "coding": {
+      "coder": "Mathematics Progress v0.2 corpus coding",
+      "assignmentDate": "2026-12-19",
+      "confidence": "low",
+      "rationale": "Source-attributed provisional inclusion; no independent correctness clearance.",
+      "reviewStatus": "unreviewed",
+      "reviewer": "unknown",
+      "notes": "Further checking: Audit exact quantifiers, exceptional intervals, shifted-cell unions, effective nu, termination and the elementary scope of Appendix A; verify tensor/height inputs and Appendix B correspondence. Compare the imported OpenAI argument and earlier RH packages to establish a separately qualifying new lemma or proof contribution, not merely known-mathematics formalization. No independent end-to-end verification or proof execution."
+    }
+  },
+  "4426": {
+    "schemaVersion": "0.2.0",
+    "profile": "minimal",
+    "taxonomyVersion": "0.2.0",
+    "recordRevision": 2,
+    "recordType": "result",
+    "resultId": "result-4426",
+    "sourceIncludedId": "4426",
+    "claim": "The paper reports computable multiplicative-relation and height bounds for unicritical postcritically finite parameters and an effective Zilber-Pink classification/listing for products with unrelated dynamical lines, including recursive degree bounds and stated DeMarco-Mavraki consequences.",
+    "sources": [
+      {
+        "sourceId": "Daily20261219_4426",
+        "sourceType": "paper",
+        "role": "Primary result and challenge-context evidence",
+        "title": "Sparse relations, heights and an effective Zilber-Pink theorem for unicritical parameters — pinned dated primary claim and AI disclosure",
+        "url": "https://hexagonmath.org/2612.04496v1",
+        "accessed": "2026-12-19",
+        "evidenceRelation": "primary_source"
+      }
+    ],
+    "facets": {
+      "mathematics": {
+        "status": "unclassified",
+        "rationale": "The supplied MSC path (37) does not reach a supported M3 code; the former shallow assignment is unpublished until claim-level classification is completed.",
+        "evidenceSourceIds": [
+          "Daily20261219_4426"
+        ],
+        "confidence": "unknown"
+      },
+      "resultApproach": {
+        "r1ContributionFamily": {
+          "status": "coded",
+          "conceptId": "R1-MATHEMATICAL-RESULT",
+          "rationale": "This record contributes a mathematical result whose canonical claim is: The paper reports computable multiplicative-relation and height bounds for unicritical postcritically finite parameters and an effective Zilber-Pink classification/listing for products with unrelated dynamical lines, including recursive degree bounds and stated DeMarco-Mavraki consequences.",
+          "evidenceSourceIds": [
+            "Daily20261219_4426"
+          ],
+          "confidence": "low"
+        },
+        "r2Outcome": {
+          "status": "coded",
+          "polarity": "settled_yes",
+          "completeness": "partial",
+          "rationale": "The bounded theorem or construction is established affirmatively as material partial progress. The paper reports computable multiplicative-relation and height bounds for unicritical postcritically finite parameters and an effective Zilber-Pink classification/listing for products with unrelated dynamical lines, including recursive degree bounds and stated DeMarco-Mavraki consequences.",
+          "evidenceSourceIds": [
+            "Daily20261219_4426"
+          ],
+          "confidence": "low"
+        },
+        "r3ArgumentForms": {
+          "status": "coded",
+          "primaryConceptId": "R3-DIRECT-PROOF",
+          "additionalConceptIds": [],
+          "rationale": "The material argument forms are supported as follows: The paper reports computable multiplicative-relation and height bounds for unicritical postcritically finite parameters and an effective Zilber-Pink classification/listing for products with unrelated dynamical lines, including recursive degree bounds and stated DeMarco-Mavraki consequences.",
+          "evidenceSourceIds": [
+            "Daily20261219_4426"
+          ],
+          "confidence": "low"
+        },
+        "r4SpecialistTechniques": {
+          "status": "not_reported",
+          "rationale": "The Minimal coding pass did not promote a specialist technique into the controlled R4 registry.",
+          "evidenceSourceIds": [
+            "Daily20261219_4426"
+          ],
+          "confidence": "unknown"
+        }
+      },
+      "production": {
+        "p1HumanMachineMode": {
+          "status": "not_reported",
+          "rationale": "The primary record labels the text primarily AI-generated, lists Claude variants and Codex6.2Sol/6.3Astra, and says no human has checked or understood the contribution. Exact mathematical model allocation is not specified.",
+          "evidenceSourceIds": [
+            "Daily20261219_4426"
+          ],
+          "confidence": "unknown"
+        },
+        "stageTable": [
+          {
+            "stage": "generation",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261219_4426"
+            ]
+          },
+          {
+            "stage": "checking",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261219_4426"
+            ]
+          },
+          {
+            "stage": "write_up",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261219_4426"
+            ]
+          }
+        ],
+        "p2ReasoningRepresentation": {
+          "status": "coded",
+          "conceptId": "P2-MIXED-OR-NOT-REPORTED",
+          "rationale": "The primary record labels the text primarily AI-generated, lists Claude variants and Codex6.2Sol/6.3Astra, and says no human has checked or understood the contribution. Exact mathematical model allocation is not specified.",
+          "evidenceSourceIds": [
+            "Daily20261219_4426"
+          ],
+          "confidence": "low"
+        },
+        "p3ArchitectureFamily": {
+          "status": "not_reported",
+          "rationale": "The source material does not support a stable architecture-family assignment.",
+          "evidenceSourceIds": [
+            "Daily20261219_4426"
+          ],
+          "confidence": "unknown"
+        },
+        "p4ArchitectureFeatures": {
+          "status": "not_reported",
+          "rationale": "No controlled P4 feature is established by the Minimal source pack.",
+          "evidenceSourceIds": [
+            "Daily20261219_4426"
+          ],
+          "confidence": "unknown"
+        }
+      }
+    },
+    "verification": {
+      "status": "unknown",
+      "events": [],
+      "replayedHere": false,
+      "rationale": "Further checking: Read exact small-height, unrelatedness, sparse-relation and parameter-field hypotheses, computability and optimal-subvariety enumeration. Distinguish the source-described easy qualitative special case from new effective bounds and from unrestricted Zilber-Pink. Check prior results, earliest public chronology and mathematical AI allocation; no independent proof review established."
+    },
+    "challengeContext": {
+      "policyVersion": "1.1.0",
+      "anchorClaim": "The paper reports computable multiplicative-relation and height bounds for unicritical postcritically finite parameters and an effective Zilber-Pink classification/listing for products with unrelated dynamical lines, including recursive degree bounds and stated DeMarco-Mavraki consequences.",
+      "significance": {
+        "status": "not_reported",
+        "rationale": "The source pack does not contain a separate exercise, minor, or publishable significance assessment.",
+        "evidenceSourceIds": [
+          "Daily20261219_4426"
+        ],
+        "confidence": "unknown"
+      },
+      "inputs": {
+        "priorTarget": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261219_4426"
+          ]
+        },
+        "advance": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261219_4426"
+          ]
+        },
+        "scope": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261219_4426"
+          ]
+        },
+        "resistance": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261219_4426"
+          ]
+        }
+      },
+      "framingDate": {
+        "status": "not_reported",
+        "rationale": "Dated primary deposit19December2026; earlier author/repository and v1/v2 chronology remains provisional where noted.",
+        "evidenceSourceIds": [
+          "Daily20261219_4426"
+        ]
+      },
+      "solutionDate": {
+        "status": "coded",
+        "value": "2026",
+        "precision": "year",
+        "rationale": "The source ledger records the first solution report.",
+        "evidenceSourceIds": [
+          "Daily20261219_4426"
+        ]
+      },
+      "provisional": true,
+      "superhumanEvidence": {
+        "exactTargetCorrespondence": {
+          "value": "unknown",
+          "rationale": "Target correspondence has not been independently confirmed in the unreviewed v0.2 coding pass.",
+          "evidenceSourceIds": [
+            "Daily20261219_4426"
+          ]
+        },
+        "substantivePriorAttempts": {
+          "value": "unknown",
+          "rationale": "The resistance judgment does not yet supply a second-coder-confirmed count of independent prior attempts.",
+          "evidenceSourceIds": [
+            "Daily20261219_4426"
+          ]
+        }
+      },
+      "derived": {
+        "score": "unknown",
+        "baseCategory": "incomplete",
+        "category": "incomplete",
+        "elapsedYears": "not_reported",
+        "superhumanEligible": false,
+        "qualifyingVerificationEventIds": [],
+        "completionEnvelope": {
+          "policyVersion": "1.1.0",
+          "ruleVersion": "1.0.0",
+          "missingInputs": [
+            "priorTarget",
+            "advance",
+            "scope",
+            "resistance"
+          ],
+          "scoreRange": {
+            "minimum": 0,
+            "maximum": 5
+          },
+          "possibleBaseCategories": [
+            "Expected",
+            "Difficult"
+          ],
+          "possibleFinalCategories": [
+            "Expected",
+            "Difficult"
+          ],
+          "resolution": "ambiguous",
+          "completionInvariantCategory": null
+        }
+      }
+    },
+    "coding": {
+      "coder": "Mathematics Progress v0.2 corpus coding",
+      "assignmentDate": "2026-12-19",
+      "confidence": "low",
+      "rationale": "Source-attributed provisional inclusion; no independent correctness clearance.",
+      "reviewStatus": "unreviewed",
+      "reviewer": "unknown",
+      "notes": "Further checking: Read exact small-height, unrelatedness, sparse-relation and parameter-field hypotheses, computability and optimal-subvariety enumeration. Distinguish the source-described easy qualitative special case from new effective bounds and from unrestricted Zilber-Pink. Check prior results, earliest public chronology and mathematical AI allocation; no independent proof review established."
+    }
+  },
+  "4427": {
+    "schemaVersion": "0.2.0",
+    "profile": "minimal",
+    "taxonomyVersion": "0.2.0",
+    "recordRevision": 2,
+    "recordType": "result",
+    "resultId": "result-4427",
+    "sourceIncludedId": "4427",
+    "claim": "The authors report K_G^C(2)=1/(2sqrt(q(1-q)))=1.186562051814953995..., where q is the unique root in(1/2,1)of arcsin(sqrt(q))=(1+2q)sqrt(q(1-q)), with matching upper/lower bounds and stated nonattainment by nonzero finite matrices.",
+    "sources": [
+      {
+        "sourceId": "Daily20261219_4427",
+        "sourceType": "paper",
+        "role": "Primary result and challenge-context evidence",
+        "title": "The exact value of the complex Grothendieck constant of order two — pinned dated primary claim and AI disclosure",
+        "url": "https://hexagonmath.org/2612.04502v1",
+        "accessed": "2026-12-19",
+        "evidenceRelation": "primary_source"
+      }
+    ],
+    "facets": {
+      "mathematics": {
+        "status": "unclassified",
+        "rationale": "The supplied MSC path (46) does not reach a supported M3 code; the former shallow assignment is unpublished until claim-level classification is completed.",
+        "evidenceSourceIds": [
+          "Daily20261219_4427"
+        ],
+        "confidence": "unknown"
+      },
+      "resultApproach": {
+        "r1ContributionFamily": {
+          "status": "coded",
+          "conceptId": "R1-MATHEMATICAL-RESULT",
+          "rationale": "This record contributes a mathematical result whose canonical claim is: The authors report K_G^C(2)=1/(2sqrt(q(1-q)))=1.186562051814953995..., where q is the unique root in(1/2,1)of arcsin(sqrt(q))=(1+2q)sqrt(q(1-q)), with matching upper/lower bounds and stated nonattainment by nonzero finite matrices.",
+          "evidenceSourceIds": [
+            "Daily20261219_4427"
+          ],
+          "confidence": "low"
+        },
+        "r2Outcome": {
+          "status": "coded",
+          "polarity": "settled_yes",
+          "completeness": "settled",
+          "rationale": "The evidence supports an affirmative settlement of the bounded anchor claim. The authors report K_G^C(2)=1/(2sqrt(q(1-q)))=1.186562051814953995..., where q is the unique root in(1/2,1)of arcsin(sqrt(q))=(1+2q)sqrt(q(1-q)), with matching upper/lower bounds and stated nonattainment by nonzero finite matrices.",
+          "evidenceSourceIds": [
+            "Daily20261219_4427"
+          ],
+          "confidence": "low"
+        },
+        "r3ArgumentForms": {
+          "status": "coded",
+          "primaryConceptId": "R3-DIRECT-PROOF",
+          "additionalConceptIds": [],
+          "rationale": "The material argument forms are supported as follows: The authors report K_G^C(2)=1/(2sqrt(q(1-q)))=1.186562051814953995..., where q is the unique root in(1/2,1)of arcsin(sqrt(q))=(1+2q)sqrt(q(1-q)), with matching upper/lower bounds and stated nonattainment by nonzero finite matrices.",
+          "evidenceSourceIds": [
+            "Daily20261219_4427"
+          ],
+          "confidence": "low"
+        },
+        "r4SpecialistTechniques": {
+          "status": "not_reported",
+          "rationale": "The Minimal coding pass did not promote a specialist technique into the controlled R4 registry.",
+          "evidenceSourceIds": [
+            "Daily20261219_4427"
+          ],
+          "confidence": "unknown"
+        }
+      },
+      "production": {
+        "p1HumanMachineMode": {
+          "status": "coded",
+          "conceptId": "P1-HUMAN-LED-AI-ASSISTED",
+          "rationale": "Bene and Vertesi report identifying the problem; ChatGPT6.3Astra developed the proof, verification routines and manuscript, revising it under author feedback. Human understanding is partial. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led.",
+          "evidenceSourceIds": [
+            "Daily20261219_4427"
+          ],
+          "confidence": "low",
+          "sourceClaimed": false
+        },
+        "stageTable": [
+          {
+            "stage": "generation",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261219_4427"
+            ]
+          },
+          {
+            "stage": "checking",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261219_4427"
+            ]
+          },
+          {
+            "stage": "write_up",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261219_4427"
+            ]
+          }
+        ],
+        "p2ReasoningRepresentation": {
+          "status": "coded",
+          "conceptId": "P2-MIXED-OR-NOT-REPORTED",
+          "rationale": "Bene and Vertesi report identifying the problem; ChatGPT6.3Astra developed the proof, verification routines and manuscript, revising it under author feedback. Human understanding is partial.",
+          "evidenceSourceIds": [
+            "Daily20261219_4427"
+          ],
+          "confidence": "low"
+        },
+        "p3ArchitectureFamily": {
+          "status": "not_reported",
+          "rationale": "The source material does not support a stable architecture-family assignment.",
+          "evidenceSourceIds": [
+            "Daily20261219_4427"
+          ],
+          "confidence": "unknown"
+        },
+        "p4ArchitectureFeatures": {
+          "status": "not_reported",
+          "rationale": "No controlled P4 feature is established by the Minimal source pack.",
+          "evidenceSourceIds": [
+            "Daily20261219_4427"
+          ],
+          "confidence": "unknown"
+        }
+      }
+    },
+    "verification": {
+      "status": "unknown",
+      "events": [],
+      "replayedHere": false,
+      "rationale": "Further checking: Audit the phase-based upper bound, spherical-multiplier lower bound, equality/nonattainment and rigorous interval/integer inequalities. Establish exact order-two target history, novelty, earliest chronology and verification-code scope. This is not the unrestricted complex Grothendieck constant or the previously catalogued general bound in2617. No computation or proof artifact executed."
+    },
+    "challengeContext": {
+      "policyVersion": "1.1.0",
+      "anchorClaim": "The authors report K_G^C(2)=1/(2sqrt(q(1-q)))=1.186562051814953995..., where q is the unique root in(1/2,1)of arcsin(sqrt(q))=(1+2q)sqrt(q(1-q)), with matching upper/lower bounds and stated nonattainment by nonzero finite matrices.",
+      "significance": {
+        "status": "not_reported",
+        "rationale": "The source pack does not contain a separate exercise, minor, or publishable significance assessment.",
+        "evidenceSourceIds": [
+          "Daily20261219_4427"
+        ],
+        "confidence": "unknown"
+      },
+      "inputs": {
+        "priorTarget": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261219_4427"
+          ]
+        },
+        "advance": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261219_4427"
+          ]
+        },
+        "scope": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261219_4427"
+          ]
+        },
+        "resistance": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261219_4427"
+          ]
+        }
+      },
+      "framingDate": {
+        "status": "not_reported",
+        "rationale": "Dated primary deposit19December2026; earlier author/repository and v1/v2 chronology remains provisional where noted.",
+        "evidenceSourceIds": [
+          "Daily20261219_4427"
+        ]
+      },
+      "solutionDate": {
+        "status": "coded",
+        "value": "2026",
+        "precision": "year",
+        "rationale": "The source ledger records the first solution report.",
+        "evidenceSourceIds": [
+          "Daily20261219_4427"
+        ]
+      },
+      "provisional": true,
+      "superhumanEvidence": {
+        "exactTargetCorrespondence": {
+          "value": "unknown",
+          "rationale": "Target correspondence has not been independently confirmed in the unreviewed v0.2 coding pass.",
+          "evidenceSourceIds": [
+            "Daily20261219_4427"
+          ]
+        },
+        "substantivePriorAttempts": {
+          "value": "unknown",
+          "rationale": "The resistance judgment does not yet supply a second-coder-confirmed count of independent prior attempts.",
+          "evidenceSourceIds": [
+            "Daily20261219_4427"
+          ]
+        }
+      },
+      "derived": {
+        "score": "unknown",
+        "baseCategory": "incomplete",
+        "category": "incomplete",
+        "elapsedYears": "not_reported",
+        "superhumanEligible": false,
+        "qualifyingVerificationEventIds": [],
+        "completionEnvelope": {
+          "policyVersion": "1.1.0",
+          "ruleVersion": "1.0.0",
+          "missingInputs": [
+            "priorTarget",
+            "advance",
+            "scope",
+            "resistance"
+          ],
+          "scoreRange": {
+            "minimum": 0,
+            "maximum": 5
+          },
+          "possibleBaseCategories": [
+            "Expected",
+            "Difficult"
+          ],
+          "possibleFinalCategories": [
+            "Expected",
+            "Difficult"
+          ],
+          "resolution": "ambiguous",
+          "completionInvariantCategory": null
+        }
+      }
+    },
+    "coding": {
+      "coder": "Mathematics Progress v0.2 corpus coding",
+      "assignmentDate": "2026-12-19",
+      "confidence": "low",
+      "rationale": "Source-attributed provisional inclusion; no independent correctness clearance.",
+      "reviewStatus": "unreviewed",
+      "reviewer": "unknown",
+      "notes": "Further checking: Audit the phase-based upper bound, spherical-multiplier lower bound, equality/nonattainment and rigorous interval/integer inequalities. Establish exact order-two target history, novelty, earliest chronology and verification-code scope. This is not the unrestricted complex Grothendieck constant or the previously catalogued general bound in2617. No computation or proof artifact executed. Migration provenance: the source-layer P1 attribution was P1-AI-LED; the published P1 assignment was conservatively downgraded because the decisive generation stage is not reconstructible."
+    }
+  },
+  "4428": {
+    "schemaVersion": "0.2.0",
+    "profile": "minimal",
+    "taxonomyVersion": "0.2.0",
+    "recordRevision": 2,
+    "recordType": "result",
+    "resultId": "result-4428",
+    "sourceIncludedId": "4428",
+    "claim": "For the specified algebraic monic polynomial pair and escaping Zariski-dense orbit pair, the paper reports an effective lower bound log|w^m v^n-beta|>=-C(2+|m|+|n|+h(beta))^9 Delta^36 for positive compatible Bottcher values, with adjusted exponents for arbitrary values and further stated extensions.",
+    "sources": [
+      {
+        "sourceId": "Daily20261219_4428",
+        "sourceType": "paper",
+        "role": "Primary result and challenge-context evidence",
+        "title": "A Lindemann-type measure for Bottcher values — pinned dated primary claim and AI disclosure",
+        "url": "https://hexagonmath.org/2612.04497v1",
+        "accessed": "2026-12-19",
+        "evidenceRelation": "primary_source"
+      }
+    ],
+    "facets": {
+      "mathematics": {
+        "status": "unclassified",
+        "rationale": "The supplied MSC path (11) does not reach a supported M3 code; the former shallow assignment is unpublished until claim-level classification is completed.",
+        "evidenceSourceIds": [
+          "Daily20261219_4428"
+        ],
+        "confidence": "unknown"
+      },
+      "resultApproach": {
+        "r1ContributionFamily": {
+          "status": "coded",
+          "conceptId": "R1-MATHEMATICAL-RESULT",
+          "rationale": "This record contributes a mathematical result whose canonical claim is: For the specified algebraic monic polynomial pair and escaping Zariski-dense orbit pair, the paper reports an effective lower bound log|w^m v^n-beta|>=-C(2+|m|+|n|+h(beta))^9 Delta^36 for positive compatible Bottcher values, with adjusted exponents for arbitrary values and further stated extensions.",
+          "evidenceSourceIds": [
+            "Daily20261219_4428"
+          ],
+          "confidence": "low"
+        },
+        "r2Outcome": {
+          "status": "coded",
+          "polarity": "settled_yes",
+          "completeness": "partial",
+          "rationale": "The bounded theorem or construction is established affirmatively as material partial progress. For the specified algebraic monic polynomial pair and escaping Zariski-dense orbit pair, the paper reports an effective lower bound log|w^m v^n-beta|>=-C(2+|m|+|n|+h(beta))^9 Delta^36 for positive compatible Bottcher values, with adjusted exponents for arbitrary values and further stated extensions.",
+          "evidenceSourceIds": [
+            "Daily20261219_4428"
+          ],
+          "confidence": "low"
+        },
+        "r3ArgumentForms": {
+          "status": "coded",
+          "primaryConceptId": "R3-DIRECT-PROOF",
+          "additionalConceptIds": [],
+          "rationale": "The material argument forms are supported as follows: For the specified algebraic monic polynomial pair and escaping Zariski-dense orbit pair, the paper reports an effective lower bound log|w^m v^n-beta|>=-C(2+|m|+|n|+h(beta))^9 Delta^36 for positive compatible Bottcher values, with adjusted exponents for arbitrary values and further stated extensions.",
+          "evidenceSourceIds": [
+            "Daily20261219_4428"
+          ],
+          "confidence": "low"
+        },
+        "r4SpecialistTechniques": {
+          "status": "not_reported",
+          "rationale": "The Minimal coding pass did not promote a specialist technique into the controlled R4 registry.",
+          "evidenceSourceIds": [
+            "Daily20261219_4428"
+          ],
+          "confidence": "unknown"
+        }
+      },
+      "production": {
+        "p1HumanMachineMode": {
+          "status": "not_reported",
+          "rationale": "The dated primary listing labels the work primarily AI-generated, names Claude and Codex variants, and reports no human understanding. Exact proof-step/model allocation is not disclosed in the accessible record.",
+          "evidenceSourceIds": [
+            "Daily20261219_4428"
+          ],
+          "confidence": "unknown"
+        },
+        "stageTable": [
+          {
+            "stage": "generation",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261219_4428"
+            ]
+          },
+          {
+            "stage": "checking",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261219_4428"
+            ]
+          },
+          {
+            "stage": "write_up",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261219_4428"
+            ]
+          }
+        ],
+        "p2ReasoningRepresentation": {
+          "status": "coded",
+          "conceptId": "P2-MIXED-OR-NOT-REPORTED",
+          "rationale": "The dated primary listing labels the work primarily AI-generated, names Claude and Codex variants, and reports no human understanding. Exact proof-step/model allocation is not disclosed in the accessible record.",
+          "evidenceSourceIds": [
+            "Daily20261219_4428"
+          ],
+          "confidence": "low"
+        },
+        "p3ArchitectureFamily": {
+          "status": "not_reported",
+          "rationale": "The source material does not support a stable architecture-family assignment.",
+          "evidenceSourceIds": [
+            "Daily20261219_4428"
+          ],
+          "confidence": "unknown"
+        },
+        "p4ArchitectureFeatures": {
+          "status": "not_reported",
+          "rationale": "No controlled P4 feature is established by the Minimal source pack.",
+          "evidenceSourceIds": [
+            "Daily20261219_4428"
+          ],
+          "confidence": "unknown"
+        }
+      }
+    },
+    "verification": {
+      "status": "unknown",
+      "events": [],
+      "replayedHere": false,
+      "rationale": "Further checking: Check exclusions of power/Chebyshev cases, compatible coordinate choices, positivity, orbit density and all degree/height constants; inspect the effective escape estimate, Mahler-method hypotheses and claimed inverse-coordinate optimality. Compare earlier transcendence measures and companion-paper overlap, first-public chronology and mathematical AI contribution. No independent proof verification."
+    },
+    "challengeContext": {
+      "policyVersion": "1.1.0",
+      "anchorClaim": "For the specified algebraic monic polynomial pair and escaping Zariski-dense orbit pair, the paper reports an effective lower bound log|w^m v^n-beta|>=-C(2+|m|+|n|+h(beta))^9 Delta^36 for positive compatible Bottcher values, with adjusted exponents for arbitrary values and further stated extensions.",
+      "significance": {
+        "status": "not_reported",
+        "rationale": "The source pack does not contain a separate exercise, minor, or publishable significance assessment.",
+        "evidenceSourceIds": [
+          "Daily20261219_4428"
+        ],
+        "confidence": "unknown"
+      },
+      "inputs": {
+        "priorTarget": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261219_4428"
+          ]
+        },
+        "advance": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261219_4428"
+          ]
+        },
+        "scope": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261219_4428"
+          ]
+        },
+        "resistance": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261219_4428"
+          ]
+        }
+      },
+      "framingDate": {
+        "status": "not_reported",
+        "rationale": "Dated primary deposit19December2026; earlier author/repository and v1/v2 chronology remains provisional where noted.",
+        "evidenceSourceIds": [
+          "Daily20261219_4428"
+        ]
+      },
+      "solutionDate": {
+        "status": "coded",
+        "value": "2026",
+        "precision": "year",
+        "rationale": "The source ledger records the first solution report.",
+        "evidenceSourceIds": [
+          "Daily20261219_4428"
+        ]
+      },
+      "provisional": true,
+      "superhumanEvidence": {
+        "exactTargetCorrespondence": {
+          "value": "unknown",
+          "rationale": "Target correspondence has not been independently confirmed in the unreviewed v0.2 coding pass.",
+          "evidenceSourceIds": [
+            "Daily20261219_4428"
+          ]
+        },
+        "substantivePriorAttempts": {
+          "value": "unknown",
+          "rationale": "The resistance judgment does not yet supply a second-coder-confirmed count of independent prior attempts.",
+          "evidenceSourceIds": [
+            "Daily20261219_4428"
+          ]
+        }
+      },
+      "derived": {
+        "score": "unknown",
+        "baseCategory": "incomplete",
+        "category": "incomplete",
+        "elapsedYears": "not_reported",
+        "superhumanEligible": false,
+        "qualifyingVerificationEventIds": [],
+        "completionEnvelope": {
+          "policyVersion": "1.1.0",
+          "ruleVersion": "1.0.0",
+          "missingInputs": [
+            "priorTarget",
+            "advance",
+            "scope",
+            "resistance"
+          ],
+          "scoreRange": {
+            "minimum": 0,
+            "maximum": 5
+          },
+          "possibleBaseCategories": [
+            "Expected",
+            "Difficult"
+          ],
+          "possibleFinalCategories": [
+            "Expected",
+            "Difficult"
+          ],
+          "resolution": "ambiguous",
+          "completionInvariantCategory": null
+        }
+      }
+    },
+    "coding": {
+      "coder": "Mathematics Progress v0.2 corpus coding",
+      "assignmentDate": "2026-12-19",
+      "confidence": "low",
+      "rationale": "Source-attributed provisional inclusion; no independent correctness clearance.",
+      "reviewStatus": "unreviewed",
+      "reviewer": "unknown",
+      "notes": "Further checking: Check exclusions of power/Chebyshev cases, compatible coordinate choices, positivity, orbit density and all degree/height constants; inspect the effective escape estimate, Mahler-method hypotheses and claimed inverse-coordinate optimality. Compare earlier transcendence measures and companion-paper overlap, first-public chronology and mathematical AI contribution. No independent proof verification."
+    }
+  },
+  "4429": {
+    "schemaVersion": "0.2.0",
+    "profile": "minimal",
+    "taxonomyVersion": "0.2.0",
+    "recordRevision": 2,
+    "recordType": "result",
+    "resultId": "result-4429",
+    "sourceIncludedId": "4429",
+    "claim": "The paper reports that the maximum arithmetic-progression length in B.B for an n-element complex set B is2p_n-Theta(p_n^(2/3)/log(p_n)), with a near-maximal progression eventually containing zero and the stated multiplicative-rank bounds.",
+    "sources": [
+      {
+        "sourceId": "Daily20261219_4429",
+        "sourceType": "paper",
+        "role": "Primary result and challenge-context evidence",
+        "title": "The Longest Arithmetic Progression in a Complex Product Set — pinned dated primary claim and AI disclosure",
+        "url": "https://hexagonmath.org/2612.04484v1",
+        "accessed": "2026-12-19",
+        "evidenceRelation": "primary_source"
+      }
+    ],
+    "facets": {
+      "mathematics": {
+        "status": "unclassified",
+        "rationale": "The supplied MSC path (11) does not reach a supported M3 code; the former shallow assignment is unpublished until claim-level classification is completed.",
+        "evidenceSourceIds": [
+          "Daily20261219_4429"
+        ],
+        "confidence": "unknown"
+      },
+      "resultApproach": {
+        "r1ContributionFamily": {
+          "status": "coded",
+          "conceptId": "R1-MATHEMATICAL-RESULT",
+          "rationale": "This record contributes a mathematical result whose canonical claim is: The paper reports that the maximum arithmetic-progression length in B.B for an n-element complex set B is2p_n-Theta(p_n^(2/3)/log(p_n)), with a near-maximal progression eventually containing zero and the stated multiplicative-rank bounds.",
+          "evidenceSourceIds": [
+            "Daily20261219_4429"
+          ],
+          "confidence": "low"
+        },
+        "r2Outcome": {
+          "status": "coded",
+          "polarity": "settled_yes",
+          "completeness": "partial",
+          "rationale": "The bounded theorem or construction is established affirmatively as material partial progress. The paper reports that the maximum arithmetic-progression length in B.B for an n-element complex set B is2p_n-Theta(p_n^(2/3)/log(p_n)), with a near-maximal progression eventually containing zero and the stated multiplicative-rank bounds.",
+          "evidenceSourceIds": [
+            "Daily20261219_4429"
+          ],
+          "confidence": "low"
+        },
+        "r3ArgumentForms": {
+          "status": "coded",
+          "primaryConceptId": "R3-DIRECT-PROOF",
+          "additionalConceptIds": [],
+          "rationale": "The material argument forms are supported as follows: The paper reports that the maximum arithmetic-progression length in B.B for an n-element complex set B is2p_n-Theta(p_n^(2/3)/log(p_n)), with a near-maximal progression eventually containing zero and the stated multiplicative-rank bounds.",
+          "evidenceSourceIds": [
+            "Daily20261219_4429"
+          ],
+          "confidence": "low"
+        },
+        "r4SpecialistTechniques": {
+          "status": "not_reported",
+          "rationale": "The Minimal coding pass did not promote a specialist technique into the controlled R4 registry.",
+          "evidenceSourceIds": [
+            "Daily20261219_4429"
+          ],
+          "confidence": "unknown"
+        }
+      },
+      "production": {
+        "p1HumanMachineMode": {
+          "status": "coded",
+          "conceptId": "P1-HUMAN-LED-AI-ASSISTED",
+          "rationale": "Jo credits Codex GPT-6.3Astra with substantial mathematical arguments, proof checking, manuscript and Lean/Python checks, with partial human understanding. The primary statement expressly leaves asymptotics and Theorem1.1as a whole outside Lean coverage. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led.",
+          "evidenceSourceIds": [
+            "Daily20261219_4429"
+          ],
+          "confidence": "low",
+          "sourceClaimed": false
+        },
+        "stageTable": [
+          {
+            "stage": "generation",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261219_4429"
+            ]
+          },
+          {
+            "stage": "checking",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261219_4429"
+            ]
+          },
+          {
+            "stage": "write_up",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261219_4429"
+            ]
+          }
+        ],
+        "p2ReasoningRepresentation": {
+          "status": "coded",
+          "conceptId": "P2-MIXED-OR-NOT-REPORTED",
+          "rationale": "Jo credits Codex GPT-6.3Astra with substantial mathematical arguments, proof checking, manuscript and Lean/Python checks, with partial human understanding. The primary statement expressly leaves asymptotics and Theorem1.1as a whole outside Lean coverage.",
+          "evidenceSourceIds": [
+            "Daily20261219_4429"
+          ],
+          "confidence": "low"
+        },
+        "p3ArchitectureFamily": {
+          "status": "not_reported",
+          "rationale": "The source material does not support a stable architecture-family assignment.",
+          "evidenceSourceIds": [
+            "Daily20261219_4429"
+          ],
+          "confidence": "unknown"
+        },
+        "p4ArchitectureFeatures": {
+          "status": "not_reported",
+          "rationale": "No controlled P4 feature is established by the Minimal source pack.",
+          "evidenceSourceIds": [
+            "Daily20261219_4429"
+          ],
+          "confidence": "unknown"
+        }
+      }
+    },
+    "verification": {
+      "status": "unknown",
+      "events": [],
+      "replayedHere": false,
+      "rationale": "Further checking: Audit the unconditional valuation/logarithm rank argument, correction-term construction and asymptotic quantifiers, prior bounds, novelty and earliest release. Six finite Lean bounds do not verify the full asymptotic theorem; inspect their valuation assumptions and correspondence without claiming independent replay. No proof/code artifacts executed."
+    },
+    "challengeContext": {
+      "policyVersion": "1.1.0",
+      "anchorClaim": "The paper reports that the maximum arithmetic-progression length in B.B for an n-element complex set B is2p_n-Theta(p_n^(2/3)/log(p_n)), with a near-maximal progression eventually containing zero and the stated multiplicative-rank bounds.",
+      "significance": {
+        "status": "not_reported",
+        "rationale": "The source pack does not contain a separate exercise, minor, or publishable significance assessment.",
+        "evidenceSourceIds": [
+          "Daily20261219_4429"
+        ],
+        "confidence": "unknown"
+      },
+      "inputs": {
+        "priorTarget": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261219_4429"
+          ]
+        },
+        "advance": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261219_4429"
+          ]
+        },
+        "scope": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261219_4429"
+          ]
+        },
+        "resistance": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261219_4429"
+          ]
+        }
+      },
+      "framingDate": {
+        "status": "not_reported",
+        "rationale": "Dated primary deposit19December2026; earlier author/repository and v1/v2 chronology remains provisional where noted.",
+        "evidenceSourceIds": [
+          "Daily20261219_4429"
+        ]
+      },
+      "solutionDate": {
+        "status": "coded",
+        "value": "2026",
+        "precision": "year",
+        "rationale": "The source ledger records the first solution report.",
+        "evidenceSourceIds": [
+          "Daily20261219_4429"
+        ]
+      },
+      "provisional": true,
+      "superhumanEvidence": {
+        "exactTargetCorrespondence": {
+          "value": "unknown",
+          "rationale": "Target correspondence has not been independently confirmed in the unreviewed v0.2 coding pass.",
+          "evidenceSourceIds": [
+            "Daily20261219_4429"
+          ]
+        },
+        "substantivePriorAttempts": {
+          "value": "unknown",
+          "rationale": "The resistance judgment does not yet supply a second-coder-confirmed count of independent prior attempts.",
+          "evidenceSourceIds": [
+            "Daily20261219_4429"
+          ]
+        }
+      },
+      "derived": {
+        "score": "unknown",
+        "baseCategory": "incomplete",
+        "category": "incomplete",
+        "elapsedYears": "not_reported",
+        "superhumanEligible": false,
+        "qualifyingVerificationEventIds": [],
+        "completionEnvelope": {
+          "policyVersion": "1.1.0",
+          "ruleVersion": "1.0.0",
+          "missingInputs": [
+            "priorTarget",
+            "advance",
+            "scope",
+            "resistance"
+          ],
+          "scoreRange": {
+            "minimum": 0,
+            "maximum": 5
+          },
+          "possibleBaseCategories": [
+            "Expected",
+            "Difficult"
+          ],
+          "possibleFinalCategories": [
+            "Expected",
+            "Difficult"
+          ],
+          "resolution": "ambiguous",
+          "completionInvariantCategory": null
+        }
+      }
+    },
+    "coding": {
+      "coder": "Mathematics Progress v0.2 corpus coding",
+      "assignmentDate": "2026-12-19",
+      "confidence": "low",
+      "rationale": "Source-attributed provisional inclusion; no independent correctness clearance.",
+      "reviewStatus": "unreviewed",
+      "reviewer": "unknown",
+      "notes": "Further checking: Audit the unconditional valuation/logarithm rank argument, correction-term construction and asymptotic quantifiers, prior bounds, novelty and earliest release. Six finite Lean bounds do not verify the full asymptotic theorem; inspect their valuation assumptions and correspondence without claiming independent replay. No proof/code artifacts executed."
+    }
+  },
+  "4430": {
+    "schemaVersion": "0.2.0",
+    "profile": "minimal",
+    "taxonomyVersion": "0.2.0",
+    "recordRevision": 2,
+    "recordType": "result",
+    "resultId": "result-4430",
+    "sourceIncludedId": "4430",
+    "claim": "The paper reports reconstruction up to one simultaneous relabeling of n-state partial reversible-move systems from simultaneous return counts, using words shorter than2n^2and asymptotically O(log(n)/log(log(n)))words per test; under its five-word hypotheses it reports the guarantee through8597states.",
+    "sources": [
+      {
+        "sourceId": "Daily20261219_4430",
+        "sourceType": "paper",
+        "role": "Primary result and challenge-context evidence",
+        "title": "Universal reconstruction of finite systems of reversible moves — pinned dated primary claim and AI disclosure",
+        "url": "https://hexagonmath.org/2612.04501v1",
+        "accessed": "2026-12-19",
+        "evidenceRelation": "primary_source"
+      }
+    ],
+    "facets": {
+      "mathematics": {
+        "status": "unclassified",
+        "rationale": "The supplied MSC path (05) does not reach a supported M3 code; the former shallow assignment is unpublished until claim-level classification is completed.",
+        "evidenceSourceIds": [
+          "Daily20261219_4430"
+        ],
+        "confidence": "unknown"
+      },
+      "resultApproach": {
+        "r1ContributionFamily": {
+          "status": "coded",
+          "conceptId": "R1-MATHEMATICAL-RESULT",
+          "rationale": "This record contributes a mathematical result whose canonical claim is: The paper reports reconstruction up to one simultaneous relabeling of n-state partial reversible-move systems from simultaneous return counts, using words shorter than2n^2and asymptotically O(log(n)/log(log(n)))words per test; under its five-word hypotheses it reports the guarantee through8597states.",
+          "evidenceSourceIds": [
+            "Daily20261219_4430"
+          ],
+          "confidence": "low"
+        },
+        "r2Outcome": {
+          "status": "coded",
+          "polarity": "settled_yes",
+          "completeness": "partial",
+          "rationale": "The bounded theorem or construction is established affirmatively as material partial progress. The paper reports reconstruction up to one simultaneous relabeling of n-state partial reversible-move systems from simultaneous return counts, using words shorter than2n^2and asymptotically O(log(n)/log(log(n)))words per test; under its five-word hypotheses it reports the guarantee through8597states.",
+          "evidenceSourceIds": [
+            "Daily20261219_4430"
+          ],
+          "confidence": "low"
+        },
+        "r3ArgumentForms": {
+          "status": "coded",
+          "primaryConceptId": "R3-DIRECT-PROOF",
+          "additionalConceptIds": [],
+          "rationale": "The material argument forms are supported as follows: The paper reports reconstruction up to one simultaneous relabeling of n-state partial reversible-move systems from simultaneous return counts, using words shorter than2n^2and asymptotically O(log(n)/log(log(n)))words per test; under its five-word hypotheses it reports the guarantee through8597states.",
+          "evidenceSourceIds": [
+            "Daily20261219_4430"
+          ],
+          "confidence": "low"
+        },
+        "r4SpecialistTechniques": {
+          "status": "not_reported",
+          "rationale": "The Minimal coding pass did not promote a specialist technique into the controlled R4 registry.",
+          "evidenceSourceIds": [
+            "Daily20261219_4430"
+          ],
+          "confidence": "unknown"
+        }
+      },
+      "production": {
+        "p1HumanMachineMode": {
+          "status": "coded",
+          "conceptId": "P1-HUMAN-LED-AI-ASSISTED",
+          "rationale": "Reale reports directing the work and reviewing ideas/literature, not every proof step. ChatGPT Astra performed mathematical search and original Lean formalization; Codex edited and ported Theorem1toLean4.37.1. Comparator coverage is source-reported for the stated sufficient bounds and five-word case. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led.",
+          "evidenceSourceIds": [
+            "Daily20261219_4430"
+          ],
+          "confidence": "low",
+          "sourceClaimed": false
+        },
+        "stageTable": [
+          {
+            "stage": "generation",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261219_4430"
+            ]
+          },
+          {
+            "stage": "checking",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261219_4430"
+            ]
+          },
+          {
+            "stage": "write_up",
+            "humanOperations": [
+              "Writing or editorial work described in the production evidence"
+            ],
+            "machineOperations": "not_reported",
+            "reconstructible": true,
+            "evidenceSourceIds": [
+              "Daily20261219_4430"
+            ]
+          }
+        ],
+        "p2ReasoningRepresentation": {
+          "status": "coded",
+          "conceptId": "P2-MIXED-OR-NOT-REPORTED",
+          "rationale": "Reale reports directing the work and reviewing ideas/literature, not every proof step. ChatGPT Astra performed mathematical search and original Lean formalization; Codex edited and ported Theorem1toLean4.37.1. Comparator coverage is source-reported for the stated sufficient bounds and five-word case.",
+          "evidenceSourceIds": [
+            "Daily20261219_4430"
+          ],
+          "confidence": "low"
+        },
+        "p3ArchitectureFamily": {
+          "status": "not_reported",
+          "rationale": "The source material does not support a stable architecture-family assignment.",
+          "evidenceSourceIds": [
+            "Daily20261219_4430"
+          ],
+          "confidence": "unknown"
+        },
+        "p4ArchitectureFeatures": {
+          "status": "not_reported",
+          "rationale": "No controlled P4 feature is established by the Minimal source pack.",
+          "evidenceSourceIds": [
+            "Daily20261219_4430"
+          ],
+          "confidence": "unknown"
+        }
+      }
+    },
+    "verification": {
+      "status": "unknown",
+      "events": [],
+      "replayedHere": false,
+      "rationale": "Further checking: Read exact partial-bijection, shared-start, arity/word and isomorphism hypotheses, small-n conventions and the8597-state parity argument; distinguish the separate successful-start-preserving bound. Verify statement correspondence and genuine novelty versus fixed-point reconstruction literature despite the landing-page reference list being empty, plus earlier Palomar/repository chronology. No artifact execution or independent proof audit."
+    },
+    "challengeContext": {
+      "policyVersion": "1.1.0",
+      "anchorClaim": "The paper reports reconstruction up to one simultaneous relabeling of n-state partial reversible-move systems from simultaneous return counts, using words shorter than2n^2and asymptotically O(log(n)/log(log(n)))words per test; under its five-word hypotheses it reports the guarantee through8597states.",
+      "significance": {
+        "status": "not_reported",
+        "rationale": "The source pack does not contain a separate exercise, minor, or publishable significance assessment.",
+        "evidenceSourceIds": [
+          "Daily20261219_4430"
+        ],
+        "confidence": "unknown"
+      },
+      "inputs": {
+        "priorTarget": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261219_4430"
+          ]
+        },
+        "advance": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261219_4430"
+          ]
+        },
+        "scope": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261219_4430"
+          ]
+        },
+        "resistance": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261219_4430"
+          ]
+        }
+      },
+      "framingDate": {
+        "status": "not_reported",
+        "rationale": "Dated primary deposit19December2026; earlier author/repository and v1/v2 chronology remains provisional where noted.",
+        "evidenceSourceIds": [
+          "Daily20261219_4430"
+        ]
+      },
+      "solutionDate": {
+        "status": "coded",
+        "value": "2026",
+        "precision": "year",
+        "rationale": "The source ledger records the first solution report.",
+        "evidenceSourceIds": [
+          "Daily20261219_4430"
+        ]
+      },
+      "provisional": true,
+      "superhumanEvidence": {
+        "exactTargetCorrespondence": {
+          "value": "unknown",
+          "rationale": "Target correspondence has not been independently confirmed in the unreviewed v0.2 coding pass.",
+          "evidenceSourceIds": [
+            "Daily20261219_4430"
+          ]
+        },
+        "substantivePriorAttempts": {
+          "value": "unknown",
+          "rationale": "The resistance judgment does not yet supply a second-coder-confirmed count of independent prior attempts.",
+          "evidenceSourceIds": [
+            "Daily20261219_4430"
+          ]
+        }
+      },
+      "derived": {
+        "score": "unknown",
+        "baseCategory": "incomplete",
+        "category": "incomplete",
+        "elapsedYears": "not_reported",
+        "superhumanEligible": false,
+        "qualifyingVerificationEventIds": [],
+        "completionEnvelope": {
+          "policyVersion": "1.1.0",
+          "ruleVersion": "1.0.0",
+          "missingInputs": [
+            "priorTarget",
+            "advance",
+            "scope",
+            "resistance"
+          ],
+          "scoreRange": {
+            "minimum": 0,
+            "maximum": 5
+          },
+          "possibleBaseCategories": [
+            "Expected",
+            "Difficult"
+          ],
+          "possibleFinalCategories": [
+            "Expected",
+            "Difficult"
+          ],
+          "resolution": "ambiguous",
+          "completionInvariantCategory": null
+        }
+      }
+    },
+    "coding": {
+      "coder": "Mathematics Progress v0.2 corpus coding",
+      "assignmentDate": "2026-12-19",
+      "confidence": "low",
+      "rationale": "Source-attributed provisional inclusion; no independent correctness clearance.",
+      "reviewStatus": "unreviewed",
+      "reviewer": "unknown",
+      "notes": "Further checking: Read exact partial-bijection, shared-start, arity/word and isomorphism hypotheses, small-n conventions and the8597-state parity argument; distinguish the separate successful-start-preserving bound. Verify statement correspondence and genuine novelty versus fixed-point reconstruction literature despite the landing-page reference list being empty, plus earlier Palomar/repository chronology. No artifact execution or independent proof audit. Migration provenance: the source-layer P1 attribution was P1-AI-LED; the published P1 assignment was conservatively downgraded because the decisive generation stage is not reconstructible."
     }
   }
 }
