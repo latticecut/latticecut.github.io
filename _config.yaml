@@ -68,7 +68,7 @@ defaults:
 # collection rather than being processed as Jekyll content.
 exclude:
   # BEGIN managed AI-math runtime exclusions
-  # Retained: 80fbaa788751259ac5767f18 bab45d0301ef6ccb452c20b2
+  # Retained: 1d0857af36ad90c734d307d1 80fbaa788751259ac5767f18
   # Historical snapshots remain in Git; deploy only current + previous.
   - projects/ai-math/data/runtime/0246bbe9d04b89fe685d115f
   - projects/ai-math/data/runtime/0479e47bb4aff1b3684be6d0
@@ -91,6 +91,7 @@ exclude:
   - projects/ai-math/data/runtime/98933631225b832cd3407024
   - projects/ai-math/data/runtime/9bddb70d8a10a2e20d57d2ee
   - projects/ai-math/data/runtime/a1bb4471dc027734bf968fa4
+  - projects/ai-math/data/runtime/bab45d0301ef6ccb452c20b2
   - projects/ai-math/data/runtime/bc62a2f2176a57c09ead2086
   - projects/ai-math/data/runtime/c1cf6d175a5f4caadc0531f1
   - projects/ai-math/data/runtime/cd95591fd2761de8e83a5628

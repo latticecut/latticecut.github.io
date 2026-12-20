@@ -68579,5 +68579,176 @@
       "uniqueIdentities": 116476
     },
     "mandatorySourceRechecks": "Anthropic visible article text unchanged despite raw-page hash change; Kato, Landis and Sendov primary bytes equal their preceding successful snapshots. No new mathematical verification established. ArXivmath/CSdaily lists and RSS, Palomar, OpenAIhistory and Rule30feed captured durably."
+  },
+  {
+    "id": "2026-12-19-daily-evidence-refresh",
+    "recordedAt": "2026-12-20",
+    "refreshedThrough": "2026-12-19",
+    "runDateEuropeLondon": "2026-12-09",
+    "collectionEnded": "2026-08-20",
+    "entryCount": 4359,
+    "claimCount": 4361,
+    "evidenceCutoff": "2026-12-09",
+    "model": null,
+    "modelStatus": "Runtime model identifier not surfaced",
+    "summary": "Nine conservative provisional primary reports; bounded historical inventory recovery, no continuous-cutoff advance.",
+    "changes": [
+      "Add4422–4430as provisional source-reported mathematical packages; no existing-record clearance."
+    ],
+    "coverageNote": "Continuous collectionEnded stays20August2026. Official monthly math inventory retrieval failed404; a bounded official API first-submission inventory recovered1092unique entries for21–25August with exact date selectors/count, but historical public-announcement and replacement continuity and other lanes are not reconciled. Five identities missing from the modified-record inbox include four December IDs, demonstrating held/late-release ambiguity. No completed public-coverage interval or cutoff advance is asserted. Scheduled19Decemberrun continued after midnight; recordedAt20Decemberreflects processing time, while refreshedThrough19Decemberand the window reflect the actual source-check day. No complete20Decembercoverage is asserted.",
+    "includeConfirmed": [],
+    "includeFlagged": [
+      "4422",
+      "4423",
+      "4424",
+      "4425",
+      "4426",
+      "4427",
+      "4428",
+      "4429",
+      "4430"
+    ],
+    "provisionalIds": [
+      "4422",
+      "4423",
+      "4424",
+      "4425",
+      "4426",
+      "4427",
+      "4428",
+      "4429",
+      "4430",
+      "4419"
+    ],
+    "existingRecordChanges": [
+      {
+        "id": "4419",
+        "primary": "https://hexagonmath.org/2612.02665v2",
+        "reason": "19December primary v2 recheck: the same Artin-holomorphy/ERH and mean-square claims remain source-reported, with OpenAI tensor inputs still imported and Lean formalization still in progress. The v2 landing page does not establish a completed formal proof, independent verification or clearer claim-level AI allocation. Keep provisional status and the recorded input/novelty/chronology questions."
+      }
+    ],
+    "recordDecisions": [
+      {
+        "id": "4422",
+        "disposition": "include_flagged",
+        "primary": "https://hexagonmath.org/2612.04505v1",
+        "reason": "Audit the broad Banach-space hypothesis against classical James-tree/non-Asplund examples, distinguish Frechet from Gateaux differentiability and a fixed norm from renorming, and inspect the exposure-to-dentability implication. Recover the full eight-page proof, novelty, earlier public chronology and claim-level AI role. This is an unverified source claim, not an established general theorem."
+      },
+      {
+        "id": "4423",
+        "disposition": "include_flagged",
+        "primary": "https://hexagonmath.org/2612.04504v1",
+        "reason": "Audit all-size component and Hilbert-scheme correspondence, the polynomial-ring linear system and dimension bounds, and novelty/earliest chronology. The linked Lean project reportedly proves only nonradicality and existence of a generically nonreduced component in size32, not the full component theorem or every size>=29. No proof artifact was executed."
+      },
+      {
+        "id": "4424",
+        "disposition": "include_flagged",
+        "primary": "https://hexagonmath.org/2612.04500v2",
+        "reason": "Read the precise integral/phase family, lower-bound rank argument, K3 period identification and electric-transfer norm/uniformity hypotheses. Reconcile v1/v2 and Zenodo first-public chronology, novelty and exact checked-statement correspondence. Do not promote selected symbolic, numerical or Lean checks into full proof verification."
+      },
+      {
+        "id": "4425",
+        "disposition": "include_flagged",
+        "primary": "https://hexagonmath.org/2612.04488v1",
+        "reason": "Audit exact quantifiers, exceptional intervals, shifted-cell unions, effective nu, termination and the elementary scope of Appendix A; verify tensor/height inputs and Appendix B correspondence. Compare the imported OpenAI argument and earlier RH packages to establish a separately qualifying new lemma or proof contribution, not merely known-mathematics formalization. No independent end-to-end verification or proof execution."
+      },
+      {
+        "id": "4426",
+        "disposition": "include_flagged",
+        "primary": "https://hexagonmath.org/2612.04496v1",
+        "reason": "Read exact small-height, unrelatedness, sparse-relation and parameter-field hypotheses, computability and optimal-subvariety enumeration. Distinguish the source-described easy qualitative special case from new effective bounds and from unrestricted Zilber-Pink. Check prior results, earliest public chronology and mathematical AI allocation; no independent proof review established."
+      },
+      {
+        "id": "4427",
+        "disposition": "include_flagged",
+        "primary": "https://hexagonmath.org/2612.04502v1",
+        "reason": "Audit the phase-based upper bound, spherical-multiplier lower bound, equality/nonattainment and rigorous interval/integer inequalities. Establish exact order-two target history, novelty, earliest chronology and verification-code scope. This is not the unrestricted complex Grothendieck constant or the previously catalogued general bound in2617. No computation or proof artifact executed."
+      },
+      {
+        "id": "4428",
+        "disposition": "include_flagged",
+        "primary": "https://hexagonmath.org/2612.04497v1",
+        "reason": "Check exclusions of power/Chebyshev cases, compatible coordinate choices, positivity, orbit density and all degree/height constants; inspect the effective escape estimate, Mahler-method hypotheses and claimed inverse-coordinate optimality. Compare earlier transcendence measures and companion-paper overlap, first-public chronology and mathematical AI contribution. No independent proof verification."
+      },
+      {
+        "id": "4429",
+        "disposition": "include_flagged",
+        "primary": "https://hexagonmath.org/2612.04484v1",
+        "reason": "Audit the unconditional valuation/logarithm rank argument, correction-term construction and asymptotic quantifiers, prior bounds, novelty and earliest release. Six finite Lean bounds do not verify the full asymptotic theorem; inspect their valuation assumptions and correspondence without claiming independent replay. No proof/code artifacts executed."
+      },
+      {
+        "id": "4430",
+        "disposition": "include_flagged",
+        "primary": "https://hexagonmath.org/2612.04501v1",
+        "reason": "Read exact partial-bijection, shared-start, arity/word and isomorphism hypotheses, small-n conventions and the8597-state parity argument; distinguish the separate successful-start-preserving bound. Verify statement correspondence and genuine novelty versus fixed-point reconstruction literature despite the landing-page reference list being empty, plus earlier Palomar/repository chronology. No artifact execution or independent proof audit."
+      },
+      {
+        "id": "4419",
+        "disposition": "include_flagged",
+        "primary": "https://hexagonmath.org/2612.02665v2",
+        "reason": "19December primary v2 recheck: the same Artin-holomorphy/ERH and mean-square claims remain source-reported, with OpenAI tensor inputs still imported and Lean formalization still in progress. The v2 landing page does not establish a completed formal proof, independent verification or clearer claim-level AI allocation. Keep provisional status and the recorded input/novelty/chronology questions."
+      }
+    ],
+    "quarantinedCandidates": [
+      {
+        "primary": "https://hexagonmath.org/2612.04072v1",
+        "reason": "Prior related Turing-equivalence package identity/priority concern remains unresolved; no duplicate row."
+      },
+      {
+        "primary": "https://airr.science/papers/ARR-2026-12YWQGRDNN8WEVSV/versions/v1/",
+        "reason": "Prior source-ownership/package-identity concern remains unresolved; no row."
+      }
+    ],
+    "excludedCandidates": [
+      {
+        "id": "2106.06060",
+        "version": "v4",
+        "disposition": "exclude",
+        "primary_url": "https://arxiv.org/html/2106.06060v4",
+        "reason": "The primary abstract studies a deep-RL policymaker empirically for market externalities. Retained AI signals are bibliography/conference names, not AI mathematical proof discovery. No separately qualifying bounded mathematical result with direct proof-production attribution established in this version."
+      },
+      {
+        "id": "2310.12032",
+        "version": "v4",
+        "disposition": "exclude",
+        "primary_url": "https://arxiv.org/html/2310.12032v4",
+        "reason": "The paper derives and evaluates a Gaussian-process model; the three retained AI signals are AISTATS references, not a primary attribution of AI-assisted mathematical reasoning. Exclude this citation-only signal, not all future versions."
+      },
+      {
+        "id": "2403.14830",
+        "version": "v2",
+        "disposition": "exclude",
+        "primary_url": "https://arxiv.org/html/2403.14830v2",
+        "reason": "AI denotes the deep-clustering research object and cited venues. The primary abstract describes an evaluation framework and experiments; the retained contexts do not attribute a qualifying mathematical proof/result to AI assistance."
+      }
+    ],
+    "sourceRechecks": "Nine new primary records/provenance read. Current Liu4419v2checked: same bounded claims and formalization still in progress; safe record/reference/owning-overlay update retains provisional status. Recent4397and4418rechecks failed503and remain unresolved; no clearance inferred. Existing canonical references and all other ledger rows preserved.",
+    "retrievalFailures": [
+      "Official August monthly math-list endpoint404; bounded official API fallback succeeded but is not an announcement inventory.",
+      "One additional bounded PDF extraction failure retained as a version gap, not a negative decision.",
+      "Current Remeslennikov4397and sphere-packing4418landing pages returned503; no status clearance or correction was inferred. Their failures do not affect the nine independently retrieved new reports."
+    ],
+    "artifactsExecuted": false,
+    "searchWindow": {
+      "start": "2026-12-13",
+      "end": "2026-12-19",
+      "basis": "Europe/London scheduled19Decemberrun; completion may continue after midnight."
+    },
+    "coverageProgress": {
+      "newVersionScreens": 50,
+      "newKeywordNegative": 9,
+      "newSignals": 40,
+      "newVersionGaps": 1,
+      "newSignalAdjudications": 3,
+      "remainingPending": 135617,
+      "remainingSignals": 265,
+      "remainingVersionGaps": 11,
+      "firstSubmissionInventoryCount": 1092,
+      "firstSubmissionInventoryComplete": true,
+      "announcementInventoryComplete": false,
+      "replacementInventoryComplete": false,
+      "sourceSelectorWarnings": 10
+    },
+    "mandatorySourceRechecks": "Anthropic visible article text unchanged despite raw-page hash change; Kato, Landis and Sendov primary bytes equal their preceding successful snapshots. No new mathematical verification established. ArXivmath/CSdaily lists and RSS, Palomar, OpenAIhistory and Rule30feed captured durably."
   }
 ]
