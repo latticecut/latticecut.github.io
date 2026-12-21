@@ -236832,5 +236832,51 @@
         }
       }
     ]
+  },
+  {
+    "version": "1.2.0",
+    "assessedAt": "2026-12-21",
+    "snapshotHash": "a70ee4563d0a735e77e14fc76af1391f4478322b4fbd4391bbce1dcb1af5cb0d",
+    "changes": [
+      {
+        "id": "4431",
+        "from": null,
+        "to": {
+          "category": "Superhuman",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "frontierContribution": {
+            "status": "material",
+            "role": "Shared (reported)",
+            "rationale": "The dated primary explicitly credits Codex, Gemini and Claude with proof discovery as well as Lean formalization, rather than only writing or after-the-fact formalization.",
+            "evidenceSourceIds": [
+              "Daily20261221_4431"
+            ],
+            "sourceHash": "fd74ad6d40fb98850af5d6d790121248e5b2807710c96394744ba77779018d51",
+            "assessedAt": "2026-12-21",
+            "evidenceSummary": "Primary author comments explicitly attribute proof discovery and formalization to the named AI systems; human direction is retained, and no independent verification is claimed."
+          },
+          "rationale": "The primary explicitly claims complete settlement of Marks2017Conjecture3.15 on the universal treeable relation, distinguishing it from Steifer's concurrent nonuniversality theorem. The exact long-standing target supports a frontier judgment, while concurrent priority and earlier repository chronology remain substantive uncertainty; correctness is a separate question.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The exact2017Marks universal-treeable nonreducibility target before the18December2026report.",
+          "sourceHash": "fd74ad6d40fb98850af5d6d790121248e5b2807710c96394744ba77779018d51",
+          "assessedAt": "2026-12-21",
+          "contribution": {
+            "label": "Shared (reported)",
+            "basis": "individual source reading; reported allocation, not reconstructed",
+            "rationale": "The dated primary explicitly credits Codex, Gemini and Claude with proof discovery as well as Lean formalization, rather than only writing or after-the-fact formalization."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-18",
+            "reportedDate": "2026-12-18",
+            "dateBasis": "Retained18December primary discovery, pinned Hexagonv1dated18December; earlier repository chronology unconfirmed.",
+            "originalPublicationDate": null,
+            "collectionKind": "date-uncertain"
+          }
+        }
+      }
+    ]
   }
 ]
