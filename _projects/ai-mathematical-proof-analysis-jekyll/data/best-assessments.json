@@ -2,23 +2,23 @@
   "_meta": {
     "version": "1.2.0",
     "assessedAt": "2026-12-21",
-    "recordCount": 4362,
-    "sourceHash": "e3309186e07f1dc7970219e400b326ce1e03af60e3e155044df411ca4c4247f0",
+    "recordCount": 4364,
+    "sourceHash": "0064263b8e5b25a0873348cc4629546b9e0fb5604d1984f33781ed4ab127ad13",
     "method": "Transparent batch triage plus source-pinned individual AI assessments and contribution readings; no new proof verification or human review",
-    "individuallyAssessed": 3671,
+    "individuallyAssessed": 3673,
     "frontierContributionReviews": 564,
     "comparator": "The human mathematical frontier immediately before the report. Ordinary specialist research is Expected; substantial non-routine work is Difficult; a reported complete settlement of a genuinely open long-standing target crosses that task-specific frontier. A timed human comparison is not required.",
     "counts": {
       "Expected": 1855,
-      "Difficult": 1846,
+      "Difficult": 1848,
       "Superhuman": 568,
       "Unassessed": 93
     },
     "bandCounts": {
       "assigned:Expected": 107,
       "candidate:Expected": 1748,
-      "assigned:Difficult": 607,
-      "candidate:Difficult": 1239,
+      "assigned:Difficult": 608,
+      "candidate:Difficult": 1240,
       "assigned:Superhuman": 535,
       "candidate:Superhuman": 33,
       "candidate:unresolved": 93
@@ -154894,6 +154894,71 @@
       },
       "reviewReasons": [
         "Apparent breakthrough: check human comparator, novelty, proof scope and AI contribution"
+      ]
+    },
+    "4432": {
+      "category": "Difficult",
+      "confidence": "medium",
+      "rationale": "The source reports non-routine bounded progress, not unrestricted Polya or a new settlement of the main Boyle-Handelman target. Comparator scope, novelty and prior chronology remain material checks; correctness is a separate question.",
+      "alternatives": [
+        "Expected"
+      ],
+      "comparator": "The specialist frontier before the dated primary report: A Quantitative Dirichlet Pólya Inequality for Eccentric Annuli",
+      "evidenceSourceIds": [
+        "Daily20261221Night_4432"
+      ],
+      "sourceHash": "104302bbf5b0bc139b0cbc638a165aba88e67e3426790c4e1b595f3259108627",
+      "assessedAt": "2026-12-21",
+      "method": "individual-AI-assessment",
+      "inclusionConcern": "Audit the scattering-phase/Bessel weighted counting argument, uniformity near tangency and thin annuli, strict inequalities and finite integer checks. Compare earlier concentric-annulus and spherical-shell results; this is not unrestricted planar Polya. Establish prior chronology, novelty, exact model allocation and independent correctness; no artifact was executed.",
+      "placement": "best-estimate",
+      "contribution": {
+        "label": "Human-led / AI assisting",
+        "basis": "coded allocation",
+        "rationale": "The dated primary provenance says human-directed AI systems developed the proofs and wrote/reviewed the paper; ChatGPT, Codex and Astra6.2/6.3are listed. No human review of the mathematics is reported. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+      },
+      "collection": {
+        "firstCollectedDate": "2026-12-21",
+        "reportedDate": "2026-12-20",
+        "originalPublicationDate": null,
+        "dateBasis": "Dated primary version; earliest retained discovery2026-12-21; earlier public chronology unresolved.",
+        "collectionKind": "date-uncertain"
+      },
+      "reviewReasons": [
+        "Audit the scattering-phase/Bessel weighted counting argument, uniformity near tangency and thin annuli, strict inequalities and finite integer checks. Compare earlier concentric-annulus and spherical-shell results; this is not unrestricted planar Polya. Establish prior chronology, novelty, exact model allocation and independent correctness; no artifact was executed."
+      ]
+    },
+    "4433": {
+      "category": "Difficult",
+      "confidence": "low",
+      "rationale": "The source reports non-routine bounded progress, not unrestricted Polya or a new settlement of the main Boyle-Handelman target. Comparator scope, novelty and prior chronology remain material checks; correctness is a separate question.",
+      "alternatives": [
+        "Expected"
+      ],
+      "comparator": "The specialist frontier before the dated primary report: Sharp Spectral-Gap Barriers, Conjecture Falsification, and Birkhoff Dimension Jumps in the Nonnegative Inverse Eigenvalue Problem",
+      "evidenceSourceIds": [
+        "Daily20261221Night_4433"
+      ],
+      "sourceHash": "30a30f9241745dada4ab3a89dba9f941b10754c5a803842562c810d12b34d723",
+      "assessedAt": "2026-12-21",
+      "method": "individual-AI-assessment",
+      "inclusionConcern": "Audit all-order trace positivity and the exact parameter ranges, spectral-gap comparison and dimension bounds in the full manuscript; the displayed hypotheses are compatible, and no contradiction is established here. Check matrix/certificate and26-declaration correspondence, novelty, earlier chronology and AI mathematical materiality. The stable primary identifies author and AI disclosure, resolving the prior minimum identity/connection gap, but artifact ownership and independent proof verification remain open. No proof/code was executed.",
+      "placement": "tentative",
+      "contribution": {
+        "label": "Not established",
+        "basis": "insufficient allocation evidence",
+        "rationale": "The permanent v1 record directly acknowledges preparation and verification in Eriksson's Autonomous Frontier Research Lab using Google Antigravity, and reports26Init-only Lean declarations and model screening. Exact mathematical human/model allocation is not established; model screening is not peer review."
+      },
+      "collection": {
+        "firstCollectedDate": "2026-12-10",
+        "reportedDate": "2026-12-09",
+        "originalPublicationDate": null,
+        "dateBasis": "Dated primary version; earliest retained discovery2026-12-10; earlier public chronology unresolved.",
+        "collectionKind": "date-uncertain"
+      },
+      "reviewReasons": [
+        "Audit all-order trace positivity and the exact parameter ranges, spectral-gap comparison and dimension bounds in the full manuscript; the displayed hypotheses are compatible, and no contradiction is established here. Check matrix/certificate and26-declaration correspondence, novelty, earlier chronology and AI mathematical materiality. The stable primary identifies author and AI disclosure, resolving the prior minimum identity/connection gap, but artifact ownership and independent proof verification remain open. No proof/code was executed.",
+        "AI contribution not established"
       ]
     },
     "deletion-codes-2025:binary-two-deletion": {

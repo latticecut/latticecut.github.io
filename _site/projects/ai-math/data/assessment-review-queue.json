@@ -34629,6 +34629,27 @@
       ]
     },
     {
+      "id": "4432",
+      "category": "Difficult",
+      "confidence": "medium",
+      "placement": "best-estimate",
+      "priority": 1,
+      "reasons": [
+        "Audit the scattering-phase/Bessel weighted counting argument, uniformity near tangency and thin annuli, strict inequalities and finite integer checks. Compare earlier concentric-annulus and spherical-shell results; this is not unrestricted planar Polya. Establish prior chronology, novelty, exact model allocation and independent correctness; no artifact was executed."
+      ]
+    },
+    {
+      "id": "4433",
+      "category": "Difficult",
+      "confidence": "low",
+      "placement": "tentative",
+      "priority": 1,
+      "reasons": [
+        "Audit all-order trace positivity and the exact parameter ranges, spectral-gap comparison and dimension bounds in the full manuscript; the displayed hypotheses are compatible, and no contradiction is established here. Check matrix/certificate and26-declaration correspondence, novelty, earlier chronology and AI mathematical materiality. The stable primary identifies author and AI disclosure, resolving the prior minimum identity/connection gap, but artifact ownership and independent proof verification remain open. No proof/code was executed.",
+        "AI contribution not established"
+      ]
+    },
+    {
       "id": "gpt5-science-2025:erdos-848",
       "category": "Superhuman",
       "confidence": "high",

@@ -68811,5 +68811,68 @@
       "replacementInventoryComplete": false
     },
     "mandatorySourceRechecks": "Anthropic visible article text unchanged despite raw-page hash change; Kato, Landis and Sendov primary bytes equal their preceding successful snapshots. No new mathematical verification established. ArXivmath/CSdaily lists and RSS, Palomar, OpenAIhistory and Rule30feed captured durably."
+  },
+  {
+    "id": "2026-12-21-z-nightly-evidence-refresh",
+    "recordedAt": "2026-12-21",
+    "refreshedThrough": "2026-12-21",
+    "runDateEuropeLondon": "2026-12-09",
+    "collectionEnded": "2026-08-20",
+    "entryCount": 4362,
+    "claimCount": 4364,
+    "evidenceCutoff": "2026-12-09",
+    "model": null,
+    "modelStatus": "Runtime model identifier not surfaced",
+    "summary": "Two previously quarantined primary reports recovered and conservatively included; continuous coverage unchanged.",
+    "changes": [
+      "Add4432eccentric-annulus bound and4433AIRRmatrix/spectral-gap package as provisional reports. Existing4407is not automatically contradicted."
+    ],
+    "coverageNote": "Retain20August2026cutoff. Two queued sources resolved, but the1092-entry21–25August first-submission inventory does not reconcile historical public announcements/replacements. Ten selector warnings and large pending version/signal queues remain; this is partial discovery, not a completed rolling or historical scan.",
+    "includeConfirmed": [],
+    "includeFlagged": [
+      "4432",
+      "4433"
+    ],
+    "provisionalIds": [
+      "4432",
+      "4433"
+    ],
+    "existingRecordChanges": [],
+    "recordDecisions": [
+      {
+        "id": "4432",
+        "primary": "https://hexagonmath.org/2612.04805v1",
+        "disposition": "include_flagged",
+        "reason": "Audit the scattering-phase/Bessel weighted counting argument, uniformity near tangency and thin annuli, strict inequalities and finite integer checks. Compare earlier concentric-annulus and spherical-shell results; this is not unrestricted planar Polya. Establish prior chronology, novelty, exact model allocation and independent correctness; no artifact was executed."
+      },
+      {
+        "id": "4433",
+        "primary": "https://airr.science/papers/ARR-2026-12YWQGRDNN8WEVSV/versions/v1/",
+        "disposition": "include_flagged",
+        "reason": "Audit all-order trace positivity and the exact parameter ranges, spectral-gap comparison and dimension bounds in the full manuscript; the displayed hypotheses are compatible, and no contradiction is established here. Check matrix/certificate and26-declaration correspondence, novelty, earlier chronology and AI mathematical materiality. The stable primary identifies author and AI disclosure, resolving the prior minimum identity/connection gap, but artifact ownership and independent proof verification remain open. No proof/code was executed."
+      }
+    ],
+    "quarantinedCandidates": [],
+    "excludedCandidates": [],
+    "sourceRechecks": "Pinned annulus primary now recovered with responsible author/date and explicit AI proof provenance. Stable AIRRv1responsible author, bounded claims and AI disclosure recovered; correctness and statement correspondence remain flagged. Prior Tanaka source already published4431; no duplicate.",
+    "retrievalFailures": [
+      "Earlier browser-only annulus rendering failure recovered by inert primary HTTP. Mandatory feed outcomes retained separately; no inference of exhaustive coverage."
+    ],
+    "artifactsExecuted": false,
+    "searchWindow": {
+      "start": "2026-12-15",
+      "end": "2026-12-21",
+      "basis": "Europe/London"
+    },
+    "coverageProgress": {
+      "newVersionScreens": 0,
+      "newSignalAdjudications": 0,
+      "queuedSourcesReleased": 2,
+      "firstSubmissionInventoryCount": 1092,
+      "announcementInventoryComplete": false,
+      "replacementInventoryComplete": false,
+      "sourceSelectorWarnings": 10
+    },
+    "mandatorySourceRechecks": "Anthropic visible article text unchanged despite raw-page hash change; Kato, Landis and Sendov primary bytes equal their preceding successful snapshots. No new mathematical verification established. ArXivmath/CSdaily lists and RSS, Palomar, OpenAIhistory and Rule30feed captured durably."
   }
 ]
