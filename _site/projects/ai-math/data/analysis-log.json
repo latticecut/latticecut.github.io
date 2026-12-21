@@ -68750,5 +68750,66 @@
       "sourceSelectorWarnings": 10
     },
     "mandatorySourceRechecks": "Anthropic visible article text unchanged despite raw-page hash change; Kato, Landis and Sendov primary bytes equal their preceding successful snapshots. No new mathematical verification established. ArXivmath/CSdaily lists and RSS, Palomar, OpenAIhistory and Rule30feed captured durably."
+  },
+  {
+    "id": "2026-12-21-daily-evidence-refresh",
+    "recordedAt": "2026-12-21",
+    "refreshedThrough": "2026-12-21",
+    "runDateEuropeLondon": "2026-12-09",
+    "collectionEnded": "2026-08-20",
+    "entryCount": 4360,
+    "claimCount": 4362,
+    "evidenceCutoff": "2026-12-09",
+    "model": null,
+    "modelStatus": "Runtime model identifier not surfaced",
+    "summary": "Resolve the Marks/treeable package identity quarantine as a separately bounded provisional report; historical coverage remains partial.",
+    "changes": [
+      "Add4431as provisional; related4405remains unchanged."
+    ],
+    "coverageNote": "Cutoff remains20August2026. Prior1092-entry21–25August first-submission inventory is retained; announcement/replacement continuity and10selector warnings remain unresolved. This run is a partial source refresh, not complete rolling-window or historical coverage.",
+    "includeConfirmed": [],
+    "includeFlagged": [
+      "4431"
+    ],
+    "provisionalIds": [
+      "4431"
+    ],
+    "existingRecordChanges": [],
+    "recordDecisions": [
+      {
+        "id": "4431",
+        "disposition": "include_flagged",
+        "primary": "https://hexagonmath.org/2612.04072v1",
+        "reason": "Check the exact treeable target against Marks2017Conjecture3.15 and the concurrent Steifer result, first-public repository chronology, complete Lean statement/axiom correspondence and author-linked artifact ownership. The primary claims full end-to-end Lean coverage, not independently replayed here. AI auditing is not independent human review; correctness and novelty remain unverified."
+      }
+    ],
+    "quarantinedCandidates": [
+      {
+        "primary": "https://airr.science/papers/ARR-2026-12YWQGRDNN8WEVSV/versions/v1/",
+        "reason": "Safe source ownership and exact related-package identity still require reconciliation."
+      },
+      {
+        "primary": "https://hexagonmath.org/2612.04805v1",
+        "reason": "New eccentric-annulus lead: web landing-page/PDF renderer inaccessible; complete primary authorship/provenance/AI role must be recovered before inclusion."
+      }
+    ],
+    "excludedCandidates": [],
+    "sourceRechecks": "Tanaka primaryv1re-read and compared with4405; primary explicitly distinguishes the treeable target from Steifer nonuniversality. No downloaded artifacts executed. Mandatory endpoints captured separately; source-level retrieval outcomes retained.",
+    "retrievalFailures": [],
+    "artifactsExecuted": false,
+    "searchWindow": {
+      "start": "2026-12-15",
+      "end": "2026-12-21",
+      "basis": "Europe/London"
+    },
+    "coverageProgress": {
+      "newVersionScreens": 0,
+      "newSignalAdjudications": 0,
+      "sourceSelectorWarnings": 10,
+      "firstSubmissionInventoryCount": 1092,
+      "announcementInventoryComplete": false,
+      "replacementInventoryComplete": false
+    },
+    "mandatorySourceRechecks": "Anthropic visible article text unchanged despite raw-page hash change; Kato, Landis and Sendov primary bytes equal their preceding successful snapshots. No new mathematical verification established. ArXivmath/CSdaily lists and RSS, Palomar, OpenAIhistory and Rule30feed captured durably."
   }
 ]

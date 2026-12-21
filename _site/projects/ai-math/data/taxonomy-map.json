@@ -6,9 +6,9 @@
     "completionEnvelopeRuleVersion": "1.0.0",
     "legacyChallengePolicyVersion": "0.1.0 (legacy source-history fields only)",
     "classificationUnit": "mathematical result",
-    "corpusStatus": "4359 source-included, AI-coded, unreviewed",
+    "corpusStatus": "4360 source-included, AI-coded, unreviewed",
     "scope": "Source-included, AI-coded, unreviewed v0.2 result corpus with ten retained Full profiles and evidence-backed Minimal profiles for every other result.",
-    "sourceIncludedCount": 4359,
+    "sourceIncludedCount": 4360,
     "sourceIdAliases": {
       "25--1": "deletion-codes-2025:binary-two-deletion",
       "25--2": "alphaevolve-2025:matrix-4x4",
@@ -31,14 +31,14 @@
       "25--19": "human-ai-itp-2025:grover-retraction",
       "25--20": "extremal-descendant-2025:integrals"
     },
-    "recordCount": 4361,
+    "recordCount": 4362,
     "fullRecordCount": 10,
-    "minimalRecordCount": 4351,
-    "pendingTaxonomyCount": 3958,
+    "minimalRecordCount": 4352,
+    "pendingTaxonomyCount": 3959,
     "substantivelyCodedRecordCount": 403,
     "replayedHereCount": 0,
     "completionInvariantIncompleteCount": 180,
-    "ambiguousIncompleteCount": 4081,
+    "ambiguousIncompleteCount": 4082,
     "structurallyIncompleteCount": 0,
     "superhumanAssignedCount": 47,
     "superhumanReachableIncompleteCount": 24,
@@ -48,14 +48,14 @@
     "multiClaimSourceCount": 2,
     "unusedFutureOverlayCount": 0,
     "sourceCorpusCollectionEnded": "2026-08-20",
-    "sourceCorpusRefreshedThrough": "2026-12-19",
-    "sourceCoverageNote": "Continuous collectionEnded stays20August2026. Official monthly math inventory retrieval failed404; a bounded official API first-submission inventory recovered1092unique entries for21–25August with exact date selectors/count, but historical public-announcement and replacement continuity and other lanes are not reconciled. Five identities missing from the modified-record inbox include four December IDs, demonstrating held/late-release ambiguity. No completed public-coverage interval or cutoff advance is asserted. Scheduled19Decemberrun continued after midnight; recordedAt20Decemberreflects processing time, while refreshedThrough19Decemberand the window reflect the actual source-check day. No complete20Decembercoverage is asserted.",
+    "sourceCorpusRefreshedThrough": "2026-12-21",
+    "sourceCoverageNote": "Cutoff remains20August2026. Prior1092-entry21–25August first-submission inventory is retained; announcement/replacement continuity and10selector warnings remain unresolved. This run is a partial source refresh, not complete rolling-window or historical coverage.",
     "reviewedCorrectionSetId": "reviewed-source-corrections-2026-10-30",
     "reviewedCorrectionCount": 176,
     "sourceSnapshot": {
-      "scoredLedgerSha256": "c0e20f089d08eac109520e910611a0cb723d73fdf2defe06621e294de5c5ad6d",
-      "referenceMapSha256": "941fc905891bc53f92a8ac665c2a5938d77507baf3704cd6b78d1d8fd4a407cf",
-      "analysisLogSha256": "8038302c068ae5adcebab1495c3ec6e1348ad46d9c12a8c7c8cfb3389cf07654"
+      "scoredLedgerSha256": "fe6dc8360deeb237bac0c1cde1ab25f3089c7778d6d770ddc5c8788e93a4dd19",
+      "referenceMapSha256": "93d249e38378b7fc3c38d40ac173e654e1568dd8ea72ad02cb840d04870d656a",
+      "analysisLogSha256": "836e5eed5d9bb138a187b3172832401368645d812a8e0efcbf3394681b9f0e5d"
     },
     "growthValidationBaseline": {
       "baselineId": "source-corpus-2026-08-15",
@@ -66,6 +66,7 @@
       "transitionId": "source-corpus-transition-2026-08-20-519"
     },
     "defaultLeadingIds": [
+      "4431",
       "4430",
       "4429",
       "4428",
@@ -74,8 +75,7 @@
       "4425",
       "4424",
       "4423",
-      "4422",
-      "4421"
+      "4422"
     ],
     "migrationBoundary": "Legacy 0.1.0 and policy 1.0.0 categories remain labelled source history; browse output uses policy 1.1.0 mathematical-history categories with assurance displayed separately.",
     "reviewBoundary": "All AI-assisted corpus codings remain unreviewed until the published two-human-coder release gate is completed."
@@ -1340952,6 +1340952,270 @@
       "reviewStatus": "unreviewed",
       "reviewer": "unknown",
       "notes": "Further checking: Read exact partial-bijection, shared-start, arity/word and isomorphism hypotheses, small-n conventions and the8597-state parity argument; distinguish the separate successful-start-preserving bound. Verify statement correspondence and genuine novelty versus fixed-point reconstruction literature despite the landing-page reference list being empty, plus earlier Palomar/repository chronology. No artifact execution or independent proof audit. Migration provenance: the source-layer P1 attribution was P1-AI-LED; the published P1 assignment was conservatively downgraded because the decisive generation stage is not reconstructible."
+    }
+  },
+  "4431": {
+    "schemaVersion": "0.2.0",
+    "profile": "minimal",
+    "taxonomyVersion": "0.2.0",
+    "recordRevision": 2,
+    "recordType": "result",
+    "resultId": "result-4431",
+    "sourceIncludedId": "4431",
+    "claim": "Tanaka reports a free Borel action with a Turing-cofinal-range property and deduces that the universal treeable countable Borel equivalence relation is not Borel reducible to Turing equivalence, claiming Marks' 2017 Conjecture3.15. This treeable target is distinct from Steifer's nonuniversality package4405.",
+    "sources": [
+      {
+        "sourceId": "Daily20261221_4431",
+        "sourceType": "paper",
+        "role": "Primary result and challenge-context evidence",
+        "title": "A Free Borel Action Forcing Turing-Cofinal Range and Marks' Conjecture on Treeable Equivalence Relations — dated primary claim and AI disclosure",
+        "url": "https://hexagonmath.org/2612.04072v1",
+        "accessed": "2026-12-21",
+        "evidenceRelation": "primary_source"
+      }
+    ],
+    "facets": {
+      "mathematics": {
+        "status": "unclassified",
+        "rationale": "The supplied MSC path (03) does not reach a supported M3 code; the former shallow assignment is unpublished until claim-level classification is completed.",
+        "evidenceSourceIds": [
+          "Daily20261221_4431"
+        ],
+        "confidence": "unknown"
+      },
+      "resultApproach": {
+        "r1ContributionFamily": {
+          "status": "coded",
+          "conceptId": "R1-MATHEMATICAL-RESULT",
+          "rationale": "This record contributes a mathematical result whose canonical claim is: Tanaka reports a free Borel action with a Turing-cofinal-range property and deduces that the universal treeable countable Borel equivalence relation is not Borel reducible to Turing equivalence, claiming Marks' 2017 Conjecture3.15. This treeable target is distinct from Steifer's nonuniversality package4405.",
+          "evidenceSourceIds": [
+            "Daily20261221_4431"
+          ],
+          "confidence": "low"
+        },
+        "r2Outcome": {
+          "status": "coded",
+          "polarity": "settled_yes",
+          "completeness": "settled",
+          "rationale": "The evidence supports an affirmative settlement of the bounded anchor claim. Tanaka reports a free Borel action with a Turing-cofinal-range property and deduces that the universal treeable countable Borel equivalence relation is not Borel reducible to Turing equivalence, claiming Marks' 2017 Conjecture3.15. This treeable target is distinct from Steifer's nonuniversality package4405.",
+          "evidenceSourceIds": [
+            "Daily20261221_4431"
+          ],
+          "confidence": "low"
+        },
+        "r3ArgumentForms": {
+          "status": "coded",
+          "primaryConceptId": "R3-DIRECT-PROOF",
+          "additionalConceptIds": [],
+          "rationale": "The material argument forms are supported as follows: Tanaka reports a free Borel action with a Turing-cofinal-range property and deduces that the universal treeable countable Borel equivalence relation is not Borel reducible to Turing equivalence, claiming Marks' 2017 Conjecture3.15. This treeable target is distinct from Steifer's nonuniversality package4405.",
+          "evidenceSourceIds": [
+            "Daily20261221_4431"
+          ],
+          "confidence": "low"
+        },
+        "r4SpecialistTechniques": {
+          "status": "not_reported",
+          "rationale": "The Minimal coding pass did not promote a specialist technique into the controlled R4 registry.",
+          "evidenceSourceIds": [
+            "Daily20261221_4431"
+          ],
+          "confidence": "unknown"
+        }
+      },
+      "production": {
+        "p1HumanMachineMode": {
+          "status": "coded",
+          "conceptId": "P1-HUMAN-LED-AI-ASSISTED",
+          "rationale": "The dated primary source explicitly credits Codex, Gemini and Claude across proof discovery, Lean formalization, manuscript drafting and AI pre-submission auditing; no human understanding is reported. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led.",
+          "evidenceSourceIds": [
+            "Daily20261221_4431"
+          ],
+          "confidence": "low",
+          "sourceClaimed": false
+        },
+        "stageTable": [
+          {
+            "stage": "generation",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261221_4431"
+            ]
+          },
+          {
+            "stage": "checking",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261221_4431"
+            ]
+          },
+          {
+            "stage": "write_up",
+            "humanOperations": "not_reported",
+            "machineOperations": [
+              "Drafting or write-up assistance described in the production evidence"
+            ],
+            "reconstructible": true,
+            "evidenceSourceIds": [
+              "Daily20261221_4431"
+            ]
+          }
+        ],
+        "p2ReasoningRepresentation": {
+          "status": "coded",
+          "conceptId": "P2-MIXED-OR-NOT-REPORTED",
+          "rationale": "The dated primary source explicitly credits Codex, Gemini and Claude across proof discovery, Lean formalization, manuscript drafting and AI pre-submission auditing; no human understanding is reported.",
+          "evidenceSourceIds": [
+            "Daily20261221_4431"
+          ],
+          "confidence": "low"
+        },
+        "p3ArchitectureFamily": {
+          "status": "not_reported",
+          "rationale": "The source material does not support a stable architecture-family assignment.",
+          "evidenceSourceIds": [
+            "Daily20261221_4431"
+          ],
+          "confidence": "unknown"
+        },
+        "p4ArchitectureFeatures": {
+          "status": "not_reported",
+          "rationale": "No controlled P4 feature is established by the Minimal source pack.",
+          "evidenceSourceIds": [
+            "Daily20261221_4431"
+          ],
+          "confidence": "unknown"
+        }
+      }
+    },
+    "verification": {
+      "status": "unknown",
+      "events": [],
+      "replayedHere": false,
+      "rationale": "Further checking: Check the exact treeable target against Marks2017Conjecture3.15 and the concurrent Steifer result, first-public repository chronology, complete Lean statement/axiom correspondence and author-linked artifact ownership. The primary claims full end-to-end Lean coverage, not independently replayed here. AI auditing is not independent human review; correctness and novelty remain unverified."
+    },
+    "challengeContext": {
+      "policyVersion": "1.1.0",
+      "anchorClaim": "Tanaka reports a free Borel action with a Turing-cofinal-range property and deduces that the universal treeable countable Borel equivalence relation is not Borel reducible to Turing equivalence, claiming Marks' 2017 Conjecture3.15. This treeable target is distinct from Steifer's nonuniversality package4405.",
+      "significance": {
+        "status": "not_reported",
+        "rationale": "The source pack does not contain a separate exercise, minor, or publishable significance assessment.",
+        "evidenceSourceIds": [
+          "Daily20261221_4431"
+        ],
+        "confidence": "unknown"
+      },
+      "inputs": {
+        "priorTarget": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261221_4431"
+          ]
+        },
+        "advance": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261221_4431"
+          ]
+        },
+        "scope": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261221_4431"
+          ]
+        },
+        "resistance": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261221_4431"
+          ]
+        }
+      },
+      "framingDate": {
+        "status": "not_reported",
+        "rationale": "Dated primary v1 deposit18December2026; target cited as Marks2017Conjecture3.15; earlier repository release chronology remains a check.",
+        "evidenceSourceIds": [
+          "Daily20261221_4431"
+        ]
+      },
+      "solutionDate": {
+        "status": "coded",
+        "value": "2026",
+        "precision": "year",
+        "rationale": "The source ledger records the first solution report.",
+        "evidenceSourceIds": [
+          "Daily20261221_4431"
+        ]
+      },
+      "provisional": true,
+      "superhumanEvidence": {
+        "exactTargetCorrespondence": {
+          "value": "unknown",
+          "rationale": "Target correspondence has not been independently confirmed in the unreviewed v0.2 coding pass.",
+          "evidenceSourceIds": [
+            "Daily20261221_4431"
+          ]
+        },
+        "substantivePriorAttempts": {
+          "value": "unknown",
+          "rationale": "The resistance judgment does not yet supply a second-coder-confirmed count of independent prior attempts.",
+          "evidenceSourceIds": [
+            "Daily20261221_4431"
+          ]
+        }
+      },
+      "derived": {
+        "score": "unknown",
+        "baseCategory": "incomplete",
+        "category": "incomplete",
+        "elapsedYears": "not_reported",
+        "superhumanEligible": false,
+        "qualifyingVerificationEventIds": [],
+        "completionEnvelope": {
+          "policyVersion": "1.1.0",
+          "ruleVersion": "1.0.0",
+          "missingInputs": [
+            "priorTarget",
+            "advance",
+            "scope",
+            "resistance"
+          ],
+          "scoreRange": {
+            "minimum": 0,
+            "maximum": 5
+          },
+          "possibleBaseCategories": [
+            "Expected",
+            "Difficult"
+          ],
+          "possibleFinalCategories": [
+            "Expected",
+            "Difficult"
+          ],
+          "resolution": "ambiguous",
+          "completionInvariantCategory": null
+        }
+      }
+    },
+    "coding": {
+      "coder": "Mathematics Progress v0.2 corpus coding",
+      "assignmentDate": "2026-12-21",
+      "confidence": "low",
+      "rationale": "Source-attributed provisional inclusion; no independent correctness clearance.",
+      "reviewStatus": "unreviewed",
+      "reviewer": "unknown",
+      "notes": "Further checking: Check the exact treeable target against Marks2017Conjecture3.15 and the concurrent Steifer result, first-public repository chronology, complete Lean statement/axiom correspondence and author-linked artifact ownership. The primary claims full end-to-end Lean coverage, not independently replayed here. AI auditing is not independent human review; correctness and novelty remain unverified."
     }
   }
 }
