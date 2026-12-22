@@ -1,50 +1,51 @@
 {
-  "sourceCount": 4360,
+  "sourceCount": 4362,
   "latestRun": {
-    "id": "2026-12-21-daily-evidence-refresh",
+    "id": "2026-12-21-z-nightly-evidence-refresh",
     "recordedAt": "2026-12-21",
     "refreshedThrough": "2026-12-21",
     "runDateEuropeLondon": "2026-12-09",
     "collectionEnded": "2026-08-20",
-    "entryCount": 4360,
-    "claimCount": 4362,
+    "entryCount": 4362,
+    "claimCount": 4364,
     "evidenceCutoff": "2026-12-09",
     "model": null,
     "modelStatus": "Runtime model identifier not surfaced",
-    "summary": "Resolve the Marks/treeable package identity quarantine as a separately bounded provisional report; historical coverage remains partial.",
+    "summary": "Two previously quarantined primary reports recovered and conservatively included; continuous coverage unchanged.",
     "changes": [
-      "Add4431as provisional; related4405remains unchanged."
+      "Add4432eccentric-annulus bound and4433AIRRmatrix/spectral-gap package as provisional reports. Existing4407is not automatically contradicted."
     ],
-    "coverageNote": "Cutoff remains20August2026. Prior1092-entry21–25August first-submission inventory is retained; announcement/replacement continuity and10selector warnings remain unresolved. This run is a partial source refresh, not complete rolling-window or historical coverage.",
+    "coverageNote": "Retain20August2026cutoff. Two queued sources resolved, but the1092-entry21–25August first-submission inventory does not reconcile historical public announcements/replacements. Ten selector warnings and large pending version/signal queues remain; this is partial discovery, not a completed rolling or historical scan.",
     "includeConfirmed": [],
     "includeFlagged": [
-      "4431"
+      "4432",
+      "4433"
     ],
     "provisionalIds": [
-      "4431"
+      "4432",
+      "4433"
     ],
     "existingRecordChanges": [],
     "recordDecisions": [
       {
-        "id": "4431",
+        "id": "4432",
+        "primary": "https://hexagonmath.org/2612.04805v1",
         "disposition": "include_flagged",
-        "primary": "https://hexagonmath.org/2612.04072v1",
-        "reason": "Check the exact treeable target against Marks2017Conjecture3.15 and the concurrent Steifer result, first-public repository chronology, complete Lean statement/axiom correspondence and author-linked artifact ownership. The primary claims full end-to-end Lean coverage, not independently replayed here. AI auditing is not independent human review; correctness and novelty remain unverified."
-      }
-    ],
-    "quarantinedCandidates": [
-      {
-        "primary": "https://airr.science/papers/ARR-2026-12YWQGRDNN8WEVSV/versions/v1/",
-        "reason": "Safe source ownership and exact related-package identity still require reconciliation."
+        "reason": "Audit the scattering-phase/Bessel weighted counting argument, uniformity near tangency and thin annuli, strict inequalities and finite integer checks. Compare earlier concentric-annulus and spherical-shell results; this is not unrestricted planar Polya. Establish prior chronology, novelty, exact model allocation and independent correctness; no artifact was executed."
       },
       {
-        "primary": "https://hexagonmath.org/2612.04805v1",
-        "reason": "New eccentric-annulus lead: web landing-page/PDF renderer inaccessible; complete primary authorship/provenance/AI role must be recovered before inclusion."
+        "id": "4433",
+        "primary": "https://airr.science/papers/ARR-2026-12YWQGRDNN8WEVSV/versions/v1/",
+        "disposition": "include_flagged",
+        "reason": "Audit all-order trace positivity and the exact parameter ranges, spectral-gap comparison and dimension bounds in the full manuscript; the displayed hypotheses are compatible, and no contradiction is established here. Check matrix/certificate and26-declaration correspondence, novelty, earlier chronology and AI mathematical materiality. The stable primary identifies author and AI disclosure, resolving the prior minimum identity/connection gap, but artifact ownership and independent proof verification remain open. No proof/code was executed."
       }
     ],
+    "quarantinedCandidates": [],
     "excludedCandidates": [],
-    "sourceRechecks": "Tanaka primaryv1re-read and compared with4405; primary explicitly distinguishes the treeable target from Steifer nonuniversality. No downloaded artifacts executed. Mandatory endpoints captured separately; source-level retrieval outcomes retained.",
-    "retrievalFailures": [],
+    "sourceRechecks": "Pinned annulus primary now recovered with responsible author/date and explicit AI proof provenance. Stable AIRRv1responsible author, bounded claims and AI disclosure recovered; correctness and statement correspondence remain flagged. Prior Tanaka source already published4431; no duplicate.",
+    "retrievalFailures": [
+      "Earlier browser-only annulus rendering failure recovered by inert primary HTTP. Mandatory feed outcomes retained separately; no inference of exhaustive coverage."
+    ],
     "artifactsExecuted": false,
     "searchWindow": {
       "start": "2026-12-15",
@@ -54,12 +55,13 @@
     "coverageProgress": {
       "newVersionScreens": 0,
       "newSignalAdjudications": 0,
-      "sourceSelectorWarnings": 10,
+      "queuedSourcesReleased": 2,
       "firstSubmissionInventoryCount": 1092,
       "announcementInventoryComplete": false,
-      "replacementInventoryComplete": false
+      "replacementInventoryComplete": false,
+      "sourceSelectorWarnings": 10
     },
     "mandatorySourceRechecks": "Anthropic visible article text unchanged despite raw-page hash change; Kato, Landis and Sendov primary bytes equal their preceding successful snapshots. No new mathematical verification established. ArXivmath/CSdaily lists and RSS, Palomar, OpenAIhistory and Rule30feed captured durably."
   },
-  "description": "4360 source-included, AI-coded, unreviewed."
+  "description": "4362 source-included, AI-coded, unreviewed."
 }

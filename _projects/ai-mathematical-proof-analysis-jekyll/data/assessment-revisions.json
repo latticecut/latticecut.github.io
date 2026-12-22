@@ -236878,5 +236878,183 @@
         }
       }
     ]
+  },
+  {
+    "version": "1.2.0",
+    "assessedAt": "2026-12-21",
+    "snapshotHash": "049edd86d409c3903ebfb10752c8aeeed68a6bddee4fdb0ca8dffd2ae11caaa3",
+    "changes": [
+      {
+        "id": "4432",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The source reports non-routine bounded progress, not unrestricted Polya or a new settlement of the main Boyle-Handelman target. Comparator scope, novelty and prior chronology remain material checks; correctness is a separate question.",
+          "alternatives": [
+            "Expected"
+          ],
+          "comparator": "The specialist frontier before the dated primary report: A Quantitative Dirichlet Polya Inequality for Eccentric Annuli",
+          "sourceHash": "20c23354cda1162c25d9d15493afb8c48ec4134c76e5dcaa68818ecf86a188ef",
+          "assessedAt": "2026-12-21",
+          "inclusionConcern": "Audit the scattering-phase/Bessel weighted counting argument, uniformity near tangency and thin annuli, strict inequalities and finite integer checks. Compare earlier concentric-annulus and spherical-shell results; this is not unrestricted planar Polya. Establish prior chronology, novelty, exact model allocation and independent correctness; no artifact was executed.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The dated primary provenance says human-directed AI systems developed the proofs and wrote/reviewed the paper; ChatGPT, Codex and Astra6.2/6.3are listed. No human review of the mathematics is reported. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-21",
+            "reportedDate": "2026-12-20",
+            "originalPublicationDate": null,
+            "dateBasis": "Dated primary version; earliest retained discovery2026-12-21; earlier public chronology unresolved.",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4433",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "low",
+          "placement": "tentative",
+          "rationale": "The source reports non-routine bounded progress, not unrestricted Polya or a new settlement of the main Boyle-Handelman target. Comparator scope, novelty and prior chronology remain material checks; correctness is a separate question.",
+          "alternatives": [
+            "Expected"
+          ],
+          "comparator": "The specialist frontier before the dated primary report: Sharp Spectral-Gap Barriers, Conjecture Falsification, and Birkhoff Dimension Jumps in the Nonnegative Inverse Eigenvalue Problem",
+          "sourceHash": "3fbac9c9c4d6903058ef59556998d2e9dc504ded288f968b760ecbb96bfd979d",
+          "assessedAt": "2026-12-21",
+          "inclusionConcern": "Reconcile the abstract's condition2b^6<=r^6with the displayed theorem/lemma hypotheses m r^2>=2and0<1+m r^2-2m b^2<1, and inspect the full manuscript before endorsing the spectral-gap refutation. Audit exact matrix/certificate and26-declaration correspondence, novelty, earlier chronology and AI mathematical materiality. The stable primary identifies author and AI disclosure, resolving the prior minimum identity/connection gap, but artifact ownership and independent proof verification remain open. No proof/code was executed.",
+          "contribution": {
+            "label": "Not established",
+            "basis": "insufficient allocation evidence",
+            "rationale": "The permanent v1 record directly acknowledges preparation and verification in Eriksson's Autonomous Frontier Research Lab using Google Antigravity, and reports26Init-only Lean declarations and model screening. Exact mathematical human/model allocation is not established; model screening is not peer review."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-10",
+            "reportedDate": "2026-12-09",
+            "originalPublicationDate": null,
+            "dateBasis": "Dated primary version; earliest retained discovery2026-12-10; earlier public chronology unresolved.",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "version": "1.2.0",
+    "assessedAt": "2026-12-21",
+    "snapshotHash": "7e9e83ea671fbb5766fd4cc613fa3f82beae4fb02390607f37d3b2182dd2917a",
+    "changes": [
+      {
+        "id": "4432",
+        "from": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The source reports non-routine bounded progress, not unrestricted Polya or a new settlement of the main Boyle-Handelman target. Comparator scope, novelty and prior chronology remain material checks; correctness is a separate question.",
+          "alternatives": [
+            "Expected"
+          ],
+          "comparator": "The specialist frontier before the dated primary report: A Quantitative Dirichlet Polya Inequality for Eccentric Annuli",
+          "sourceHash": "20c23354cda1162c25d9d15493afb8c48ec4134c76e5dcaa68818ecf86a188ef",
+          "assessedAt": "2026-12-21",
+          "inclusionConcern": "Audit the scattering-phase/Bessel weighted counting argument, uniformity near tangency and thin annuli, strict inequalities and finite integer checks. Compare earlier concentric-annulus and spherical-shell results; this is not unrestricted planar Polya. Establish prior chronology, novelty, exact model allocation and independent correctness; no artifact was executed.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The dated primary provenance says human-directed AI systems developed the proofs and wrote/reviewed the paper; ChatGPT, Codex and Astra6.2/6.3are listed. No human review of the mathematics is reported. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-21",
+            "reportedDate": "2026-12-20",
+            "originalPublicationDate": null,
+            "dateBasis": "Dated primary version; earliest retained discovery2026-12-21; earlier public chronology unresolved.",
+            "collectionKind": "date-uncertain"
+          }
+        },
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The source reports non-routine bounded progress, not unrestricted Polya or a new settlement of the main Boyle-Handelman target. Comparator scope, novelty and prior chronology remain material checks; correctness is a separate question.",
+          "alternatives": [
+            "Expected"
+          ],
+          "comparator": "The specialist frontier before the dated primary report: A Quantitative Dirichlet Pólya Inequality for Eccentric Annuli",
+          "sourceHash": "104302bbf5b0bc139b0cbc638a165aba88e67e3426790c4e1b595f3259108627",
+          "assessedAt": "2026-12-21",
+          "inclusionConcern": "Audit the scattering-phase/Bessel weighted counting argument, uniformity near tangency and thin annuli, strict inequalities and finite integer checks. Compare earlier concentric-annulus and spherical-shell results; this is not unrestricted planar Polya. Establish prior chronology, novelty, exact model allocation and independent correctness; no artifact was executed.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The dated primary provenance says human-directed AI systems developed the proofs and wrote/reviewed the paper; ChatGPT, Codex and Astra6.2/6.3are listed. No human review of the mathematics is reported. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-21",
+            "reportedDate": "2026-12-20",
+            "originalPublicationDate": null,
+            "dateBasis": "Dated primary version; earliest retained discovery2026-12-21; earlier public chronology unresolved.",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4433",
+        "from": {
+          "category": "Difficult",
+          "confidence": "low",
+          "placement": "tentative",
+          "rationale": "The source reports non-routine bounded progress, not unrestricted Polya or a new settlement of the main Boyle-Handelman target. Comparator scope, novelty and prior chronology remain material checks; correctness is a separate question.",
+          "alternatives": [
+            "Expected"
+          ],
+          "comparator": "The specialist frontier before the dated primary report: Sharp Spectral-Gap Barriers, Conjecture Falsification, and Birkhoff Dimension Jumps in the Nonnegative Inverse Eigenvalue Problem",
+          "sourceHash": "3fbac9c9c4d6903058ef59556998d2e9dc504ded288f968b760ecbb96bfd979d",
+          "assessedAt": "2026-12-21",
+          "inclusionConcern": "Reconcile the abstract's condition2b^6<=r^6with the displayed theorem/lemma hypotheses m r^2>=2and0<1+m r^2-2m b^2<1, and inspect the full manuscript before endorsing the spectral-gap refutation. Audit exact matrix/certificate and26-declaration correspondence, novelty, earlier chronology and AI mathematical materiality. The stable primary identifies author and AI disclosure, resolving the prior minimum identity/connection gap, but artifact ownership and independent proof verification remain open. No proof/code was executed.",
+          "contribution": {
+            "label": "Not established",
+            "basis": "insufficient allocation evidence",
+            "rationale": "The permanent v1 record directly acknowledges preparation and verification in Eriksson's Autonomous Frontier Research Lab using Google Antigravity, and reports26Init-only Lean declarations and model screening. Exact mathematical human/model allocation is not established; model screening is not peer review."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-10",
+            "reportedDate": "2026-12-09",
+            "originalPublicationDate": null,
+            "dateBasis": "Dated primary version; earliest retained discovery2026-12-10; earlier public chronology unresolved.",
+            "collectionKind": "date-uncertain"
+          }
+        },
+        "to": {
+          "category": "Difficult",
+          "confidence": "low",
+          "placement": "tentative",
+          "rationale": "The source reports non-routine bounded progress, not unrestricted Polya or a new settlement of the main Boyle-Handelman target. Comparator scope, novelty and prior chronology remain material checks; correctness is a separate question.",
+          "alternatives": [
+            "Expected"
+          ],
+          "comparator": "The specialist frontier before the dated primary report: Sharp Spectral-Gap Barriers, Conjecture Falsification, and Birkhoff Dimension Jumps in the Nonnegative Inverse Eigenvalue Problem",
+          "sourceHash": "30a30f9241745dada4ab3a89dba9f941b10754c5a803842562c810d12b34d723",
+          "assessedAt": "2026-12-21",
+          "inclusionConcern": "Audit all-order trace positivity and the exact parameter ranges, spectral-gap comparison and dimension bounds in the full manuscript; the displayed hypotheses are compatible, and no contradiction is established here. Check matrix/certificate and26-declaration correspondence, novelty, earlier chronology and AI mathematical materiality. The stable primary identifies author and AI disclosure, resolving the prior minimum identity/connection gap, but artifact ownership and independent proof verification remain open. No proof/code was executed.",
+          "contribution": {
+            "label": "Not established",
+            "basis": "insufficient allocation evidence",
+            "rationale": "The permanent v1 record directly acknowledges preparation and verification in Eriksson's Autonomous Frontier Research Lab using Google Antigravity, and reports26Init-only Lean declarations and model screening. Exact mathematical human/model allocation is not established; model screening is not peer review."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-10",
+            "reportedDate": "2026-12-09",
+            "originalPublicationDate": null,
+            "dateBasis": "Dated primary version; earliest retained discovery2026-12-10; earlier public chronology unresolved.",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      }
+    ]
   }
 ]

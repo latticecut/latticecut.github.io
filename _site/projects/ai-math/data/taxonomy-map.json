@@ -6,9 +6,9 @@
     "completionEnvelopeRuleVersion": "1.0.0",
     "legacyChallengePolicyVersion": "0.1.0 (legacy source-history fields only)",
     "classificationUnit": "mathematical result",
-    "corpusStatus": "4360 source-included, AI-coded, unreviewed",
+    "corpusStatus": "4362 source-included, AI-coded, unreviewed",
     "scope": "Source-included, AI-coded, unreviewed v0.2 result corpus with ten retained Full profiles and evidence-backed Minimal profiles for every other result.",
-    "sourceIncludedCount": 4360,
+    "sourceIncludedCount": 4362,
     "sourceIdAliases": {
       "25--1": "deletion-codes-2025:binary-two-deletion",
       "25--2": "alphaevolve-2025:matrix-4x4",
@@ -31,14 +31,14 @@
       "25--19": "human-ai-itp-2025:grover-retraction",
       "25--20": "extremal-descendant-2025:integrals"
     },
-    "recordCount": 4362,
+    "recordCount": 4364,
     "fullRecordCount": 10,
-    "minimalRecordCount": 4352,
-    "pendingTaxonomyCount": 3959,
+    "minimalRecordCount": 4354,
+    "pendingTaxonomyCount": 3961,
     "substantivelyCodedRecordCount": 403,
     "replayedHereCount": 0,
     "completionInvariantIncompleteCount": 180,
-    "ambiguousIncompleteCount": 4082,
+    "ambiguousIncompleteCount": 4084,
     "structurallyIncompleteCount": 0,
     "superhumanAssignedCount": 47,
     "superhumanReachableIncompleteCount": 24,
@@ -49,13 +49,13 @@
     "unusedFutureOverlayCount": 0,
     "sourceCorpusCollectionEnded": "2026-08-20",
     "sourceCorpusRefreshedThrough": "2026-12-21",
-    "sourceCoverageNote": "Cutoff remains20August2026. Prior1092-entry21–25August first-submission inventory is retained; announcement/replacement continuity and10selector warnings remain unresolved. This run is a partial source refresh, not complete rolling-window or historical coverage.",
+    "sourceCoverageNote": "Retain20August2026cutoff. Two queued sources resolved, but the1092-entry21–25August first-submission inventory does not reconcile historical public announcements/replacements. Ten selector warnings and large pending version/signal queues remain; this is partial discovery, not a completed rolling or historical scan.",
     "reviewedCorrectionSetId": "reviewed-source-corrections-2026-10-30",
     "reviewedCorrectionCount": 176,
     "sourceSnapshot": {
-      "scoredLedgerSha256": "fe6dc8360deeb237bac0c1cde1ab25f3089c7778d6d770ddc5c8788e93a4dd19",
-      "referenceMapSha256": "93d249e38378b7fc3c38d40ac173e654e1568dd8ea72ad02cb840d04870d656a",
-      "analysisLogSha256": "836e5eed5d9bb138a187b3172832401368645d812a8e0efcbf3394681b9f0e5d"
+      "scoredLedgerSha256": "8b3fcf2855f9b293f74b84cd2b3bcb0c2a6742ac02da506ef8170dc61486001a",
+      "referenceMapSha256": "22f9aef43913e990ef279f5d37476a44f40a15f44527a3ce45a391e290c9b93e",
+      "analysisLogSha256": "5f329a30f50727b232b3381b1652e64468d2ca03dfaf00a54870c6282980a7dc"
     },
     "growthValidationBaseline": {
       "baselineId": "source-corpus-2026-08-15",
@@ -66,6 +66,8 @@
       "transitionId": "source-corpus-transition-2026-08-20-519"
     },
     "defaultLeadingIds": [
+      "4433",
+      "4432",
       "4431",
       "4430",
       "4429",
@@ -73,9 +75,7 @@
       "4427",
       "4426",
       "4425",
-      "4424",
-      "4423",
-      "4422"
+      "4424"
     ],
     "migrationBoundary": "Legacy 0.1.0 and policy 1.0.0 categories remain labelled source history; browse output uses policy 1.1.0 mathematical-history categories with assurance displayed separately.",
     "reviewBoundary": "All AI-assisted corpus codings remain unreviewed until the published two-human-coder release gate is completed."
@@ -1341216,6 +1341216,530 @@
       "reviewStatus": "unreviewed",
       "reviewer": "unknown",
       "notes": "Further checking: Check the exact treeable target against Marks2017Conjecture3.15 and the concurrent Steifer result, first-public repository chronology, complete Lean statement/axiom correspondence and author-linked artifact ownership. The primary claims full end-to-end Lean coverage, not independently replayed here. AI auditing is not independent human review; correctness and novelty remain unverified."
+    }
+  },
+  "4432": {
+    "schemaVersion": "0.2.0",
+    "profile": "minimal",
+    "taxonomyVersion": "0.2.0",
+    "recordRevision": 2,
+    "recordType": "result",
+    "resultId": "result-4432",
+    "sourceIncludedId": "4432",
+    "claim": "Blanchi reports that every strictly nested circular planar annulus, including eccentric ones, satisfies |Omega|lambda_j/(4pi)>j+R sqrt(lambda_j)/500 for all j>=1, uniformly in inner radius and displacement.",
+    "sources": [
+      {
+        "sourceId": "Daily20261221Night_4432",
+        "sourceType": "paper",
+        "role": "Primary result and challenge-context evidence",
+        "title": "A Quantitative Dirichlet Pólya Inequality for Eccentric Annuli — pinned primary claim and AI disclosure",
+        "url": "https://hexagonmath.org/2612.04805v1",
+        "accessed": "2026-12-21",
+        "evidenceRelation": "primary_source"
+      }
+    ],
+    "facets": {
+      "mathematics": {
+        "status": "unclassified",
+        "rationale": "The supplied MSC path (35) does not reach a supported M3 code; the former shallow assignment is unpublished until claim-level classification is completed.",
+        "evidenceSourceIds": [
+          "Daily20261221Night_4432"
+        ],
+        "confidence": "unknown"
+      },
+      "resultApproach": {
+        "r1ContributionFamily": {
+          "status": "coded",
+          "conceptId": "R1-MATHEMATICAL-RESULT",
+          "rationale": "This record contributes a mathematical result whose canonical claim is: Blanchi reports that every strictly nested circular planar annulus, including eccentric ones, satisfies |Omega|lambda_j/(4pi)>j+R sqrt(lambda_j)/500 for all j>=1, uniformly in inner radius and displacement.",
+          "evidenceSourceIds": [
+            "Daily20261221Night_4432"
+          ],
+          "confidence": "low"
+        },
+        "r2Outcome": {
+          "status": "coded",
+          "polarity": "settled_yes",
+          "completeness": "partial",
+          "rationale": "The bounded theorem or construction is established affirmatively as material partial progress. Blanchi reports that every strictly nested circular planar annulus, including eccentric ones, satisfies |Omega|lambda_j/(4pi)>j+R sqrt(lambda_j)/500 for all j>=1, uniformly in inner radius and displacement.",
+          "evidenceSourceIds": [
+            "Daily20261221Night_4432"
+          ],
+          "confidence": "low"
+        },
+        "r3ArgumentForms": {
+          "status": "coded",
+          "primaryConceptId": "R3-DIRECT-PROOF",
+          "additionalConceptIds": [],
+          "rationale": "The material argument forms are supported as follows: Blanchi reports that every strictly nested circular planar annulus, including eccentric ones, satisfies |Omega|lambda_j/(4pi)>j+R sqrt(lambda_j)/500 for all j>=1, uniformly in inner radius and displacement.",
+          "evidenceSourceIds": [
+            "Daily20261221Night_4432"
+          ],
+          "confidence": "low"
+        },
+        "r4SpecialistTechniques": {
+          "status": "not_reported",
+          "rationale": "The Minimal coding pass did not promote a specialist technique into the controlled R4 registry.",
+          "evidenceSourceIds": [
+            "Daily20261221Night_4432"
+          ],
+          "confidence": "unknown"
+        }
+      },
+      "production": {
+        "p1HumanMachineMode": {
+          "status": "coded",
+          "conceptId": "P1-HUMAN-LED-AI-ASSISTED",
+          "rationale": "The dated primary provenance says human-directed AI systems developed the proofs and wrote/reviewed the paper; ChatGPT, Codex and Astra6.2/6.3are listed. No human review of the mathematics is reported. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led.",
+          "evidenceSourceIds": [
+            "Daily20261221Night_4432"
+          ],
+          "confidence": "low",
+          "sourceClaimed": false
+        },
+        "stageTable": [
+          {
+            "stage": "generation",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261221Night_4432"
+            ]
+          },
+          {
+            "stage": "checking",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261221Night_4432"
+            ]
+          },
+          {
+            "stage": "write_up",
+            "humanOperations": [
+              "Writing or editorial work described in the production evidence"
+            ],
+            "machineOperations": "not_reported",
+            "reconstructible": true,
+            "evidenceSourceIds": [
+              "Daily20261221Night_4432"
+            ]
+          }
+        ],
+        "p2ReasoningRepresentation": {
+          "status": "coded",
+          "conceptId": "P2-MIXED-OR-NOT-REPORTED",
+          "rationale": "The dated primary provenance says human-directed AI systems developed the proofs and wrote/reviewed the paper; ChatGPT, Codex and Astra6.2/6.3are listed. No human review of the mathematics is reported.",
+          "evidenceSourceIds": [
+            "Daily20261221Night_4432"
+          ],
+          "confidence": "low"
+        },
+        "p3ArchitectureFamily": {
+          "status": "not_reported",
+          "rationale": "The source material does not support a stable architecture-family assignment.",
+          "evidenceSourceIds": [
+            "Daily20261221Night_4432"
+          ],
+          "confidence": "unknown"
+        },
+        "p4ArchitectureFeatures": {
+          "status": "not_reported",
+          "rationale": "No controlled P4 feature is established by the Minimal source pack.",
+          "evidenceSourceIds": [
+            "Daily20261221Night_4432"
+          ],
+          "confidence": "unknown"
+        }
+      }
+    },
+    "verification": {
+      "status": "unknown",
+      "events": [],
+      "replayedHere": false,
+      "rationale": "Further checking: Audit the scattering-phase/Bessel weighted counting argument, uniformity near tangency and thin annuli, strict inequalities and finite integer checks. Compare earlier concentric-annulus and spherical-shell results; this is not unrestricted planar Polya. Establish prior chronology, novelty, exact model allocation and independent correctness; no artifact was executed."
+    },
+    "challengeContext": {
+      "policyVersion": "1.1.0",
+      "anchorClaim": "Blanchi reports that every strictly nested circular planar annulus, including eccentric ones, satisfies |Omega|lambda_j/(4pi)>j+R sqrt(lambda_j)/500 for all j>=1, uniformly in inner radius and displacement.",
+      "significance": {
+        "status": "not_reported",
+        "rationale": "The source pack does not contain a separate exercise, minor, or publishable significance assessment.",
+        "evidenceSourceIds": [
+          "Daily20261221Night_4432"
+        ],
+        "confidence": "unknown"
+      },
+      "inputs": {
+        "priorTarget": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261221Night_4432"
+          ]
+        },
+        "advance": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261221Night_4432"
+          ]
+        },
+        "scope": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261221Night_4432"
+          ]
+        },
+        "resistance": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261221Night_4432"
+          ]
+        }
+      },
+      "framingDate": {
+        "status": "not_reported",
+        "rationale": "Dated primary version2026-12-20; earlier public chronology remains an explicit check.",
+        "evidenceSourceIds": [
+          "Daily20261221Night_4432"
+        ]
+      },
+      "solutionDate": {
+        "status": "coded",
+        "value": "2026",
+        "precision": "year",
+        "rationale": "The source ledger records the first solution report.",
+        "evidenceSourceIds": [
+          "Daily20261221Night_4432"
+        ]
+      },
+      "provisional": true,
+      "superhumanEvidence": {
+        "exactTargetCorrespondence": {
+          "value": "unknown",
+          "rationale": "Target correspondence has not been independently confirmed in the unreviewed v0.2 coding pass.",
+          "evidenceSourceIds": [
+            "Daily20261221Night_4432"
+          ]
+        },
+        "substantivePriorAttempts": {
+          "value": "unknown",
+          "rationale": "The resistance judgment does not yet supply a second-coder-confirmed count of independent prior attempts.",
+          "evidenceSourceIds": [
+            "Daily20261221Night_4432"
+          ]
+        }
+      },
+      "derived": {
+        "score": "unknown",
+        "baseCategory": "incomplete",
+        "category": "incomplete",
+        "elapsedYears": "not_reported",
+        "superhumanEligible": false,
+        "qualifyingVerificationEventIds": [],
+        "completionEnvelope": {
+          "policyVersion": "1.1.0",
+          "ruleVersion": "1.0.0",
+          "missingInputs": [
+            "priorTarget",
+            "advance",
+            "scope",
+            "resistance"
+          ],
+          "scoreRange": {
+            "minimum": 0,
+            "maximum": 5
+          },
+          "possibleBaseCategories": [
+            "Expected",
+            "Difficult"
+          ],
+          "possibleFinalCategories": [
+            "Expected",
+            "Difficult"
+          ],
+          "resolution": "ambiguous",
+          "completionInvariantCategory": null
+        }
+      }
+    },
+    "coding": {
+      "coder": "Mathematics Progress v0.2 corpus coding",
+      "assignmentDate": "2026-12-21",
+      "confidence": "low",
+      "rationale": "Source-attributed provisional inclusion; no independent correctness clearance.",
+      "reviewStatus": "unreviewed",
+      "reviewer": "unknown",
+      "notes": "Further checking: Audit the scattering-phase/Bessel weighted counting argument, uniformity near tangency and thin annuli, strict inequalities and finite integer checks. Compare earlier concentric-annulus and spherical-shell results; this is not unrestricted planar Polya. Establish prior chronology, novelty, exact model allocation and independent correctness; no artifact was executed."
+    }
+  },
+  "4433": {
+    "schemaVersion": "0.2.0",
+    "profile": "minimal",
+    "taxonomyVersion": "0.2.0",
+    "recordRevision": 2,
+    "recordType": "result",
+    "resultId": "result-4433",
+    "sourceIncludedId": "4433",
+    "claim": "The AIRR v1 paper attributed to Lluis Eriksson reports an explicit primitive58x58rational nonnegative realization, low-order nonnegative versus doubly-stochastic dimension separations and a counterexample to Goel's separate spectral-gap bound. It does not by itself refute the main Boyle-Handelman characterization catalogued in4407.",
+    "sources": [
+      {
+        "sourceId": "Daily20261221Night_4433",
+        "sourceType": "paper",
+        "role": "Primary result and challenge-context evidence",
+        "title": "Sharp Spectral-Gap Barriers, Conjecture Falsification, and Birkhoff Dimension Jumps in the Nonnegative Inverse Eigenvalue Problem — pinned primary claim and AI disclosure",
+        "url": "https://airr.science/papers/ARR-2026-12YWQGRDNN8WEVSV/versions/v1/",
+        "accessed": "2026-12-21",
+        "evidenceRelation": "primary_source"
+      }
+    ],
+    "facets": {
+      "mathematics": {
+        "status": "unclassified",
+        "rationale": "The supplied MSC path (15) does not reach a supported M3 code; the former shallow assignment is unpublished until claim-level classification is completed.",
+        "evidenceSourceIds": [
+          "Daily20261221Night_4433"
+        ],
+        "confidence": "unknown"
+      },
+      "resultApproach": {
+        "r1ContributionFamily": {
+          "status": "coded",
+          "conceptId": "R1-MATHEMATICAL-RESULT",
+          "rationale": "This record contributes a mathematical result whose canonical claim is: The AIRR v1 paper attributed to Lluis Eriksson reports an explicit primitive58x58rational nonnegative realization, low-order nonnegative versus doubly-stochastic dimension separations and a counterexample to Goel's separate spectral-gap bound. It does not by itself refute the main Boyle-Handelman characterization catalogued in4407.",
+          "evidenceSourceIds": [
+            "Daily20261221Night_4433"
+          ],
+          "confidence": "low"
+        },
+        "r2Outcome": {
+          "status": "coded",
+          "polarity": "settled_yes",
+          "completeness": "partial",
+          "rationale": "The bounded theorem or construction is established affirmatively as material partial progress. The AIRR v1 paper attributed to Lluis Eriksson reports an explicit primitive58x58rational nonnegative realization, low-order nonnegative versus doubly-stochastic dimension separations and a counterexample to Goel's separate spectral-gap bound. It does not by itself refute the main Boyle-Handelman characterization catalogued in4407.",
+          "evidenceSourceIds": [
+            "Daily20261221Night_4433"
+          ],
+          "confidence": "low"
+        },
+        "r3ArgumentForms": {
+          "status": "coded",
+          "primaryConceptId": "R3-DIRECT-PROOF",
+          "additionalConceptIds": [],
+          "rationale": "The material argument forms are supported as follows: The AIRR v1 paper attributed to Lluis Eriksson reports an explicit primitive58x58rational nonnegative realization, low-order nonnegative versus doubly-stochastic dimension separations and a counterexample to Goel's separate spectral-gap bound. It does not by itself refute the main Boyle-Handelman characterization catalogued in4407.",
+          "evidenceSourceIds": [
+            "Daily20261221Night_4433"
+          ],
+          "confidence": "low"
+        },
+        "r4SpecialistTechniques": {
+          "status": "not_reported",
+          "rationale": "The Minimal coding pass did not promote a specialist technique into the controlled R4 registry.",
+          "evidenceSourceIds": [
+            "Daily20261221Night_4433"
+          ],
+          "confidence": "unknown"
+        }
+      },
+      "production": {
+        "p1HumanMachineMode": {
+          "status": "not_reported",
+          "rationale": "The permanent v1 record directly acknowledges preparation and verification in Eriksson's Autonomous Frontier Research Lab using Google Antigravity, and reports26Init-only Lean declarations and model screening. Exact mathematical human/model allocation is not established; model screening is not peer review.",
+          "evidenceSourceIds": [
+            "Daily20261221Night_4433"
+          ],
+          "confidence": "unknown"
+        },
+        "stageTable": [
+          {
+            "stage": "generation",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261221Night_4433"
+            ]
+          },
+          {
+            "stage": "checking",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261221Night_4433"
+            ]
+          },
+          {
+            "stage": "write_up",
+            "humanOperations": "not_reported",
+            "machineOperations": "not_reported",
+            "reconstructible": false,
+            "evidenceSourceIds": [
+              "Daily20261221Night_4433"
+            ]
+          }
+        ],
+        "p2ReasoningRepresentation": {
+          "status": "coded",
+          "conceptId": "P2-MIXED-OR-NOT-REPORTED",
+          "rationale": "The permanent v1 record directly acknowledges preparation and verification in Eriksson's Autonomous Frontier Research Lab using Google Antigravity, and reports26Init-only Lean declarations and model screening. Exact mathematical human/model allocation is not established; model screening is not peer review.",
+          "evidenceSourceIds": [
+            "Daily20261221Night_4433"
+          ],
+          "confidence": "low"
+        },
+        "p3ArchitectureFamily": {
+          "status": "not_reported",
+          "rationale": "The source material does not support a stable architecture-family assignment.",
+          "evidenceSourceIds": [
+            "Daily20261221Night_4433"
+          ],
+          "confidence": "unknown"
+        },
+        "p4ArchitectureFeatures": {
+          "status": "not_reported",
+          "rationale": "No controlled P4 feature is established by the Minimal source pack.",
+          "evidenceSourceIds": [
+            "Daily20261221Night_4433"
+          ],
+          "confidence": "unknown"
+        }
+      }
+    },
+    "verification": {
+      "status": "unknown",
+      "events": [],
+      "replayedHere": false,
+      "rationale": "Further checking: Audit all-order trace positivity and the exact parameter ranges, spectral-gap comparison and dimension bounds in the full manuscript; the displayed hypotheses are compatible, and no contradiction is established here. Check matrix/certificate and26-declaration correspondence, novelty, earlier chronology and AI mathematical materiality. The stable primary identifies author and AI disclosure, resolving the prior minimum identity/connection gap, but artifact ownership and independent proof verification remain open. No proof/code was executed."
+    },
+    "challengeContext": {
+      "policyVersion": "1.1.0",
+      "anchorClaim": "The AIRR v1 paper attributed to Lluis Eriksson reports an explicit primitive58x58rational nonnegative realization, low-order nonnegative versus doubly-stochastic dimension separations and a counterexample to Goel's separate spectral-gap bound. It does not by itself refute the main Boyle-Handelman characterization catalogued in4407.",
+      "significance": {
+        "status": "not_reported",
+        "rationale": "The source pack does not contain a separate exercise, minor, or publishable significance assessment.",
+        "evidenceSourceIds": [
+          "Daily20261221Night_4433"
+        ],
+        "confidence": "unknown"
+      },
+      "inputs": {
+        "priorTarget": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261221Night_4433"
+          ]
+        },
+        "advance": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261221Night_4433"
+          ]
+        },
+        "scope": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261221Night_4433"
+          ]
+        },
+        "resistance": {
+          "value": "unknown",
+          "evidenceState": "unknown",
+          "rationale": "This refresh has not adjudicated this challenge-history component; unknown is not a score of zero.",
+          "evidenceSourceIds": [
+            "Daily20261221Night_4433"
+          ]
+        }
+      },
+      "framingDate": {
+        "status": "not_reported",
+        "rationale": "Dated primary version2026-12-09; earlier public chronology remains an explicit check.",
+        "evidenceSourceIds": [
+          "Daily20261221Night_4433"
+        ]
+      },
+      "solutionDate": {
+        "status": "coded",
+        "value": "2026",
+        "precision": "year",
+        "rationale": "The source ledger records the first solution report.",
+        "evidenceSourceIds": [
+          "Daily20261221Night_4433"
+        ]
+      },
+      "provisional": true,
+      "superhumanEvidence": {
+        "exactTargetCorrespondence": {
+          "value": "unknown",
+          "rationale": "Target correspondence has not been independently confirmed in the unreviewed v0.2 coding pass.",
+          "evidenceSourceIds": [
+            "Daily20261221Night_4433"
+          ]
+        },
+        "substantivePriorAttempts": {
+          "value": "unknown",
+          "rationale": "The resistance judgment does not yet supply a second-coder-confirmed count of independent prior attempts.",
+          "evidenceSourceIds": [
+            "Daily20261221Night_4433"
+          ]
+        }
+      },
+      "derived": {
+        "score": "unknown",
+        "baseCategory": "incomplete",
+        "category": "incomplete",
+        "elapsedYears": "not_reported",
+        "superhumanEligible": false,
+        "qualifyingVerificationEventIds": [],
+        "completionEnvelope": {
+          "policyVersion": "1.1.0",
+          "ruleVersion": "1.0.0",
+          "missingInputs": [
+            "priorTarget",
+            "advance",
+            "scope",
+            "resistance"
+          ],
+          "scoreRange": {
+            "minimum": 0,
+            "maximum": 5
+          },
+          "possibleBaseCategories": [
+            "Expected",
+            "Difficult"
+          ],
+          "possibleFinalCategories": [
+            "Expected",
+            "Difficult"
+          ],
+          "resolution": "ambiguous",
+          "completionInvariantCategory": null
+        }
+      }
+    },
+    "coding": {
+      "coder": "Mathematics Progress v0.2 corpus coding",
+      "assignmentDate": "2026-12-21",
+      "confidence": "low",
+      "rationale": "Source-attributed provisional inclusion; no independent correctness clearance.",
+      "reviewStatus": "unreviewed",
+      "reviewer": "unknown",
+      "notes": "Further checking: Audit all-order trace positivity and the exact parameter ranges, spectral-gap comparison and dimension bounds in the full manuscript; the displayed hypotheses are compatible, and no contradiction is established here. Check matrix/certificate and26-declaration correspondence, novelty, earlier chronology and AI mathematical materiality. The stable primary identifies author and AI disclosure, resolving the prior minimum identity/connection gap, but artifact ownership and independent proof verification remain open. No proof/code was executed."
     }
   }
 }
