@@ -237056,5 +237056,684 @@
         }
       }
     ]
+  },
+  {
+    "version": "1.2.0",
+    "assessedAt": "2026-12-22",
+    "snapshotHash": "2e0d73b4d0560f6a9e27886d8783e698a5680823220a3c0eab0bbd2a16b5bf93",
+    "changes": [
+      {
+        "id": "4432",
+        "from": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The source reports non-routine bounded progress, not unrestricted Polya or a new settlement of the main Boyle-Handelman target. Comparator scope, novelty and prior chronology remain material checks; correctness is a separate question.",
+          "alternatives": [
+            "Expected"
+          ],
+          "comparator": "The specialist frontier before the dated primary report: A Quantitative Dirichlet Pólya Inequality for Eccentric Annuli",
+          "sourceHash": "104302bbf5b0bc139b0cbc638a165aba88e67e3426790c4e1b595f3259108627",
+          "assessedAt": "2026-12-21",
+          "inclusionConcern": "Audit the scattering-phase/Bessel weighted counting argument, uniformity near tangency and thin annuli, strict inequalities and finite integer checks. Compare earlier concentric-annulus and spherical-shell results; this is not unrestricted planar Polya. Establish prior chronology, novelty, exact model allocation and independent correctness; no artifact was executed.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The dated primary provenance says human-directed AI systems developed the proofs and wrote/reviewed the paper; ChatGPT, Codex and Astra6.2/6.3are listed. No human review of the mathematics is reported. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-21",
+            "reportedDate": "2026-12-20",
+            "originalPublicationDate": null,
+            "dateBasis": "Dated primary version; earliest retained discovery2026-12-21; earlier public chronology unresolved.",
+            "collectionKind": "date-uncertain"
+          }
+        },
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The source reports non-routine bounded progress, not unrestricted Polya or a new settlement of the main Boyle-Handelman target. Comparator scope, novelty and prior chronology remain material checks; correctness is a separate question.",
+          "alternatives": [
+            "Expected"
+          ],
+          "comparator": "The specialist frontier before the dated primary report: A Quantitative Dirichlet Pólya Inequality for Eccentric Annuli",
+          "sourceHash": "c404d183ca5309aca498ad4ebf9c5fa0a633dcc3f4cb656c98eb133437b8291e",
+          "assessedAt": "2026-12-22",
+          "inclusionConcern": "Audit the scattering-phase/Bessel weighted counting argument, uniformity near tangency and thin annuli, strict inequalities and finite integer checks. Compare earlier concentric-annulus and spherical-shell results; this is not unrestricted planar Polya. Establish prior chronology, novelty, exact model allocation and independent correctness; no artifact was executed. Currentv2was read22December: same bounded claim, no verification clearance; full version-diff review remains open.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The dated primary provenance says human-directed AI systems developed the proofs and wrote/reviewed the paper; ChatGPT, Codex and Astra6.2/6.3are listed. No human review of the mathematics is reported. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-21",
+            "reportedDate": "2026-12-20",
+            "originalPublicationDate": null,
+            "dateBasis": "Dated primary version; earliest retained discovery2026-12-21; earlier public chronology unresolved.",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4434",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The primary reports substantial bounded specialist progress; exact historical comparison and novelty remain explicit checks, separate from proof correctness.",
+          "alternatives": [
+            "Expected"
+          ],
+          "comparator": "The human frontier before the dated primary report: Integral polynomials and randomized adaptive linear approximation",
+          "sourceHash": "3c2f6da9c2fdf936ffd74aef419c43ea1c2f2a6850b7a60286406c728fd26a8a",
+          "assessedAt": "2026-12-22",
+          "inclusionConcern": "Audit the information/randomization model, measurability and arbitrary-depth infimum, polynomial closures and no-ell_1 equivalence; compare earlier adaptive Monte Carlo error floors. Check full Lean statement correspondence, novelty, chronology and exact human/model allocation. Reported local checks were not replayed here.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The primary credits Codex6.3Astra with substantial mathematical arguments, alternatives, literature and Lean development under human direction; local Lean/leanchecker checks and partial human understanding are reported. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-22",
+            "reportedDate": "2026-12-22",
+            "originalPublicationDate": null,
+            "dateBasis": "Dated primary version/history; smooth-sums header/history conflict and tile version instability explicitly retained where applicable.",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4435",
+        "from": null,
+        "to": {
+          "category": "Superhuman",
+          "confidence": "medium",
+          "placement": "tentative",
+          "frontierContribution": {
+            "status": "unclear",
+            "role": "Not established",
+            "rationale": "The dated primary says ChatGPT primarily generated the manuscript, lists6.3astra and Lean4.37.1, and reports no human understanding. The exact mathematical AI allocation is not specified. The retained acknowledgement does not yet reconstruct material AI mathematics in this exact frontier result.",
+            "evidenceSourceIds": [
+              "Daily20261222_4435"
+            ],
+            "sourceHash": "a115b558b49cede40b2b7169ffec5a95348b0957cab9b7d83aa245efdb3fa579",
+            "assessedAt": "2026-12-22",
+            "evidenceSummary": "Source-specific primary provenance reading; independent verification is a separate question."
+          },
+          "rationale": "The reported prime-step growth-threshold settlement identifies the1971Ruzsa target. Comparison with Delaygue2026and the exact formulation remains a substantive history/chronology question, supporting medium rather than high confidence; unclear AI mathematical materiality separately keeps the frontier placement tentative.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human frontier before the dated primary report: Ruzsa's conjecture on congruence-preserving sequences",
+          "sourceHash": "a115b558b49cede40b2b7169ffec5a95348b0957cab9b7d83aa245efdb3fa579",
+          "assessedAt": "2026-12-22",
+          "inclusionConcern": "Distinguish the prime-step target from stronger congruence-preserving formulations. Compare Delaygue2026 and Delaygue-Rivoal2022, the1971target and any concurrent settlement; audit the degree-maximization/differential-system argument and endpoint. Inspect formal correspondence, first-public chronology and whether AI materially developed mathematics rather than only text. No independent proof replay.",
+          "contribution": {
+            "label": "Not established",
+            "basis": "individual source reading; reported allocation, not reconstructed",
+            "rationale": "The dated primary says ChatGPT primarily generated the manuscript, lists6.3astra and Lean4.37.1, and reports no human understanding. The exact mathematical AI allocation is not specified. The retained acknowledgement does not yet reconstruct material AI mathematics in this exact frontier result."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-22",
+            "reportedDate": "2026-12-22",
+            "originalPublicationDate": null,
+            "dateBasis": "Dated primary version/history; smooth-sums header/history conflict and tile version instability explicitly retained where applicable.",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4436",
+        "from": null,
+        "to": {
+          "category": "Superhuman",
+          "confidence": "high",
+          "placement": "tentative",
+          "frontierContribution": {
+            "status": "unclear",
+            "role": "Human-led / AI assisting",
+            "rationale": "The author explicitly acknowledges generative AI for exploring proof strategies, simplifying proof methods and drafting, and reports personally verifying all arguments. Exact tools and retained decisive mathematical steps are not disclosed. The retained acknowledgement does not yet reconstruct material AI mathematics in this exact frontier result.",
+            "evidenceSourceIds": [
+              "Daily20261222_4436"
+            ],
+            "sourceHash": "90dedf9227398d23af5a6678d2112e9164d070b339e7a41a851a811cb1a103b0",
+            "assessedAt": "2026-12-22",
+            "evidenceSummary": "Source-specific primary provenance reading; independent verification is a separate question."
+          },
+          "rationale": "The source explicitly reports the sharp3k-1threshold settling Mader's1979average-degree conjecture for every k. That exact long-standing target supports high historical-frontier confidence; proof correctness and the generic AI-role acknowledgement remain separate. Unclear material AI allocation keeps the displayed frontier placement tentative.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human frontier before the dated primary report: Large highly connected subgraphs in graphs of large average degree",
+          "sourceHash": "90dedf9227398d23af5a6678d2112e9164d070b339e7a41a851a811cb1a103b0",
+          "assessedAt": "2026-12-22",
+          "inclusionConcern": "Audit finite-graph conventions, threshold equality, all-parameter connectivity/size and sharpness. Compare the precise1979Mader target and modern bounds, and establish novelty/earliest chronology. Reconstruct AI mathematical materiality versus general proof exploration; author verification is reported, not independent expert review. Keep the frontier AI contribution tentative until clarified.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "individual source reading; reported allocation, not reconstructed",
+            "rationale": "The author explicitly acknowledges generative AI for exploring proof strategies, simplifying proof methods and drafting, and reports personally verifying all arguments. Exact tools and retained decisive mathematical steps are not disclosed. The retained acknowledgement does not yet reconstruct material AI mathematics in this exact frontier result."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-22",
+            "reportedDate": "2026-12-22",
+            "originalPublicationDate": null,
+            "dateBasis": "Dated primary version/history; smooth-sums header/history conflict and tile version instability explicitly retained where applicable.",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4437",
+        "from": null,
+        "to": {
+          "category": "Superhuman",
+          "confidence": "high",
+          "placement": "best-estimate",
+          "frontierContribution": {
+            "status": "material",
+            "role": "AI-led (reported)",
+            "rationale": "Human-directed Claude, GPT and Gemini agents developed the mathematical argument, certificates, checking software, Lean and manuscript. Lean proves a conditional implication from verifier success; the author reports compiled verification of6061entries, not a completed kernel proof of that computation. No human mathematical audit is claimed. The source directly credits mathematical argument and certificate development.",
+            "evidenceSourceIds": [
+              "Daily20261222_4437"
+            ],
+            "sourceHash": "33cbdbc82c4828f6e872c47271dc27d317be9ff7c389fbe9e6601f4ac329ed6b",
+            "assessedAt": "2026-12-22",
+            "evidenceSummary": "Source-specific primary provenance reading; independent verification is a separate question."
+          },
+          "rationale": "The abstract claims the full classical Erdős matching formula, not merely finite parameter cases. Its exact longstanding target supports high conditional historical-frontier confidence. The conditional Lean theorem and compiled6061-entry verifier concern assurance, not difficulty confidence; neither has been replayed here.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human frontier before the dated primary report: A finite two-layer approach to the Erdős matching conjecture",
+          "sourceHash": "33cbdbc82c4828f6e872c47271dc27d317be9ff7c389fbe9e6601f4ac329ed6b",
+          "assessedAt": "2026-12-22",
+          "inclusionConcern": "Audit all r,k,n quantifiers, induction and two-layer reduction, exact certificate completeness and trusted compiled computation. The6061-entry computation has not been reproduced inside Lean's kernel; do not call the full result kernel-verified. Compare prior partial matching results and related2026proof packages for novelty/priority, pin Zenodo chronology and independently check intended-statement correspondence. No artifacts executed.",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "individual source reading; reported allocation, not reconstructed",
+            "rationale": "Human-directed Claude, GPT and Gemini agents developed the mathematical argument, certificates, checking software, Lean and manuscript. Lean proves a conditional implication from verifier success; the author reports compiled verification of6061entries, not a completed kernel proof of that computation. No human mathematical audit is claimed. The source directly credits mathematical argument and certificate development."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-22",
+            "reportedDate": "2026-12-22",
+            "originalPublicationDate": null,
+            "dateBasis": "Dated primary version/history; smooth-sums header/history conflict and tile version instability explicitly retained where applicable.",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4438",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The primary reports substantial bounded specialist progress; exact historical comparison and novelty remain explicit checks, separate from proof correctness.",
+          "alternatives": [
+            "Expected"
+          ],
+          "comparator": "The human frontier before the dated primary report: The covering number C(17,9,4) is 28",
+          "sourceHash": "58626f48ec3f431476deba81bded180552f5f687b86651a65362d7190f378142",
+          "assessedAt": "2026-12-22",
+          "inclusionConcern": "Check both the28-block construction and27-block impossibility, singleton incidence counts and dependence on Seleznow's classification. Compare prior covering tables and direct verification for genuine novelty, reconcile Zenodo chronology and exact program/certificate scope. AI-assisted auditing is not independent human or end-to-end replay.",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "source attribution; not reconstructed",
+            "rationale": "The retained source attribution reports AI-led or autonomous mathematical work. This allocation has not been independently reconstructed; the strict coding and its rationale remain available separately."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-22",
+            "reportedDate": "2026-12-22",
+            "originalPublicationDate": null,
+            "dateBasis": "Dated primary version/history; smooth-sums header/history conflict and tile version instability explicitly retained where applicable.",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4439",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The primary reports substantial bounded specialist progress; exact historical comparison and novelty remain explicit checks, separate from proof correctness.",
+          "alternatives": [
+            "Expected"
+          ],
+          "comparator": "The human frontier before the dated primary report: Saturation numbers and eventual periods of cycles of lengths eight to fourteen",
+          "sourceHash": "7b7a7c98ac1b5edf393b4550b150c581b25e95253e56e85549e420a53b734007",
+          "assessedAt": "2026-12-22",
+          "inclusionConcern": "Audit the eventual threshold and least-period claim, all seven integer certificates and local-allocation completeness. Identify the genuinely new8–11cases and precise overlap with earlier12-and-longer-cycle work; check independent novelty, chronology, human/model allocation and certificate-to-theorem correspondence. No checker was executed.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The primary describes human-proposed structural methods and guided Codex development of path constraints, chain decompositions, allocation arguments and finite verification. Human understanding is partial. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-22",
+            "reportedDate": "2026-12-22",
+            "originalPublicationDate": null,
+            "dateBasis": "Dated primary version/history; smooth-sums header/history conflict and tile version instability explicitly retained where applicable.",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4440",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The abstract establishes a reported almost-everywhere constancy statement without identifying the common value. Distinguish this from stronger numerical-dimension interpretations and earlier2330upper bounds; precise historical Bellissard formulation remains open for comparison.",
+          "alternatives": [
+            "Expected"
+          ],
+          "comparator": "The human frontier before the dated primary report: A Proof of Bellissard’s Dimension Conjecture",
+          "sourceHash": "65880997731b380d1cdb9a485b82487a14ad8175a84c253ec258b550e6179799",
+          "assessedAt": "2026-12-22",
+          "inclusionConcern": "Audit Gauss-map return comparison, spectral injection/Hölder control and uniform phase quantifiers. Determine the exact historical Bellissard target and distinguish constancy from identifying the value, including prior2330dimension bounds. Check novelty, repository/Palomar chronology, author-linked artifact ownership and exact Lean theorem correspondence; no artifacts executed.",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "source attribution; not reconstructed",
+            "rationale": "The retained source attribution reports AI-led or autonomous mathematical work. This allocation has not been independently reconstructed; the strict coding and its rationale remain available separately."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-22",
+            "reportedDate": "2026-12-22",
+            "originalPublicationDate": null,
+            "dateBasis": "Dated primary version/history; smooth-sums header/history conflict and tile version instability explicitly retained where applicable.",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4441",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The primary reports substantial bounded specialist progress; exact historical comparison and novelty remain explicit checks, separate from proof correctness.",
+          "alternatives": [
+            "Expected"
+          ],
+          "comparator": "The human frontier before the dated primary report: Smooth sums of squares and rank-one matrix curves",
+          "sourceHash": "68e2bf27a3f552aa20b0d154a9042c274da055dd299abd9957dfafe1568d4dd0",
+          "assessedAt": "2026-12-22",
+          "inclusionConcern": "Reconcile the header22Decemberdate with initial-version history21December; the earlier supported history date is retained provisionally. Compare Bony2005, Glaeser1963 and Nagel1973for novelty rather than rediscovery; audit all regularity/flatness/interval hypotheses, model allocation and the scope and independence of solver/reviewer checks. No proof artifact executed.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The primary acknowledges AI-developed arguments and proof/reference checks, Codex review and Xean5/Copilot-coordinated checks, with a separate solver reconstruction and reviewer comparison. Human understanding is partial; this does not establish an independent complete audit. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-22",
+            "reportedDate": "2026-12-21",
+            "originalPublicationDate": null,
+            "dateBasis": "Dated primary version/history; smooth-sums header/history conflict and tile version instability explicitly retained where applicable.",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4442",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The primary reports substantial bounded specialist progress; exact historical comparison and novelty remain explicit checks, separate from proof correctness.",
+          "alternatives": [
+            "Expected"
+          ],
+          "comparator": "The human frontier before the dated primary report: The tile gcd of perfect squared rectangles under deletion",
+          "sourceHash": "237d0fda2f9369d2eef04a4998164db9b0ba31f22b52ef3475b1d338be1627ef",
+          "assessedAt": "2026-12-22",
+          "inclusionConcern": "The versionedv1page exposed the current abstract: pinv4for current claims and use history to distinguish earlier five-deletion and conditional-seven results from later unconditional-seven claims. Audit all41statement correspondences, real/integer/primitivity hypotheses and sharpness classes, separate unverified computations and establish first-public chronology/novelty and artifact ownership. No replay or downloaded execution.",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "source attribution; not reconstructed",
+            "rationale": "The retained source attribution reports AI-led or autonomous mathematical work. This allocation has not been independently reconstructed; the strict coding and its rationale remain available separately."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-22",
+            "reportedDate": "2026-12-22",
+            "originalPublicationDate": null,
+            "dateBasis": "Dated primary version/history; smooth-sums header/history conflict and tile version instability explicitly retained where applicable.",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "version": "1.2.0",
+    "assessedAt": "2026-12-22",
+    "snapshotHash": "471273f044c551515c2ba74777002367c6027a234027854ba545e4ffaea4f582",
+    "changes": [
+      {
+        "id": "4432",
+        "from": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The source reports non-routine bounded progress, not unrestricted Polya or a new settlement of the main Boyle-Handelman target. Comparator scope, novelty and prior chronology remain material checks; correctness is a separate question.",
+          "alternatives": [
+            "Expected"
+          ],
+          "comparator": "The specialist frontier before the dated primary report: A Quantitative Dirichlet Pólya Inequality for Eccentric Annuli",
+          "sourceHash": "c404d183ca5309aca498ad4ebf9c5fa0a633dcc3f4cb656c98eb133437b8291e",
+          "assessedAt": "2026-12-22",
+          "inclusionConcern": "Audit the scattering-phase/Bessel weighted counting argument, uniformity near tangency and thin annuli, strict inequalities and finite integer checks. Compare earlier concentric-annulus and spherical-shell results; this is not unrestricted planar Polya. Establish prior chronology, novelty, exact model allocation and independent correctness; no artifact was executed. Currentv2was read22December: same bounded claim, no verification clearance; full version-diff review remains open.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The dated primary provenance says human-directed AI systems developed the proofs and wrote/reviewed the paper; ChatGPT, Codex and Astra6.2/6.3are listed. No human review of the mathematics is reported. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-21",
+            "reportedDate": "2026-12-20",
+            "originalPublicationDate": null,
+            "dateBasis": "Dated primary version; earliest retained discovery2026-12-21; earlier public chronology unresolved.",
+            "collectionKind": "date-uncertain"
+          }
+        },
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The source reports non-routine bounded progress, not unrestricted Polya or a new settlement of the main Boyle-Handelman target. Comparator scope, novelty and prior chronology remain material checks; correctness is a separate question.",
+          "alternatives": [
+            "Expected"
+          ],
+          "comparator": "The specialist frontier before the dated primary report: A Quantitative Dirichlet Pólya Inequality for Eccentric Annuli",
+          "sourceHash": "c404d183ca5309aca498ad4ebf9c5fa0a633dcc3f4cb656c98eb133437b8291e",
+          "assessedAt": "2026-12-22",
+          "inclusionConcern": "Audit the scattering-phase/Bessel weighted counting argument, uniformity near tangency and thin annuli, strict inequalities and finite integer checks. Compare earlier concentric-annulus and spherical-shell results; this is not unrestricted planar Polya. Establish prior chronology, novelty, exact model allocation and independent correctness; no artifact was executed. Currentv2was read22December: same bounded claim, no verification clearance; full version-diff review remains open. Currentv2was read22December: same bounded claim, no verification clearance; full version-diff review remains open.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The dated primary provenance says human-directed AI systems developed the proofs and wrote/reviewed the paper; ChatGPT, Codex and Astra6.2/6.3are listed. No human review of the mathematics is reported. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-21",
+            "reportedDate": "2026-12-20",
+            "originalPublicationDate": null,
+            "dateBasis": "Dated primary version; earliest retained discovery2026-12-21; earlier public chronology unresolved.",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4434",
+        "from": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The primary reports substantial bounded specialist progress; exact historical comparison and novelty remain explicit checks, separate from proof correctness.",
+          "alternatives": [
+            "Expected"
+          ],
+          "comparator": "The human frontier before the dated primary report: Integral polynomials and randomized adaptive linear approximation",
+          "sourceHash": "3c2f6da9c2fdf936ffd74aef419c43ea1c2f2a6850b7a60286406c728fd26a8a",
+          "assessedAt": "2026-12-22",
+          "inclusionConcern": "Audit the information/randomization model, measurability and arbitrary-depth infimum, polynomial closures and no-ell_1 equivalence; compare earlier adaptive Monte Carlo error floors. Check full Lean statement correspondence, novelty, chronology and exact human/model allocation. Reported local checks were not replayed here.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The primary credits Codex6.3Astra with substantial mathematical arguments, alternatives, literature and Lean development under human direction; local Lean/leanchecker checks and partial human understanding are reported. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-22",
+            "reportedDate": "2026-12-22",
+            "originalPublicationDate": null,
+            "dateBasis": "Dated primary version/history; smooth-sums header/history conflict and tile version instability explicitly retained where applicable.",
+            "collectionKind": "date-uncertain"
+          }
+        },
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The reported structural Banach-space characterization of limiting adaptive/randomized error and the no-ell_1 equivalence is broader than a single Monte Carlo benchmark or known-operator error floor. This supports a non-routine Difficult estimate, not an automatic historical-frontier settlement.",
+          "alternatives": [
+            "Expected"
+          ],
+          "comparator": "The human frontier before the dated primary report: Integral polynomials and randomized adaptive linear approximation",
+          "sourceHash": "3c2f6da9c2fdf936ffd74aef419c43ea1c2f2a6850b7a60286406c728fd26a8a",
+          "assessedAt": "2026-12-22",
+          "inclusionConcern": "Audit the information/randomization model, measurability and arbitrary-depth infimum, polynomial closures and no-ell_1 equivalence; compare earlier adaptive Monte Carlo error floors. Check full Lean statement correspondence, novelty, chronology and exact human/model allocation. Reported local checks were not replayed here.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The primary credits Codex6.3Astra with substantial mathematical arguments, alternatives, literature and Lean development under human direction; local Lean/leanchecker checks and partial human understanding are reported. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-22",
+            "reportedDate": "2026-12-22",
+            "originalPublicationDate": null,
+            "dateBasis": "Dated primary version/history; smooth-sums header/history conflict and tile version instability explicitly retained where applicable.",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4438",
+        "from": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The primary reports substantial bounded specialist progress; exact historical comparison and novelty remain explicit checks, separate from proof correctness.",
+          "alternatives": [
+            "Expected"
+          ],
+          "comparator": "The human frontier before the dated primary report: The covering number C(17,9,4) is 28",
+          "sourceHash": "58626f48ec3f431476deba81bded180552f5f687b86651a65362d7190f378142",
+          "assessedAt": "2026-12-22",
+          "inclusionConcern": "Check both the28-block construction and27-block impossibility, singleton incidence counts and dependence on Seleznow's classification. Compare prior covering tables and direct verification for genuine novelty, reconcile Zenodo chronology and exact program/certificate scope. AI-assisted auditing is not independent human or end-to-end replay.",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "source attribution; not reconstructed",
+            "rationale": "The retained source attribution reports AI-led or autonomous mathematical work. This allocation has not been independently reconstructed; the strict coding and its rationale remain available separately."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-22",
+            "reportedDate": "2026-12-22",
+            "originalPublicationDate": null,
+            "dateBasis": "Dated primary version/history; smooth-sums header/history conflict and tile version instability explicitly retained where applicable.",
+            "collectionKind": "date-uncertain"
+          }
+        },
+        "to": {
+          "category": "Expected",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The specific17-point covering value is obtained through an existing classification and a finite singleton-incidence argument. Without evidence of an exceptional longstanding barrier, normal specialist combinatorial research is the likely baseline. Expected does not mean trivial or verified; novelty and full construction/lower-bound correspondence remain open.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The human frontier before the dated primary report: The covering number C(17,9,4) is 28",
+          "sourceHash": "58626f48ec3f431476deba81bded180552f5f687b86651a65362d7190f378142",
+          "assessedAt": "2026-12-22",
+          "inclusionConcern": "Check both the28-block construction and27-block impossibility, singleton incidence counts and dependence on Seleznow's classification. Compare prior covering tables and direct verification for genuine novelty, reconcile Zenodo chronology and exact program/certificate scope. AI-assisted auditing is not independent human or end-to-end replay.",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "source attribution; not reconstructed",
+            "rationale": "The retained source attribution reports AI-led or autonomous mathematical work. This allocation has not been independently reconstructed; the strict coding and its rationale remain available separately."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-22",
+            "reportedDate": "2026-12-22",
+            "originalPublicationDate": null,
+            "dateBasis": "Dated primary version/history; smooth-sums header/history conflict and tile version instability explicitly retained where applicable.",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4439",
+        "from": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The primary reports substantial bounded specialist progress; exact historical comparison and novelty remain explicit checks, separate from proof correctness.",
+          "alternatives": [
+            "Expected"
+          ],
+          "comparator": "The human frontier before the dated primary report: Saturation numbers and eventual periods of cycles of lengths eight to fourteen",
+          "sourceHash": "7b7a7c98ac1b5edf393b4550b150c581b25e95253e56e85549e420a53b734007",
+          "assessedAt": "2026-12-22",
+          "inclusionConcern": "Audit the eventual threshold and least-period claim, all seven integer certificates and local-allocation completeness. Identify the genuinely new8–11cases and precise overlap with earlier12-and-longer-cycle work; check independent novelty, chronology, human/model allocation and certificate-to-theorem correspondence. No checker was executed.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The primary describes human-proposed structural methods and guided Codex development of path constraints, chain decompositions, allocation arguments and finite verification. Human understanding is partial. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-22",
+            "reportedDate": "2026-12-22",
+            "originalPublicationDate": null,
+            "dateBasis": "Dated primary version/history; smooth-sums header/history conflict and tile version instability explicitly retained where applicable.",
+            "collectionKind": "date-uncertain"
+          }
+        },
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The joint asymptotic formula, exact eventual recurrence and least-period result for seven short cycle lengths require a structural allocation argument and finite certificates, extending earlier long-cycle cases. This is substantial bounded progress, not an unrestricted historical conjecture settlement.",
+          "alternatives": [
+            "Expected"
+          ],
+          "comparator": "The human frontier before the dated primary report: Saturation numbers and eventual periods of cycles of lengths eight to fourteen",
+          "sourceHash": "7b7a7c98ac1b5edf393b4550b150c581b25e95253e56e85549e420a53b734007",
+          "assessedAt": "2026-12-22",
+          "inclusionConcern": "Audit the eventual threshold and least-period claim, all seven integer certificates and local-allocation completeness. Identify the genuinely new8–11cases and precise overlap with earlier12-and-longer-cycle work; check independent novelty, chronology, human/model allocation and certificate-to-theorem correspondence. No checker was executed.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The primary describes human-proposed structural methods and guided Codex development of path constraints, chain decompositions, allocation arguments and finite verification. Human understanding is partial. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-22",
+            "reportedDate": "2026-12-22",
+            "originalPublicationDate": null,
+            "dateBasis": "Dated primary version/history; smooth-sums header/history conflict and tile version instability explicitly retained where applicable.",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4441",
+        "from": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The primary reports substantial bounded specialist progress; exact historical comparison and novelty remain explicit checks, separate from proof correctness.",
+          "alternatives": [
+            "Expected"
+          ],
+          "comparator": "The human frontier before the dated primary report: Smooth sums of squares and rank-one matrix curves",
+          "sourceHash": "68e2bf27a3f552aa20b0d154a9042c274da055dd299abd9957dfafe1568d4dd0",
+          "assessedAt": "2026-12-22",
+          "inclusionConcern": "Reconcile the header22Decemberdate with initial-version history21December; the earlier supported history date is retained provisionally. Compare Bony2005, Glaeser1963 and Nagel1973for novelty rather than rediscovery; audit all regularity/flatness/interval hypotheses, model allocation and the scope and independence of solver/reviewer checks. No proof artifact executed.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The primary acknowledges AI-developed arguments and proof/reference checks, Codex review and Xean5/Copilot-coordinated checks, with a separate solver reconstruction and reviewer comparison. Human understanding is partial; this does not establish an independent complete audit. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-22",
+            "reportedDate": "2026-12-21",
+            "originalPublicationDate": null,
+            "dateBasis": "Dated primary version/history; smooth-sums header/history conflict and tile version instability explicitly retained where applicable.",
+            "collectionKind": "date-uncertain"
+          }
+        },
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The reported smooth/flat function representations and regularity-sensitive matrix/Hilbert-Schmidt factorizations are structural analytic results rather than empirical benchmarks. Comparison with Bony, Glaeser and Nagel remains substantive; a Difficult estimate is conditional on genuine new scope rather than rediscovery.",
+          "alternatives": [
+            "Expected"
+          ],
+          "comparator": "The human frontier before the dated primary report: Smooth sums of squares and rank-one matrix curves",
+          "sourceHash": "68e2bf27a3f552aa20b0d154a9042c274da055dd299abd9957dfafe1568d4dd0",
+          "assessedAt": "2026-12-22",
+          "inclusionConcern": "Reconcile the header22Decemberdate with initial-version history21December; the earlier supported history date is retained provisionally. Compare Bony2005, Glaeser1963 and Nagel1973for novelty rather than rediscovery; audit all regularity/flatness/interval hypotheses, model allocation and the scope and independence of solver/reviewer checks. No proof artifact executed.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "The primary acknowledges AI-developed arguments and proof/reference checks, Codex review and Xean5/Copilot-coordinated checks, with a separate solver reconstruction and reviewer comparison. Human understanding is partial; this does not establish an independent complete audit. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-22",
+            "reportedDate": "2026-12-21",
+            "originalPublicationDate": null,
+            "dateBasis": "Dated primary version/history; smooth-sums header/history conflict and tile version instability explicitly retained where applicable.",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4442",
+        "from": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The primary reports substantial bounded specialist progress; exact historical comparison and novelty remain explicit checks, separate from proof correctness.",
+          "alternatives": [
+            "Expected"
+          ],
+          "comparator": "The human frontier before the dated primary report: The tile gcd of perfect squared rectangles under deletion",
+          "sourceHash": "237d0fda2f9369d2eef04a4998164db9b0ba31f22b52ef3475b1d338be1627ef",
+          "assessedAt": "2026-12-22",
+          "inclusionConcern": "The versionedv1page exposed the current abstract: pinv4for current claims and use history to distinguish earlier five-deletion and conditional-seven results from later unconditional-seven claims. Audit all41statement correspondences, real/integer/primitivity hypotheses and sharpness classes, separate unverified computations and establish first-public chronology/novelty and artifact ownership. No replay or downloaded execution.",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "source attribution; not reconstructed",
+            "rationale": "The retained source attribution reports AI-led or autonomous mathematical work. This allocation has not been independently reconstructed; the strict coding and its rationale remain available separately."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-22",
+            "reportedDate": "2026-12-22",
+            "originalPublicationDate": null,
+            "dateBasis": "Dated primary version/history; smooth-sums header/history conflict and tile version instability explicitly retained where applicable.",
+            "collectionKind": "date-uncertain"
+          }
+        },
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "Uniform sharp deletion invariance across perfect squared squares and prime-dependent bounds go beyond a single dissection witness or known-mathematics formalization. The source reports structural geometric/divisibility arguments, supporting Difficult without inferring a long-standing-frontier settlement from Lean coverage.",
+          "alternatives": [
+            "Expected"
+          ],
+          "comparator": "The human frontier before the dated primary report: The tile gcd of perfect squared rectangles under deletion",
+          "sourceHash": "237d0fda2f9369d2eef04a4998164db9b0ba31f22b52ef3475b1d338be1627ef",
+          "assessedAt": "2026-12-22",
+          "inclusionConcern": "The versionedv1page exposed the current abstract: pinv4for current claims and use history to distinguish earlier five-deletion and conditional-seven results from later unconditional-seven claims. Audit all41statement correspondences, real/integer/primitivity hypotheses and sharpness classes, separate unverified computations and establish first-public chronology/novelty and artifact ownership. No replay or downloaded execution.",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "source attribution; not reconstructed",
+            "rationale": "The retained source attribution reports AI-led or autonomous mathematical work. This allocation has not been independently reconstructed; the strict coding and its rationale remain available separately."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-22",
+            "reportedDate": "2026-12-22",
+            "originalPublicationDate": null,
+            "dateBasis": "Dated primary version/history; smooth-sums header/history conflict and tile version instability explicitly retained where applicable.",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      }
+    ]
   }
 ]

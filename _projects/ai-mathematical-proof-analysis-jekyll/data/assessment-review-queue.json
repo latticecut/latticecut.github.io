@@ -1,6 +1,6 @@
 {
   "version": "1.2.0",
-  "assessedAt": "2026-12-21",
+  "assessedAt": "2026-12-22",
   "samplingWeek": 2972,
   "status": "pending selective review; not completed verification",
   "items": [
@@ -34635,7 +34635,7 @@
       "placement": "best-estimate",
       "priority": 1,
       "reasons": [
-        "Audit the scattering-phase/Bessel weighted counting argument, uniformity near tangency and thin annuli, strict inequalities and finite integer checks. Compare earlier concentric-annulus and spherical-shell results; this is not unrestricted planar Polya. Establish prior chronology, novelty, exact model allocation and independent correctness; no artifact was executed."
+        "Audit the scattering-phase/Bessel weighted counting argument, uniformity near tangency and thin annuli, strict inequalities and finite integer checks. Compare earlier concentric-annulus and spherical-shell results; this is not unrestricted planar Polya. Establish prior chronology, novelty, exact model allocation and independent correctness; no artifact was executed. Currentv2was read22December: same bounded claim, no verification clearance; full version-diff review remains open. Currentv2was read22December: same bounded claim, no verification clearance; full version-diff review remains open."
       ]
     },
     {
@@ -34647,6 +34647,102 @@
       "reasons": [
         "Audit all-order trace positivity and the exact parameter ranges, spectral-gap comparison and dimension bounds in the full manuscript; the displayed hypotheses are compatible, and no contradiction is established here. Check matrix/certificate and26-declaration correspondence, novelty, earlier chronology and AI mathematical materiality. The stable primary identifies author and AI disclosure, resolving the prior minimum identity/connection gap, but artifact ownership and independent proof verification remain open. No proof/code was executed.",
         "AI contribution not established"
+      ]
+    },
+    {
+      "id": "4434",
+      "category": "Difficult",
+      "confidence": "medium",
+      "placement": "best-estimate",
+      "priority": 1,
+      "reasons": [
+        "Audit the information/randomization model, measurability and arbitrary-depth infimum, polynomial closures and no-ell_1 equivalence; compare earlier adaptive Monte Carlo error floors. Check full Lean statement correspondence, novelty, chronology and exact human/model allocation. Reported local checks were not replayed here."
+      ]
+    },
+    {
+      "id": "4435",
+      "category": "Superhuman",
+      "confidence": "medium",
+      "placement": "tentative",
+      "priority": 1,
+      "reasons": [
+        "Apparent breakthrough: check human comparator, novelty, proof scope and AI contribution",
+        "Distinguish the prime-step target from stronger congruence-preserving formulations. Compare Delaygue2026 and Delaygue-Rivoal2022, the1971target and any concurrent settlement; audit the degree-maximization/differential-system argument and endpoint. Inspect formal correspondence, first-public chronology and whether AI materially developed mathematics rather than only text. No independent proof replay.",
+        "AI contribution not established",
+        "Tentative AI-frontier placement: material mathematical contribution is not established"
+      ]
+    },
+    {
+      "id": "4436",
+      "category": "Superhuman",
+      "confidence": "high",
+      "placement": "tentative",
+      "priority": 1,
+      "reasons": [
+        "Apparent breakthrough: check human comparator, novelty, proof scope and AI contribution",
+        "Audit finite-graph conventions, threshold equality, all-parameter connectivity/size and sharpness. Compare the precise1979Mader target and modern bounds, and establish novelty/earliest chronology. Reconstruct AI mathematical materiality versus general proof exploration; author verification is reported, not independent expert review. Keep the frontier AI contribution tentative until clarified.",
+        "Tentative AI-frontier placement: material mathematical contribution is not established"
+      ]
+    },
+    {
+      "id": "4437",
+      "category": "Superhuman",
+      "confidence": "high",
+      "placement": "best-estimate",
+      "priority": 1,
+      "reasons": [
+        "Apparent breakthrough: check human comparator, novelty, proof scope and AI contribution",
+        "Audit all r,k,n quantifiers, induction and two-layer reduction, exact certificate completeness and trusted compiled computation. The6061-entry computation has not been reproduced inside Lean's kernel; do not call the full result kernel-verified. Compare prior partial matching results and related2026proof packages for novelty/priority, pin Zenodo chronology and independently check intended-statement correspondence. No artifacts executed."
+      ]
+    },
+    {
+      "id": "4438",
+      "category": "Expected",
+      "confidence": "medium",
+      "placement": "best-estimate",
+      "priority": 1,
+      "reasons": [
+        "Check both the28-block construction and27-block impossibility, singleton incidence counts and dependence on Seleznow's classification. Compare prior covering tables and direct verification for genuine novelty, reconcile Zenodo chronology and exact program/certificate scope. AI-assisted auditing is not independent human or end-to-end replay."
+      ]
+    },
+    {
+      "id": "4439",
+      "category": "Difficult",
+      "confidence": "medium",
+      "placement": "best-estimate",
+      "priority": 1,
+      "reasons": [
+        "Audit the eventual threshold and least-period claim, all seven integer certificates and local-allocation completeness. Identify the genuinely new8–11cases and precise overlap with earlier12-and-longer-cycle work; check independent novelty, chronology, human/model allocation and certificate-to-theorem correspondence. No checker was executed."
+      ]
+    },
+    {
+      "id": "4440",
+      "category": "Difficult",
+      "confidence": "medium",
+      "placement": "best-estimate",
+      "priority": 1,
+      "reasons": [
+        "Audit Gauss-map return comparison, spectral injection/Hölder control and uniform phase quantifiers. Determine the exact historical Bellissard target and distinguish constancy from identifying the value, including prior2330dimension bounds. Check novelty, repository/Palomar chronology, author-linked artifact ownership and exact Lean theorem correspondence; no artifacts executed."
+      ]
+    },
+    {
+      "id": "4441",
+      "category": "Difficult",
+      "confidence": "medium",
+      "placement": "best-estimate",
+      "priority": 1,
+      "reasons": [
+        "Reconcile the header22Decemberdate with initial-version history21December; the earlier supported history date is retained provisionally. Compare Bony2005, Glaeser1963 and Nagel1973for novelty rather than rediscovery; audit all regularity/flatness/interval hypotheses, model allocation and the scope and independence of solver/reviewer checks. No proof artifact executed."
+      ]
+    },
+    {
+      "id": "4442",
+      "category": "Difficult",
+      "confidence": "medium",
+      "placement": "best-estimate",
+      "priority": 1,
+      "reasons": [
+        "The versionedv1page exposed the current abstract: pinv4for current claims and use history to distinguish earlier five-deletion and conditional-seven results from later unconditional-seven claims. Audit all41statement correspondences, real/integer/primitivity hypotheses and sharpness classes, separate unverified computations and establish first-public chronology/novelty and artifact ownership. No replay or downloaded execution."
       ]
     },
     {
