@@ -237735,5 +237735,560 @@
         }
       }
     ]
+  },
+  {
+    "version": "1.2.0",
+    "assessedAt": "2026-12-25",
+    "snapshotHash": "6b77355a44d38528580e78b29c26d9254622b652b0b3821271142ee7278911c4",
+    "changes": [
+      {
+        "id": "4443",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The thickened three-dimensional infinite-path theorem is substantial non-routine probability progress, but is explicitly not a settlement of the unthickened open problem.",
+          "alternatives": [
+            "Expected"
+          ],
+          "comparator": "The specialist human frontier immediately before the reported bounded result: Infinite paths in random pairings of the cubic lattice",
+          "sourceHash": "e41fa4cfb06f650852ee666a032b74faace8739a45f9e94f3bf5bf09e4af63d6",
+          "assessedAt": "2026-12-25",
+          "inclusionConcern": "Check thickened K>=985 versus unthickened K=1 scope, precise independence/law/parity assumptions, corrected determinant/electrical-energy argument, novelty and earliest repository chronology. Reported simulations and AI checks have not been independently replayed.",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "source attribution; not reconstructed",
+            "rationale": "The retained source attribution reports AI-led or autonomous mathematical work. This allocation has not been independently reconstructed; the strict coding and its rationale remain available separately."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-23",
+            "reportedDate": "2026-12-23",
+            "originalPublicationDate": null,
+            "dateBasis": "Inspected dated primary version/history; earlier versions and linked repositories remain explicit chronology flags, not silently established priority.",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4444",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "Removing an exceptional set of lengths with an explicit effective lower bound is a substantive Diophantine-combinatorial improvement, not the much broader normality conjecture.",
+          "alternatives": [
+            "Expected"
+          ],
+          "comparator": "The specialist human frontier immediately before the reported bounded result: The block complexity of the digits of e",
+          "sourceHash": "4f6359bc0ea3db84af2ae1361a9f078bd530501fed2f88e36e690967d3ab37e7",
+          "assessedAt": "2026-12-25",
+          "inclusionConcern": "Check exact all-base/all-length constants and thresholds, finite checks and comparison with Barez/prior digit-complexity bounds. Establish earliest repository chronology and retained AI allocation. Do not conflate superlinear block complexity with digit normality; no ancillary program was executed.",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "source attribution; not reconstructed",
+            "rationale": "The retained source attribution reports AI-led or autonomous mathematical work. This allocation has not been independently reconstructed; the strict coding and its rationale remain available separately."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-23",
+            "reportedDate": "2026-12-23",
+            "originalPublicationDate": null,
+            "dateBasis": "Inspected dated primary version/history; earlier versions and linked repositories remain explicit chronology flags, not silently established priority.",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4445",
+        "from": null,
+        "to": {
+          "category": "Superhuman",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "frontierContribution": {
+            "status": "material",
+            "role": "AI-led (reported)",
+            "rationale": "The primary credits ChatGPT-6.3 Astra Pro with the paper and mathematical results apart from prompts and mild human editing; the author claims no mathematical contribution. Proof correctness and formal correspondence remain separately flagged.",
+            "evidenceSourceIds": [
+              "Daily20261225_4445"
+            ],
+            "sourceHash": "5d64f690533f4762652d1d51b31534c43660e578f93d608eaccf838038175b1b",
+            "assessedAt": "2026-12-25",
+            "evidenceSummary": "Source-specific primary attribution reading; no downloaded artifact executed or independent proof verification inferred."
+          },
+          "rationale": "The reported quadratic counterexample crosses the stated almost-disjoint-triangle conjectural frontier, including the earlier Solymosi–Wong target. Medium reflects unresolved exact chronology/formulations, not missing independent verification.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The specialist human frontier immediately before the reported bounded result: Quadratically many almost disjoint triangles in three dimensions",
+          "sourceHash": "5d64f690533f4762652d1d51b31534c43660e578f93d608eaccf838038175b1b",
+          "assessedAt": "2026-12-25",
+          "inclusionConcern": "Check exact conjecture formulations/history against the2002/2017/2022literature, geometric nonintersection/nondegeneracy, all-n construction and angle quantifiers. Recover missingv1/earliest chronology and independently review correctness. Historical-frontier classification is conditional on the reported exact disproof, not proof verification.",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "individual source reading; reported allocation, not reconstructed",
+            "rationale": "The primary credits ChatGPT-6.3 Astra Pro with the paper and mathematical results apart from prompts and mild human editing; the author claims no mathematical contribution. Proof correctness and formal correspondence remain separately flagged."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-23",
+            "reportedDate": "2026-12-23",
+            "originalPublicationDate": null,
+            "dateBasis": "Inspected dated primary version/history; earlier versions and linked repositories remain explicit chronology flags, not silently established priority.",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4446",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "A conditional derivation of arm exponents from a single-interface hypothesis is a substantial specialist probability reduction, not a claim to have proved the assumed convergence.",
+          "alternatives": [
+            "Expected"
+          ],
+          "comparator": "The specialist human frontier immediately before the reported bounded result: Four alternating FK arms from convergence of a single chordal interface",
+          "sourceHash": "2e2ee2e48c7bc35ccc96d4991d19da1777219d215405daabdaa3638ae58e27e1",
+          "assessedAt": "2026-12-25",
+          "inclusionConcern": "Preserve the convergence hypothesis, q/kappa range, exponent and uniformity. Compare this conditional single-interface derivation with OpenAI's broader interface package rather than counting the same theorem twice; it is a separately attributed conditional argument. Reconcile Zenodo25266655earliest edition and exact mathematical AI materiality versus writing only.",
+          "contribution": {
+            "label": "Not established",
+            "basis": "insufficient allocation evidence",
+            "rationale": "Yan Ru Pei's primary states mixed human/AI writing and partial human understanding; mathematical AI allocation and tools are not specified."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-23",
+            "reportedDate": "2026-12-23",
+            "originalPublicationDate": null,
+            "dateBasis": "Inspected dated primary version/history; earlier versions and linked repositories remain explicit chronology flags, not silently established priority.",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4447",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "Exact-dimensional measure and multifractal structure is broader than an isolated support-dimension bound; likely non-routine operator-theoretic progress, with novelty and scope still flagged.",
+          "alternatives": [
+            "Expected"
+          ],
+          "comparator": "The specialist human frontier immediately before the reported bounded result: Exact Dimension Zero and the Multifractal Spectrum of the Density of States of the Critical Almost Mathieu Operator",
+          "sourceHash": "5554b6d321bd7b618e5a0726af3c3e888d47050274ac4947b276904369e8fbcf",
+          "assessedAt": "2026-12-25",
+          "inclusionConcern": "Distinguish measure dimension from support-spectrum dimension and existing2330/4440bounds/constancy. Check all a.e., endpoint and pressure-regularity hypotheses, new scope/chronology and mathematical AI contribution versus presentation. No verification or provisional clearance follows from related results.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "Liu and Wang acknowledge AI tools for organizing proof structure, language and presentation while accepting responsibility for mathematical content; retained mathematical materiality is unclear."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-23",
+            "reportedDate": "2026-12-23",
+            "originalPublicationDate": null,
+            "dateBasis": "Inspected dated primary version/history; earlier versions and linked repositories remain explicit chronology flags, not silently established priority.",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4448",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "A structural classification with sharp frequency obstructions and asymptotic extensions is substantial bounded combinatorics; it is not the unrestricted historical conjecture.",
+          "alternatives": [
+            "Expected"
+          ],
+          "comparator": "The specialist human frontier immediately before the reported bounded result: Frankl-complete triple systems and sharp marked frequencies",
+          "sourceHash": "9adf9c6a9b9d3860b7128e681ee2fd3b7745f2f63ad9a1a80fd637eb1fa7c169",
+          "assessedAt": "2026-12-25",
+          "inclusionConcern": "Check the seven-path classification, marked-frequency infimum/strictness and exact certificates/enumeration. Reconcile earlier10Decemberresearch draft at GitHubcommit7381face934821bdc91e30b02c3438340f2e8a03 and related Long packages;23Decemberis the inspected primary-report date, not established first-ever appearance. Distinguish restricted Morris test from full union-closed conjecture and check precise AI allocation.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "Christopher Long directed the research and directly credits ChatGPT/Codex with mathematical, verification and writing assistance; human understanding is reported. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-23",
+            "reportedDate": "2026-12-23",
+            "originalPublicationDate": null,
+            "dateBasis": "Inspected dated primary version/history; earlier versions and linked repositories remain explicit chronology flags, not silently established priority.",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4449",
+        "from": null,
+        "to": {
+          "category": "Superhuman",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "frontierContribution": {
+            "status": "material",
+            "role": "AI-led (reported)",
+            "rationale": "Pak's primary credits Claude with the original proof/formalization via Martín Salvador's argument, and ChatGPT-6.3 Astra Pro with the new draft/results except prompts; the author claims no mathematical contribution. Reported formalization covers only earlier exponent2281, not current13.495bounds. Proof correctness and formal correspondence remain separately flagged.",
+            "evidenceSourceIds": [
+              "Daily20261225_4449"
+            ],
+            "sourceHash": "b7f6a590e252bd7a8016e1d125e7047fceae76768e01856b180a521d34981bc7",
+            "assessedAt": "2026-12-25",
+            "evidenceSummary": "Source-specific primary attribution reading; no downloaded artifact executed or independent proof verification inferred."
+          },
+          "rationale": "The reported uniform polynomial-grid realization resolves the stated Pak–Wilson frontier; current sharpening is not a second settlement. Medium reflects original/current proof chronology and precise target history.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The specialist human frontier immediately before the reported bounded result: Integer realizations of triangulations on a polynomial grid",
+          "sourceHash": "b7f6a590e252bd7a8016e1d125e7047fceae76768e01856b180a521d34981bc7",
+          "assessedAt": "2026-12-25",
+          "inclusionConcern": "Pin currentv2rather than mutablev1. Reconcile original22DecemberMartín Salvador repository ownership/first-public content and current improvement as one package, not AI-only exposition counted twice. Check triangulation/convexity hypotheses, exponent/rounding arguments and stacked lower examples. Do not describe current sharper theorem as formally verified.",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "individual source reading; reported allocation, not reconstructed",
+            "rationale": "Pak's primary credits Claude with the original proof/formalization via Martín Salvador's argument, and ChatGPT-6.3 Astra Pro with the new draft/results except prompts; the author claims no mathematical contribution. Reported formalization covers only earlier exponent2281, not current13.495bounds. Proof correctness and formal correspondence remain separately flagged."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-23",
+            "reportedDate": "2026-12-23",
+            "originalPublicationDate": null,
+            "dateBasis": "Inspected dated primary version/history; earlier versions and linked repositories remain explicit chronology flags, not silently established priority.",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4450",
+        "from": null,
+        "to": {
+          "category": "Superhuman",
+          "confidence": "high",
+          "placement": "best-estimate",
+          "frontierContribution": {
+            "status": "material",
+            "role": "AI-led (reported)",
+            "rationale": "The primary names Astra6.3/Fable5.2under loose supervision; the author-linked repository README directly credits AI with mathematics, Lean, verification and writing. The author checked the statement and intended formal correspondence, not the proof. Proof correctness and formal correspondence remain separately flagged.",
+            "evidenceSourceIds": [
+              "Daily20261225_4450"
+            ],
+            "sourceHash": "876d08acdf8a4235152649a7104a87458e207c33b1c216df23e568fcd14c5018",
+            "assessedAt": "2026-12-25",
+            "evidenceSummary": "Source-specific primary attribution reading; no downloaded artifact executed or independent proof verification inferred."
+          },
+          "rationale": "A uniform nonzero extension below the longstanding Birkhoff–Lewis boundary is a precise historical-frontier improvement, with pre-existing2009/2013question history and material AI mathematics explicitly reported. It does not settle the entire real four-colour interval.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The specialist human frontier immediately before the reported bounded result: The 5-epsilon colour theorem",
+          "sourceHash": "876d08acdf8a4235152649a7104a87458e207c33b1c216df23e568fcd14c5018",
+          "assessedAt": "2026-12-25",
+          "inclusionConcern": "Check exact epsilon/endpoints/graph class, local planarity and chromatic-polynomial correspondence, Lean axioms and independent certificate-checker scope. Reconcile repository/Palomar earliest chronology and independently verify the reported proof. Do not claim positivity on the full(4,5)interval or independent verification by this automation.",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "individual source reading; reported allocation, not reconstructed",
+            "rationale": "The primary names Astra6.3/Fable5.2under loose supervision; the author-linked repository README directly credits AI with mathematics, Lean, verification and writing. The author checked the statement and intended formal correspondence, not the proof. Proof correctness and formal correspondence remain separately flagged."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-23",
+            "reportedDate": "2026-12-23",
+            "originalPublicationDate": null,
+            "dateBasis": "Inspected dated primary version/history; earlier versions and linked repositories remain explicit chronology flags, not silently established priority.",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4451",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "Progress beyond the first Koszul degree and complete-series parameter regimes is substantial partial algebraic progress, not unrestricted settlement of the conjecture.",
+          "alternatives": [
+            "Expected"
+          ],
+          "comparator": "The specialist human frontier immediately before the reported bounded result: Froberg's Conjecture in Large Degree: Beyond the First Koszul Relations and Orthogonal Identifiability of Sums of Squares",
+          "sourceHash": "59a1d4e7d93206277ebce327818aa0ba8b06935647c1c6cf6edcc3d60aef37b7",
+          "assessedAt": "2026-12-25",
+          "inclusionConcern": "Check genericity, large-degree, characteristic and rank/degree quantifiers and Gram-identifiability correspondence. Compare distinct earlier3976through2din many variables and conditional3990results without conflating regimes. Establish novelty, first-public chronology and exact mathematical AI allocation; no formal verification is inferred.",
+          "contribution": {
+            "label": "Not established",
+            "basis": "insufficient allocation evidence",
+            "rationale": "Primary metadata labels the work primarily AI-generated, names Claude Fable/Opus, Gemini and Codex and reports no human understanding; claim-level mathematical allocation is not given."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-23",
+            "reportedDate": "2026-12-23",
+            "originalPublicationDate": null,
+            "dateBasis": "Inspected dated primary version/history; earlier versions and linked repositories remain explicit chronology flags, not silently established priority.",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4452",
+        "from": null,
+        "to": {
+          "category": "Superhuman",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "frontierContribution": {
+            "status": "material",
+            "role": "AI-led (reported)",
+            "rationale": "The author says Claude, ChatGPT and Gemini performed overwhelmingly the work under human supervision; no human technical understanding is reported. Proof correctness and formal correspondence remain separately flagged.",
+            "evidenceSourceIds": [
+              "Daily20261225_4452"
+            ],
+            "sourceHash": "3fb2413f09b5d7752dfdb619b9823412b55eabf92232f23b7baa201d976f9c50",
+            "assessedAt": "2026-12-25",
+            "evidenceSummary": "Source-specific primary attribution reading; no downloaded artifact executed or independent proof verification inferred."
+          },
+          "rationale": "A sharp universal smooth-surface embedding dimension addresses the classical Nash dimensional frontier; medium reflects dependency/scope and earlier-version chronology rather than absence of independent proof verification.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The specialist human frontier immediately before the reported bounded result: Nash's Minimum Dimension to Embed Every Smooth Surface Without Stretching Equals5",
+          "sourceHash": "3fb2413f09b5d7752dfdb619b9823412b55eabf92232f23b7baa201d976f9c50",
+          "assessedAt": "2026-12-25",
+          "inclusionConcern": "Distinguish embeddings from imported four-dimensional immersions; check smoothness, completeness, topology, curvature and properness hypotheses, RP2exceptions and dependency correspondence. Compare OpenAI333, Kitamura9October and Wu/Peng6Decemberinputs rather than recounting them. Recover earlier versions despite primaryv1commentVersion3, earliest public chronology, retained AI allocation and independent correctness review.",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "individual source reading; reported allocation, not reconstructed",
+            "rationale": "The author says Claude, ChatGPT and Gemini performed overwhelmingly the work under human supervision; no human technical understanding is reported. Proof correctness and formal correspondence remain separately flagged."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-23",
+            "reportedDate": "2026-12-23",
+            "originalPublicationDate": null,
+            "dateBasis": "Inspected dated primary version/history; earlier versions and linked repositories remain explicit chronology flags, not silently established priority.",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4453",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "Realization of all finite ranks goes materially beyond known0/1/2values, but the precise target is a recent2023question rather than a demonstrated longstanding frontier.",
+          "alternatives": [
+            "Expected"
+          ],
+          "comparator": "The specialist human frontier immediately before the reported bounded result: Every Natural Number Is a Complexity Rank",
+          "sourceHash": "c721ac0a8ff2b1eef03a1497c8d6781904d28efcf8c8ea9d6dfb70cb21fee518",
+          "assessedAt": "2026-12-25",
+          "inclusionConcern": "Check C*-algebra definitions/existence and finite/transfinite scope; distinguish from existing173complexity-rank-one implies real-rank-zero. Audit Idx-cardinality and theorem correspondence, standard axioms, repositorycommit e521808c029acb4c43193cf6e4f716e8ee8f94a4ownership/earliest chronology and independent verification. Multi-model audits are not human review or replay.",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "source attribution; not reconstructed",
+            "rationale": "The retained source attribution reports AI-led or autonomous mathematical work. This allocation has not been independently reconstructed; the strict coding and its rationale remain available separately."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-23",
+            "reportedDate": "2026-12-23",
+            "originalPublicationDate": null,
+            "dateBasis": "Inspected dated primary version/history; earlier versions and linked repositories remain explicit chronology flags, not silently established priority.",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4454",
+        "from": null,
+        "to": {
+          "category": "Expected",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The exact sharp bound is for a specially separated spiral class, not unrestricted convex-position sets. It is useful bounded geometric-combinatorial research, without evidence of an exceptional longstanding barrier.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The specialist human frontier immediately before the reported bounded result: An exact Erdős–Szekeres theorem for spirals",
+          "sourceHash": "6fe2376e11714bfe12a9320797d731d72a96c8a2f155fdeed8b6ff44a8a55166",
+          "assessedAt": "2026-12-25",
+          "inclusionConcern": "Verify large-R/geometric hypotheses and quantifiers, orientation class and exact sharpness, novelty and earliest repository chronology. Lean claims cover combinatorial ray theorem and Lemma10, not geometric steps; no person checked the proofs in detail. Reconcile overlap with the separate cups–caps package without counting shared lemmas twice.",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "source attribution; not reconstructed",
+            "rationale": "The retained source attribution reports AI-led or autonomous mathematical work. This allocation has not been independently reconstructed; the strict coding and its rationale remain available separately."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-25",
+            "reportedDate": "2026-12-24",
+            "originalPublicationDate": null,
+            "dateBasis": "Inspected dated primary version/history; earlier versions and linked repositories remain explicit chronology flags, not silently established priority.",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4455",
+        "from": null,
+        "to": {
+          "category": "Expected",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "A localized combinatorial inequality answers a recent target with a short argument; the source explicitly says no improvement to general convex-polygon bounds. Normal specialist research is the likely comparator.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The specialist human frontier immediately before the reported bounded result: An LYM inequality for cups and caps",
+          "sourceHash": "09ca47d7575565a341c4502504173d5ebad222a75cd23cf3bafff29400630956",
+          "assessedAt": "2026-12-25",
+          "inclusionConcern": "Check definitions/path lengths and exact inequality, prior Tarab conjecture and first-public repository chronology, formal statement/axioms and corollary coverage. No person checked the proofs in detail; AI cross-checks are not independent human review. Distinguish this general cups–caps claim from the restricted spiral application.",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "source attribution; not reconstructed",
+            "rationale": "The retained source attribution reports AI-led or autonomous mathematical work. This allocation has not been independently reconstructed; the strict coding and its rationale remain available separately."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-25",
+            "reportedDate": "2026-12-24",
+            "originalPublicationDate": null,
+            "dateBasis": "Inspected dated primary version/history; earlier versions and linked repositories remain explicit chronology flags, not silently established priority.",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4456",
+        "from": null,
+        "to": {
+          "category": "Expected",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "A second extremum and uniqueness in a restricted additive/Fibonacci class is bounded specialist research based on a companion theorem, not a demonstrated longstanding barrier.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The specialist human frontier immediately before the reported bounded result: The second maximum for primitive sets with additive relations and no doublings",
+          "sourceHash": "288bed27b813787e609b4ffa44bc02096a6940fa24491fda43413ed8cfd90ed7",
+          "assessedAt": "2026-12-25",
+          "inclusionConcern": "Check companion first-maximum theorem dependency, rank/primitivity/no-doubling assumptions, uniqueness and small-order/Gram computations, novelty and earlier publication. Human review was partial and internal computations are neither independent review nor formal verification.",
+          "contribution": {
+            "label": "AI-led (reported)",
+            "basis": "source attribution; not reconstructed",
+            "rationale": "The retained source attribution reports AI-led or autonomous mathematical work. This allocation has not been independently reconstructed; the strict coding and its rationale remain available separately."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-25",
+            "reportedDate": "2026-12-24",
+            "originalPublicationDate": null,
+            "dateBasis": "Inspected dated primary version/history; earlier versions and linked repositories remain explicit chronology flags, not silently established priority.",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4457",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The uniform sharp independent-equation bounds and structural balance conclusions require a non-routine combinatorial argument beyond shortening one example. Exact target history is still being checked.",
+          "alternatives": [
+            "Expected"
+          ],
+          "comparator": "The specialist human frontier immediately before the reported bounded result: The maximum size of an independent system of constant-free word equations in three variables",
+          "sourceHash": "74aca0b4dc91411a9ab0f3559de7e050a4318036fc3c02847cf18522986e1996",
+          "assessedAt": "2026-12-25",
+          "inclusionConcern": "Reconcile earlier arXiv2612.14075v1 chronology and exact construction versus newly proved upper bounds; keep one package. Check free-monoid/semigroup and balance hypotheses and proof completeness. Enumeration concerns shortest equations for four fixed substitutions, not the upper-bound proof; mentioned verification programs are missing from this deposit.",
+          "contribution": {
+            "label": "Human-led / AI assisting",
+            "basis": "coded allocation",
+            "rationale": "Author directly attributes construction search, upper-bound development/checking and writing/programs to ChatGPT and Codex. No explicit generation-stage table with concrete operations and evidence makes the decisive stage reconstructible, so conservative precedence codes this row human-led."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-25",
+            "reportedDate": "2026-12-24",
+            "originalPublicationDate": null,
+            "dateBasis": "Inspected dated primary version/history; earlier versions and linked repositories remain explicit chronology flags, not silently established priority.",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4458",
+        "from": null,
+        "to": {
+          "category": "Difficult",
+          "confidence": "medium",
+          "placement": "best-estimate",
+          "rationale": "The uniform exponential supertransitivity/index relation and improved asymptotic rate link several structural operator-algebraic invariants; conditional formal inputs and AI allocation stay separate.",
+          "alternatives": [
+            "Expected"
+          ],
+          "comparator": "The specialist human frontier immediately before the reported bounded result: A highly supertransitive subfactor has large index",
+          "sourceHash": "c258aa66cf62aba07421388cf5d0b4299976ef64111f9b7aac150b0435da4b22",
+          "assessedAt": "2026-12-25",
+          "inclusionConcern": "Check finite-depth/index/supertransitivity hypotheses and asymptotic threshold; Lean is conditional on the standard-invariant construction and, for part(i), classification through index21/4. Author checked statements/correspondence, not all proofs. Establish material mathematical AI allocation, novelty, earliest chronology and independent verification; do not describe conditional formalization as unconditional.",
+          "contribution": {
+            "label": "Not established",
+            "basis": "insufficient allocation evidence",
+            "rationale": "Primary manuscript attributes writing to Astra6.3 and Fable5.2 under loose supervision; exact mathematical allocation remains unclear."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-25",
+            "reportedDate": "2026-12-24",
+            "originalPublicationDate": null,
+            "dateBasis": "Inspected dated primary version/history; earlier versions and linked repositories remain explicit chronology flags, not silently established priority.",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      },
+      {
+        "id": "4459",
+        "from": null,
+        "to": {
+          "category": "Superhuman",
+          "confidence": "high",
+          "placement": "tentative",
+          "frontierContribution": {
+            "status": "unclear",
+            "role": "Not established",
+            "rationale": "Primary metadata explicitly labels primarily AI-generated and names Claude5.5/5.6 and ChatGPT6.3; exact proof allocation is not supplied. Proof correctness and formal correspondence remain separately flagged.",
+            "evidenceSourceIds": [
+              "Daily20261225_4459"
+            ],
+            "sourceHash": "f6c6b0fad8c1732a197ad6b8dcd4ce573a9b02cd7d3f0c65a2e5183b4ddfad71",
+            "assessedAt": "2026-12-25",
+            "evidenceSummary": "Source-specific primary attribution reading; no downloaded artifact executed or independent proof verification inferred."
+          },
+          "rationale": "The paper reports full settlement of the precise2011Brightwell–Luczak and2013Vershik targets. This is clear longstanding historical-frontier scope; mathematical AI allocation remains unclear and hence AI-frontier placement stays tentative.",
+          "alternatives": [
+            "Difficult"
+          ],
+          "comparator": "The specialist human frontier immediately before the reported bounded result: Limits of uniform linear extensions are extremal: proof of conjectures of Brightwell–Luczak and Vershik",
+          "sourceHash": "f6c6b0fad8c1732a197ad6b8dcd4ce573a9b02cd7d3f0c65a2e5183b4ddfad71",
+          "assessedAt": "2026-12-25",
+          "inclusionConcern": "Currentv3is pinned; reconcile and reconcile metadata-only revisions with Zenodo25607296 earliest date. Check label/local-finiteness/down-set hypotheses, conjecture scope and novelty. Claimed Lean excludes Choquet-simplex property and full AF-algebra interpretation; traces are graph functions. Establish exact mathematical AI allocation and independent statement/proof verification; no human understanding is reported.",
+          "contribution": {
+            "label": "Not established",
+            "basis": "individual source reading; reported allocation, not reconstructed",
+            "rationale": "Primary metadata explicitly labels primarily AI-generated and names Claude5.5/5.6 and ChatGPT6.3; exact proof allocation is not supplied. Proof correctness and formal correspondence remain separately flagged."
+          },
+          "collection": {
+            "firstCollectedDate": "2026-12-25",
+            "reportedDate": "2026-12-24",
+            "originalPublicationDate": null,
+            "dateBasis": "Inspected dated primary version/history; earlier versions and linked repositories remain explicit chronology flags, not silently established priority.",
+            "collectionKind": "date-uncertain"
+          }
+        }
+      }
+    ]
   }
 ]

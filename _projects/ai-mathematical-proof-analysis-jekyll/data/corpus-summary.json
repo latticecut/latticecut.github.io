@@ -1,148 +1,216 @@
 {
-  "sourceCount": 4371,
+  "sourceCount": 4388,
   "latestRun": {
-    "id": "2026-12-22-daily-evidence-refresh",
-    "recordedAt": "2026-12-22",
-    "refreshedThrough": "2026-12-22",
-    "runDateEuropeLondon": "2026-12-09",
+    "id": "2026-12-25-night-queued-evidence-release",
+    "recordedAt": "2026-12-25",
+    "refreshedThrough": "2026-12-25",
+    "runDateEuropeLondon": "2026-12-25",
     "collectionEnded": "2026-08-20",
-    "entryCount": 4371,
-    "claimCount": 4373,
-    "evidenceCutoff": "2026-12-09",
+    "entryCount": 4388,
+    "claimCount": 4390,
+    "evidenceCutoff": "2026-12-25",
     "model": null,
     "modelStatus": "Runtime model identifier not surfaced",
-    "summary": "Nine conservative provisional primary reports, one existing revision check and two oldest-first backlog exclusions; no continuous-cutoff advance.",
+    "summary": "Release17queued source-attributed provisional mathematical reports after storage repair;2oldest historical exclusions; continuous coverage unchanged.",
     "changes": [
-      "Add4434–4442as provisional reports; append4432v2source check without verification clearance."
+      "Add4443–4459as independent provisional packages; retain existing records and their verification flags."
     ],
-    "coverageNote": "Continuous cutoff remains20August2026. Two oldest-first retained21Augustsignal versions were excluded; no new version screen or metadata inventory completion is claimed. The1092-entry21–25August first-submission inventory still does not reconcile announcement/replacement continuity;10selector warnings and large pending queues remain. This is partial current-window and backlog research, not exhaustive catch-up.",
+    "coverageNote": "Continuous historical cutoff remains20August2026. Feed capture,17individual queued-source rechecks and2oldest signal adjudications do not establish complete rolling-window or historical coverage. The1092-entry21–25Augustfirst-submission inventory still lacks announcement/replacement reconciliation;10selector warnings,135617pending versions and255signals remain. New25Decemberleads are retained for follow-up, not screened as complete.",
     "includeConfirmed": [],
     "includeFlagged": [
-      "4434",
-      "4435",
-      "4436",
-      "4437",
-      "4438",
-      "4439",
-      "4440",
-      "4441",
-      "4442"
+      "4443",
+      "4444",
+      "4445",
+      "4446",
+      "4447",
+      "4448",
+      "4449",
+      "4450",
+      "4451",
+      "4452",
+      "4453",
+      "4454",
+      "4455",
+      "4456",
+      "4457",
+      "4458",
+      "4459"
     ],
     "provisionalIds": [
-      "4434",
-      "4435",
-      "4436",
-      "4437",
-      "4438",
-      "4439",
-      "4440",
-      "4441",
-      "4442",
-      "4432"
+      "4443",
+      "4444",
+      "4445",
+      "4446",
+      "4447",
+      "4448",
+      "4449",
+      "4450",
+      "4451",
+      "4452",
+      "4453",
+      "4454",
+      "4455",
+      "4456",
+      "4457",
+      "4458",
+      "4459"
     ],
-    "existingRecordChanges": [
-      {
-        "id": "4432",
-        "primary": "https://hexagonmath.org/2612.04805v2",
-        "reason": "22December v2 recheck: the current annulusv2landing page/history preserves the same1/500bound and AI provenance. History marks a22Decemberversion event while the header retains20Decemberpaper date; full version-diff/certificate review and independent correctness remain open. Provisional status is unchanged."
-      }
-    ],
+    "existingRecordChanges": [],
     "recordDecisions": [
       {
-        "id": "4434",
-        "primary": "https://hexagonmath.org/2612.05936v1",
+        "id": "4443",
+        "primary": "https://hexagonmath.org/2612.06625v1",
         "disposition": "include_flagged",
-        "reason": "Audit the information/randomization model, measurability and arbitrary-depth infimum, polynomial closures and no-ell_1 equivalence; compare earlier adaptive Monte Carlo error floors. Check full Lean statement correspondence, novelty, chronology and exact human/model allocation. Reported local checks were not replayed here."
+        "reason": "Check thickened K>=985 versus unthickened K=1 scope, precise independence/law/parity assumptions, corrected determinant/electrical-energy argument, novelty and earliest repository chronology. Reported simulations and AI checks have not been independently replayed."
       },
       {
-        "id": "4435",
-        "primary": "https://hexagonmath.org/2612.05857v1",
+        "id": "4444",
+        "primary": "https://hexagonmath.org/2612.06750v1",
         "disposition": "include_flagged",
-        "reason": "Distinguish the prime-step target from stronger congruence-preserving formulations. Compare Delaygue2026 and Delaygue-Rivoal2022, the1971target and any concurrent settlement; audit the degree-maximization/differential-system argument and endpoint. Inspect formal correspondence, first-public chronology and whether AI materially developed mathematics rather than only text. No independent proof replay."
+        "reason": "Check exact all-base/all-length constants and thresholds, finite checks and comparison with Barez/prior digit-complexity bounds. Establish earliest repository chronology and retained AI allocation. Do not conflate superlinear block complexity with digit normality; no ancillary program was executed."
       },
       {
-        "id": "4436",
-        "primary": "https://hexagonmath.org/2612.05929v1",
+        "id": "4445",
+        "primary": "https://hexagonmath.org/2612.06757v2",
         "disposition": "include_flagged",
-        "reason": "Audit finite-graph conventions, threshold equality, all-parameter connectivity/size and sharpness. Compare the precise1979Mader target and modern bounds, and establish novelty/earliest chronology. Reconstruct AI mathematical materiality versus general proof exploration; author verification is reported, not independent expert review. Keep the frontier AI contribution tentative until clarified."
+        "reason": "Check exact conjecture formulations/history against the2002/2017/2022literature, geometric nonintersection/nondegeneracy, all-n construction and angle quantifiers. Recover missingv1/earliest chronology and independently review correctness. Historical-frontier classification is conditional on the reported exact disproof, not proof verification."
       },
       {
-        "id": "4437",
-        "primary": "https://hexagonmath.org/2612.05983v1",
+        "id": "4446",
+        "primary": "https://hexagonmath.org/2612.06280v1",
         "disposition": "include_flagged",
-        "reason": "Audit all r,k,n quantifiers, induction and two-layer reduction, exact certificate completeness and trusted compiled computation. The6061-entry computation has not been reproduced inside Lean's kernel; do not call the full result kernel-verified. Compare prior partial matching results and related2026proof packages for novelty/priority, pin Zenodo chronology and independently check intended-statement correspondence. No artifacts executed."
+        "reason": "Preserve the convergence hypothesis, q/kappa range, exponent and uniformity. Compare this conditional single-interface derivation with OpenAI's broader interface package rather than counting the same theorem twice; it is a separately attributed conditional argument. Reconcile Zenodo25266655earliest edition and exact mathematical AI materiality versus writing only."
       },
       {
-        "id": "4438",
-        "primary": "https://hexagonmath.org/2612.05816v1",
+        "id": "4447",
+        "primary": "https://hexagonmath.org/2612.06616v1",
         "disposition": "include_flagged",
-        "reason": "Check both the28-block construction and27-block impossibility, singleton incidence counts and dependence on Seleznow's classification. Compare prior covering tables and direct verification for genuine novelty, reconcile Zenodo chronology and exact program/certificate scope. AI-assisted auditing is not independent human or end-to-end replay."
+        "reason": "Distinguish measure dimension from support-spectrum dimension and existing2330/4440bounds/constancy. Check all a.e., endpoint and pressure-regularity hypotheses, new scope/chronology and mathematical AI contribution versus presentation. No verification or provisional clearance follows from related results."
       },
       {
-        "id": "4439",
-        "primary": "https://hexagonmath.org/2612.06016v1",
+        "id": "4448",
+        "primary": "https://hexagonmath.org/2612.06648v1",
         "disposition": "include_flagged",
-        "reason": "Audit the eventual threshold and least-period claim, all seven integer certificates and local-allocation completeness. Identify the genuinely new8–11cases and precise overlap with earlier12-and-longer-cycle work; check independent novelty, chronology, human/model allocation and certificate-to-theorem correspondence. No checker was executed."
+        "reason": "Check the seven-path classification, marked-frequency infimum/strictness and exact certificates/enumeration. Reconcile earlier10Decemberresearch draft at GitHubcommit7381face934821bdc91e30b02c3438340f2e8a03 and related Long packages;23Decemberis the inspected primary-report date, not established first-ever appearance. Distinguish restricted Morris test from full union-closed conjecture and check precise AI allocation."
       },
       {
-        "id": "4440",
-        "primary": "https://hexagonmath.org/2612.05867v1",
+        "id": "4449",
+        "primary": "https://hexagonmath.org/2612.06450v2",
         "disposition": "include_flagged",
-        "reason": "Audit Gauss-map return comparison, spectral injection/Hölder control and uniform phase quantifiers. Determine the exact historical Bellissard target and distinguish constancy from identifying the value, including prior2330dimension bounds. Check novelty, repository/Palomar chronology, author-linked artifact ownership and exact Lean theorem correspondence; no artifacts executed."
+        "reason": "Pin currentv2rather than mutablev1. Reconcile original22DecemberMartín Salvador repository ownership/first-public content and current improvement as one package, not AI-only exposition counted twice. Check triangulation/convexity hypotheses, exponent/rounding arguments and stacked lower examples. Do not describe current sharper theorem as formally verified."
       },
       {
-        "id": "4441",
-        "primary": "https://hexagonmath.org/2612.05692v1",
+        "id": "4450",
+        "primary": "https://hexagonmath.org/2612.06522v1",
         "disposition": "include_flagged",
-        "reason": "Reconcile the header22Decemberdate with initial-version history21December; the earlier supported history date is retained provisionally. Compare Bony2005, Glaeser1963 and Nagel1973for novelty rather than rediscovery; audit all regularity/flatness/interval hypotheses, model allocation and the scope and independence of solver/reviewer checks. No proof artifact executed."
+        "reason": "Check exact epsilon/endpoints/graph class, local planarity and chromatic-polynomial correspondence, Lean axioms and independent certificate-checker scope. Reconcile repository/Palomar earliest chronology and independently verify the reported proof. Do not claim positivity on the full(4,5)interval or independent verification by this automation."
       },
       {
-        "id": "4442",
-        "primary": "https://hexagonmath.org/2612.05700v4",
+        "id": "4451",
+        "primary": "https://hexagonmath.org/2612.06320v1",
         "disposition": "include_flagged",
-        "reason": "The versionedv1page exposed the current abstract: pinv4for current claims and use history to distinguish earlier five-deletion and conditional-seven results from later unconditional-seven claims. Audit all41statement correspondences, real/integer/primitivity hypotheses and sharpness classes, separate unverified computations and establish first-public chronology/novelty and artifact ownership. No replay or downloaded execution."
+        "reason": "Check genericity, large-degree, characteristic and rank/degree quantifiers and Gram-identifiability correspondence. Compare distinct earlier3976through2din many variables and conditional3990results without conflating regimes. Establish novelty, first-public chronology and exact mathematical AI allocation; no formal verification is inferred."
+      },
+      {
+        "id": "4452",
+        "primary": "https://hexagonmath.org/2612.06404v1",
+        "disposition": "include_flagged",
+        "reason": "Distinguish embeddings from imported four-dimensional immersions; check smoothness, completeness, topology, curvature and properness hypotheses, RP2exceptions and dependency correspondence. Compare OpenAI333, Kitamura9October and Wu/Peng6Decemberinputs rather than recounting them. Recover earlier versions despite primaryv1commentVersion3, earliest public chronology, retained AI allocation and independent correctness review."
+      },
+      {
+        "id": "4453",
+        "primary": "https://hexagonmath.org/2612.06475v1",
+        "disposition": "include_flagged",
+        "reason": "Check C*-algebra definitions/existence and finite/transfinite scope; distinguish from existing173complexity-rank-one implies real-rank-zero. Audit Idx-cardinality and theorem correspondence, standard axioms, repositorycommit e521808c029acb4c43193cf6e4f716e8ee8f94a4ownership/earliest chronology and independent verification. Multi-model audits are not human review or replay."
+      },
+      {
+        "id": "4454",
+        "primary": "https://hexagonmath.org/2612.07346v1",
+        "disposition": "include_flagged",
+        "reason": "Verify large-R/geometric hypotheses and quantifiers, orientation class and exact sharpness, novelty and earliest repository chronology. Lean claims cover combinatorial ray theorem and Lemma10, not geometric steps; no person checked the proofs in detail. Reconcile overlap with the separate cups–caps package without counting shared lemmas twice."
+      },
+      {
+        "id": "4455",
+        "primary": "https://hexagonmath.org/2612.07322v1",
+        "disposition": "include_flagged",
+        "reason": "Check definitions/path lengths and exact inequality, prior Tarab conjecture and first-public repository chronology, formal statement/axioms and corollary coverage. No person checked the proofs in detail; AI cross-checks are not independent human review. Distinguish this general cups–caps claim from the restricted spiral application."
+      },
+      {
+        "id": "4456",
+        "primary": "https://hexagonmath.org/2612.07011v1",
+        "disposition": "include_flagged",
+        "reason": "Check companion first-maximum theorem dependency, rank/primitivity/no-doubling assumptions, uniqueness and small-order/Gram computations, novelty and earlier publication. Human review was partial and internal computations are neither independent review nor formal verification."
+      },
+      {
+        "id": "4457",
+        "primary": "https://hexagonmath.org/2612.07376v1",
+        "disposition": "include_flagged",
+        "reason": "Reconcile earlier arXiv2612.14075v1 chronology and exact construction versus newly proved upper bounds; keep one package. Check free-monoid/semigroup and balance hypotheses and proof completeness. Enumeration concerns shortest equations for four fixed substitutions, not the upper-bound proof; mentioned verification programs are missing from this deposit."
+      },
+      {
+        "id": "4458",
+        "primary": "https://hexagonmath.org/2612.06976v1",
+        "disposition": "include_flagged",
+        "reason": "Check finite-depth/index/supertransitivity hypotheses and asymptotic threshold; Lean is conditional on the standard-invariant construction and, for part(i), classification through index21/4. Author checked statements/correspondence, not all proofs. Establish material mathematical AI allocation, novelty, earliest chronology and independent verification; do not describe conditional formalization as unconditional."
+      },
+      {
+        "id": "4459",
+        "primary": "https://hexagonmath.org/2612.07270v3",
+        "disposition": "include_flagged",
+        "reason": "Currentv3is pinned; reconcile and reconcile metadata-only revisions with Zenodo25607296 earliest date. Check label/local-finiteness/down-set hypotheses, conjecture scope and novelty. Claimed Lean excludes Choquet-simplex property and full AF-algebra interpretation; traces are graph functions. Establish exact mathematical AI allocation and independent statement/proof verification; no human understanding is reported."
       }
     ],
-    "quarantinedCandidates": [],
+    "quarantinedCandidates": [
+      {
+        "primary": "https://hexagonmath.org/2612.06859v1",
+        "date": "2026-12-24",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "title": "Critical random-cluster loops with free boundary conditions converge to nested CLE in Jordan domains",
+        "disposition": "quarantine",
+        "reason": "Primary bounded conditional result and AI writing acknowledgement are present, but corpus identity/novel advance relative to OpenAI family223 and the companion FK packages remains unresolved. Reconcile whether independent domain-transfer package or already counted statement before public insertion.",
+        "furtherChecking": "Preserve the explicitly disputed/unrefereed whole-plane OpenAI input as an assumption, not an established theorem. Check q range, free/rough-boundary and joint-loop hypotheses, inherited fuzzy-Potts consequences, primary Zenodo25577435 chronology, exact mathematical AI materiality and full-corpus claim overlap. Missing independent verification alone is not the quarantine reason."
+      }
+    ],
     "excludedCandidates": [
       {
-        "id": "2411.16478",
-        "version": "v3",
-        "disposition": "exclude",
-        "primary_url": "https://arxiv.org/html/2411.16478v3",
-        "reason": "The retained21Augustv3primary gives mathematical/statistical guarantees for a federated KL estimator, but its only screened AI signals are bibliography/venue names. No primary attribution of mathematical reasoning to an AI assistant appears in the retained contexts or declaration search. Exclude this citation-only candidate version, not statistical mathematics generally."
-      },
-      {
-        "id": "2412.06167",
+        "id": "2502.04131",
         "version": "v2",
         "disposition": "exclude",
-        "primary_url": "https://arxiv.org/html/2412.06167v2",
-        "reason": "The retained21Augustv2primary studies a deployed advertising-allocation framework and empirical revenue experiments. AI is the application/research object, and the screened mentions are venue references, not AI-assisted proof attribution. No qualifying mathematical result with a direct primary AI proof-production connection is established."
+        "primary_url": "https://arxiv.org/html/2502.04131v2",
+        "reason": "Retained21August primary studies structural-identifiability mappings as domain-informed classifier representations and evaluates time-series generalization. AI is the machine-learning application/research object; no primary AI-assisted mathematical proof-production attribution was found in declaration/context review. Exclude this application-only signal, not identifiability mathematics generally."
+      },
+      {
+        "id": "2502.15873",
+        "version": "v5",
+        "disposition": "exclude",
+        "primary_url": "https://arxiv.org/html/2502.15873v5",
+        "reason": "Retained21August primary proposes seven AI cost/compute-accounting policy principles. ChatGPT is an example distinguishing model from system, not proof-production attribution. No qualifying mathematical proof, construction, exact result or bound improvement is claimed; exclude policy/application signal."
       }
     ],
-    "sourceRechecks": "Nine new primary/provenance records read; tile currentv4and history pinned rather than treating mutablev1abstract as original. Existing4432v2and4433AIRRv1rechecked. No downloaded proof or code executed; no verification clearance inferred.",
+    "sourceRechecks": "17queued dated primary records/provenance/histories re-read; current gridv2and linear-extensionv3pinned. Mandatory feeds captured; no independent proof replay or verification clearance inferred.",
     "retrievalFailures": [
-      "The tilev1route displayed current-v4content; exact originalv1payload not recovered. Currentv4is pinned and the source-stability/history question remains flagged.",
-      "Smooth-sums header/history date discrepancy retained as a provisional chronology flag."
+      "Earlier versions/repository first-public content unresolved for specified provisional records; detailed notes retained. No new mandatory-feed retrieval failure."
     ],
     "artifactsExecuted": false,
     "searchWindow": {
-      "start": "2026-12-16",
-      "end": "2026-12-22",
-      "basis": "Europe/London scheduled22Decemberrun, completion may continue after midnight."
+      "start": "2026-12-19",
+      "end": "2026-12-25",
+      "basis": "Europe/London25Decembernight run; release may complete after midnight."
     },
     "coverageProgress": {
       "newVersionScreens": 0,
       "newSignalAdjudications": 2,
       "remainingPending": 135617,
-      "remainingSignals": 261,
+      "remainingSignals": 255,
       "remainingVersionGaps": 11,
       "sourceSelectorWarnings": 10,
       "firstSubmissionInventoryCount": 1092,
       "announcementInventoryComplete": false,
       "replacementInventoryComplete": false
     },
-    "mandatorySourceRechecks": "Anthropic visible article text unchanged despite raw-page hash change; Kato, Landis and Sendov primary bytes equal their preceding successful snapshots. No new mathematical verification established. ArXivmath/CSdaily lists and RSS, Palomar, OpenAIhistory and Rule30feed captured durably."
+    "mandatorySourceRechecks": "11configured endpoints captured; raw hashes/status retained. No downloaded artifact executed."
   },
-  "description": "4371 source-included, AI-coded, unreviewed."
+  "description": "4388 source-included, AI-coded, unreviewed."
 }
